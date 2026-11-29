@@ -1,0 +1,228 @@
+{
+ "bluf": "Two Médecins Sans Frontières staff were killed in an Israeli strike on a Gaza City clinic, according to reports. The Guardian reported at least 30 people killed in Myanmar military airstrikes, while France 24 reported Pakistan deployed troops to Saudi Arabia amid Houthi threats to Red Sea ports.",
+ "changes": [],
+ "changes_summary": "6 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 132,
+  "items": 169,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [
+  {
+   "event_id": "E8",
+   "kind": "observed",
+   "refs": [
+    8
+   ],
+   "section": "Significant Disasters",
+   "text": "GDACS reported a magnitude 6.7 earthquake in Russia at 13:15 UTC on 11/28/2026."
+  }
+ ],
+ "edition": "2026-11-29",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 9.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E8",
+   "score": 7.05,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-11-29T12:05:23.589883+00:00",
+ "label": null,
+ "mode": "llm",
+ "sections": [
+  {
+   "items": [],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2
+     ],
+     "section": "Middle East",
+     "text": "An Israeli strike on a Médecins Sans Frontières clinic in Gaza City killed two of the charity’s staff, according to reports."
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4,
+      5
+     ],
+     "section": "Middle East",
+     "text": "France 24 reported that Pakistan deployed troops to Saudi Arabia on Saturday as Yemen’s Houthis threatened Red Sea ports; Houthi media also reported a Saudi attack on Ras Isa port."
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Middle East",
+     "text": "Al Jazeera reported that a Saudi-led coalition released video showing strikes in Yemen targeting what it called vital resources of Houthi missile production."
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Indo-Pacific",
+     "text": "The Guardian reported rivers overflowing across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures."
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Other Regions",
+     "text": "The Guardian reported that Myanmar military airstrikes killed at least 30 people on Saturday, including at a wedding venue in Moe Bye and a market in Mrauk-U."
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "ef5d554b2ee4695b",
+   "n": 1,
+   "name": "Reuters (via Google News)",
+   "published": "2026-11-28T18:13:16+00:00",
+   "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFNSbGprWjRJc09ja2lxdVdXRnRqMllaVFNxRWNJU01vVXpmWXp4a2syTldrQ2x3Rm9kOWlJTm45RnpFVUQ2WVFsVVc3VGN4WlhpN1JqMk5VdUZWdFJEZHVWckRGcUk5UUpGNlBlazV0RGwyUGNaWC1xVmU2OU9pQ2g4c21na2g4LVBrbDM0bDF6ZXZZenlEZGNBX25jeUdLY1BFdjVkS2ZBbU9VNS1OQlgxdDJPWmg5ODhQOFh5eEhxMnNkT1BjWW9lYU11ZDFH?oc=5"
+  },
+  {
+   "id": "a34c4236bcf75c85",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-11-28T12:14:49+00:00",
+   "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+   "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+  },
+  {
+   "id": "dce7931f64283185",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-11-28T21:40:35+00:00",
+   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+  },
+  {
+   "id": "d5c84cb0ddeab10f",
+   "n": 4,
+   "name": "Al Jazeera",
+   "published": "2026-11-29T10:19:27+00:00",
+   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+  },
+  {
+   "id": "f6770c52512a04b3",
+   "n": 5,
+   "name": "France 24",
+   "published": "2026-11-29T10:27:14+00:00",
+   "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+   "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
+  },
+  {
+   "id": "fec31a0ef7ccd494",
+   "n": 6,
+   "name": "Al Jazeera",
+   "published": "2026-11-29T09:05:49+00:00",
+   "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+  },
+  {
+   "id": "4de8d8258c608ac9",
+   "n": 7,
+   "name": "The Guardian World",
+   "published": "2026-11-28T21:47:53+00:00",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+  },
+  {
+   "id": "ba622b4547a6bca0",
+   "n": 8,
+   "name": "GDACS",
+   "published": "2026-11-28T13:26:16+00:00",
+   "title": "Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UTC, 60 thousand in MMI IV.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 2,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 4532,
+  "tokens_out": 914
+ },
+ "warnings": [],
+ "watch": [],
+ "window_end": "2026-11-29T12:05:23.589883+00:00",
+ "window_start": "2026-11-28T12:05:23.589883+00:00",
+ "words": 189
+}

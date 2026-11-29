@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-11-28T12:05:27.462215+00:00</updated>
+<updated>2026-11-29T12:05:23.589883+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-11-29</id><title>Campfire Transmissions 2026-11-29</title><updated>2026-11-29T12:05:23.589883+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-29.epub"/><summary>Two Médecins Sans Frontières staff were killed in an Israeli strike on a Gaza City clinic, according to reports. The Guardian reported at least 30 people killed in Myanmar military airstrikes, while France 24 reported Pakistan deployed troops to Saudi Arabia amid Houthi threats to Red Sea ports.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Two Médecins Sans Frontières staff were killed in an Israeli strike on a Gaza City clinic, according to reports. The Guardian reported at least 30 people killed in Myanmar military airstrikes, while France 24 reported Pakistan deployed troops to Saudi Arabia amid Houthi threats to Red Sea ports.&lt;/p&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;An Israeli strike on a Médecins Sans Frontières clinic in Gaza City killed two of the charity’s staff, according to reports. &lt;i&gt;(observed)&lt;/i&gt; [1][2]&lt;/li&gt;
+&lt;li&gt;France 24 reported that Pakistan deployed troops to Saudi Arabia on Saturday as Yemen’s Houthis threatened Red Sea ports; Houthi media also reported a Saudi attack on Ras Isa port. &lt;i&gt;(attributed)&lt;/i&gt; [4][5]&lt;/li&gt;
+&lt;li&gt;Al Jazeera reported that a Saudi-led coalition released video showing strikes in Yemen targeting what it called vital resources of Houthi missile production. &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;The Guardian reported rivers overflowing across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures. &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;The Guardian reported that Myanmar military airstrikes killed at least 30 people on Saturday, including at a wedding venue in Moe Bye and a market in Mrauk-U. &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;GDACS reported a magnitude 6.7 earthquake in Russia at 13:15 UTC on 11/28/2026. &lt;i&gt;(observed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;6 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFNSbGprWjRJc09ja2lxdVdXRnRqMllaVFNxRWNJU01vVXpmWXp4a2syTldrQ2x3Rm9kOWlJTm45RnpFVUQ2WVFsVVc3VGN4WlhpN1JqMk5VdUZWdFJEZHVWckRGcUk5UUpGNlBlazV0RGwyUGNaWC1xVmU2OU9pQ2g4c21na2g4LVBrbDM0bDF6ZXZZenlEZGNBX25jeUdLY1BFdjVkS2ZBbU9VNS1OQlgxdDJPWmg5ODhQOFh5eEhxMnNkT1BjWW9lYU11ZDFH?oc=5&quot;&gt;Reuters (via Google News): MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike&quot;&gt;The Guardian World: Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens&quot;&gt;The Guardian World: Myanmar military airstrikes on wedding and market kill at least 30&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss&quot;&gt;Al Jazeera: Pakistan sends troops to Saudi Arabia to boost defences against Houthis&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports&quot;&gt;France 24: Pakistan sends troops to Saudi Arabia as Yemen&amp;#x27;s Houthis threaten Red Sea ports&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss&quot;&gt;Al Jazeera: Saudi-led coalition strikes Houthi targets in Yemen&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region&quot;&gt;The Guardian World: Rivers overflow in Peru and Ecuador as powerful El Niño drenches region&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1579763&quot;&gt;GDACS: Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UTC, 60 thousand in MMI IV.&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-11-28</id><title>Campfire Transmissions 2026-11-28</title><updated>2026-11-28T12:05:27.462215+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-28.epub"/><summary>Al Jazeera and France 24 reported that two Doctors Without Borders staff were killed in an Israeli strike at a Gaza clinic; MSF said the clinic was marked with its logos and its location was known to the Israeli military. BleepingComputer reported that a Cacti vulnerability was publicly disclosed with a proof-of-concept that enables unauthenticated command execution on vulnerable servers.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Al Jazeera and France 24 reported that two Doctors Without Borders staff were killed in an Israeli strike at a Gaza clinic; MSF said the clinic was marked with its logos and its location was known to the Israeli military. BleepingComputer reported that a Cacti vulnerability was publicly disclosed with a proof-of-concept that enables unauthenticated command execution on vulnerable servers.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;France 24 reported that a senior Ukrainian official said Ukraine had offered a Black Sea ceasefire to enable food exports and was awaiting Russia’s response. &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
@@ -348,35 +374,5 @@
 &lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/nov/15/iran-launches-drone-attacks-against-us-military-base-in-bahrain&quot;&gt;The Guardian World: Iran launches drone attacks against US military base in Bahrain&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261116-ukraine-strikes-crimea-bridge-as-zelensky-says-starshield-caps-helping-russian-attacks&quot;&gt;France 24: Ukraine strikes Crimea bridge as Zelensky says Starshield caps helping Russian attacks&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1577487&quot;&gt;GDACS: Green earthquake (Magnitude 5.5M, Depth:9.971km) in Philippines 15/11/2026 13:41 UTC, 30 thousand in MMI VI.&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-15</id><title>Campfire Transmissions 2026-11-15</title><updated>2026-11-15T12:05:27.171324+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-15.epub"/><summary>A Jordanian court sentenced three men to death over a church attack in Karak governorate that killed nine, according to BBC News World, Al Jazeera and France 24. BBC News World reported that Hamas and Israeli military officials confirmed the death of Hamas commander Samir Abu Younis in a strike on a Gaza camp.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; A Jordanian court sentenced three men to death over a church attack in Karak governorate that killed nine, according to BBC News World, Al Jazeera and France 24. BBC News World reported that Hamas and Israeli military officials confirmed the death of Hamas commander Samir Abu Younis in a strike on a Gaza camp.&lt;/p&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;BBC News World reported that Hamas and IDF officials confirmed the death of Hamas commander Samir Abu Younis in a strike on a Gaza camp. &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;li&gt;France 24 reported that Iran&amp;#x27;s military confirmed an attack on a US military base in Bahrain, while Bahrain&amp;#x27;s military said it intercepted several Iranian attacks; the report described this as Iran&amp;#x27;s second targeting of Bahrain in three days. &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;On Sunday, a Jordanian court sentenced three men to death over an attack on a church funeral in Karak governorate that killed nine. &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
-&lt;li&gt;Al Jazeera reported waves of drone attacks on power stations in Sudan, resulting in power outages. &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;BBC News World reported that US officials attributed US flight disruption to old equipment overloading, not a cyberattack. &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;GDACS reported a magnitude 5.5 earthquake at a depth of 469.881 km in Fiji at 05:15:02 AM on 11/15/2026, potentially affecting few people within 100 km. &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;5 new and 1 updated development(s) reported.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated since previous brief: Green earthquake (Magnitude 6.1M, Depth:535km) in Fiji 05/11/2026 17:21 UTC, Few people affected in 100km. [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Further reported Iranian attacks or interceptions in Bahrain.&lt;/b&gt; Would indicate whether the reported targeting and interceptions are continuing. [5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c3rrg9xgqlwpo&quot;&gt;BBC News World: Three men sentenced to death in Jordan over fatal church mass shooting&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/15/jordan-sentences-three-men-to-death-by-hanging-after-deadly-church-attack?traffic_source=rss&quot;&gt;Al Jazeera: Jordan sentences three men to death by hanging after deadly church attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261115-three-sentenced-to-death-over-jordan-church-attack&quot;&gt;France 24: Three sentenced to death over Jordan church attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqrkg4r6mg7xo&quot;&gt;BBC News World: Israel kills Hamas commander in strike on Gaza camp, officials say&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261115-iran-claims-attack-on-us-military-airbase-in-bahrain&quot;&gt;France 24: Iran claims attack on US military airbase in Bahrain&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/features/2026/11/15/drone-strikes-on-power-stations-plunges-sudans-cities-into-darkness?traffic_source=rss&quot;&gt;Al Jazeera: Drone attacks on power stations plunge Sudan’s cities into darkness&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqx2wyvyr3zzo&quot;&gt;BBC News World: How telecoms upgrade work sparked US flight chaos&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1577445&quot;&gt;GDACS: Green earthquake (Magnitude 5.5M, Depth:469.881km) in Fiji 15/11/2026 05:15 UTC, Few people affected in 100km.&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>

@@ -45,13 +45,14 @@
   {
    "first_seen": "2026-10-29",
    "item_ids": [
+    "505496476a959299",
     "77bfedb37b426212",
     "bc39a3388869944f",
     "fcd341b0b89dab49"
    ],
    "key": "d4895c0fe1c7",
    "last_published": "2026-11-20",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "title": "Green earthquake (Magnitude 6.4M, Depth:10km) in Southeast Of Easter Island 29/10/2026 07:49 UTC, [unknown].",
    "tokens": [
     "00",
@@ -60,16 +61,20 @@
     "10",
     "10km",
     "11",
+    "17",
     "20",
     "2026",
+    "28",
     "29",
     "39",
     "49",
+    "5.5m",
     "5.6m",
     "6.1m",
     "6.4m",
     "coast",
     "depth",
+    "e.",
     "earthquake",
     "east",
     "easter",
@@ -79,6 +84,8 @@
     "japan",
     "loyalty",
     "magnitude",
+    "n.",
+    "n.z.",
     "off",
     "southeast",
     "unknown",
@@ -107,30 +114,6 @@
     "france",
     "green",
     "syria"
-   ]
-  },
-  {
-   "first_seen": "2026-10-30",
-   "item_ids": [
-    "9809e53363c10fa6",
-    "e93bcbaa0ee1cae4"
-   ],
-   "key": "e434eff7a830",
-   "last_seen": "2026-11-14",
-   "title": "Bukele's gang offensive goes abroad as El Salvador rushes troops to Haiti",
-   "tokens": [
-    "abroad",
-    "bukele",
-    "does",
-    "el",
-    "gang",
-    "goes",
-    "haiti",
-    "offensive",
-    "rush",
-    "salvador",
-    "troop",
-    "why"
    ]
   },
   {
@@ -218,28 +201,6 @@
     "tuesday",
     "wed",
     "wednesday"
-   ]
-  },
-  {
-   "first_seen": "2026-11-03",
-   "item_ids": [
-    "aade7b16245a6092",
-    "b88542d5f1379f6d"
-   ],
-   "key": "1c00eae91884",
-   "last_seen": "2026-11-14",
-   "title": "Who is goalkeeper Owono and will he be punished after De Miguel\u2019s death?",
-   "tokens": [
-    "12-match",
-    "ban",
-    "de",
-    "death",
-    "goalkeeper",
-    "hand",
-    "he",
-    "miguel",
-    "owono",
-    "punish"
    ]
   },
   {
@@ -648,49 +609,6 @@
   {
    "first_seen": "2026-11-08",
    "item_ids": [
-    "04016b228808cdd8",
-    "b183dec8decb4113",
-    "bedc202b4b41be01"
-   ],
-   "key": "e34b0f5a459f",
-   "last_published": "2026-11-08",
-   "last_seen": "2026-11-14",
-   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Central Mid-Atlantic Ridge 07/11/2026 23:17 UTC, [unknown].",
-   "tokens": [
-    "07",
-    "09",
-    "100",
-    "10km",
-    "11",
-    "13",
-    "14",
-    "16",
-    "17",
-    "2026",
-    "23",
-    "26",
-    "43",
-    "5.5m",
-    "5.8m",
-    "centr",
-    "depth",
-    "earthquake",
-    "green",
-    "iv.",
-    "magnitude",
-    "mid-atlantic",
-    "mmi",
-    "northern",
-    "peru",
-    "ridge",
-    "thousand",
-    "unknown",
-    "utc"
-   ]
-  },
-  {
-   "first_seen": "2026-11-08",
-   "item_ids": [
     "3fe35e7d4f864e99",
     "81fafd46f0c2e17d",
     "908b03ae8d4d6284",
@@ -1015,35 +933,6 @@
   {
    "first_seen": "2026-11-12",
    "item_ids": [
-    "891f06b10a240ff3",
-    "ac1834bb5a0bd919"
-   ],
-   "key": "15e5007df972",
-   "last_seen": "2026-11-14",
-   "title": "Famed ship SS United States deliberately sunk off Florida coast to become a reef",
-   "tokens": [
-    "become",
-    "coast",
-    "create",
-    "deliberately",
-    "diver",
-    "explore",
-    "famed",
-    "florida",
-    "off",
-    "reef",
-    "ship",
-    "ss",
-    "stat",
-    "sunk",
-    "unit",
-    "us",
-    "watch"
-   ]
-  },
-  {
-   "first_seen": "2026-11-12",
-   "item_ids": [
     "99b6dbedc6234c7f",
     "a5f7a5d903c7d49d",
     "e322e54857532fe9",
@@ -1173,32 +1062,6 @@
   {
    "first_seen": "2026-11-13",
    "item_ids": [
-    "50ed42af2146ca4c"
-   ],
-   "key": "5d966489e507",
-   "last_seen": "2026-11-14",
-   "title": "Nvidia scandal: Howard Lutnick under pressure over alleged lack of action",
-   "tokens": [
-    "action",
-    "alleg",
-    "blam",
-    "chief",
-    "commerce",
-    "department",
-    "howard",
-    "lack",
-    "lutnick",
-    "nvidia",
-    "pressure",
-    "scand",
-    "treasury",
-    "under",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-13",
-   "item_ids": [
     "8ff08681f99fc1a2",
     "9153c5f1386a39d2"
    ],
@@ -1275,6 +1138,7 @@
     "09c55f50db64a8ec",
     "09e66c14bdacf447",
     "0a13032d921f6655",
+    "0bc0392f7a057d56",
     "0be77d036878db0d",
     "0d951d946484e042",
     "0f2c34e7f11a65e2",
@@ -1298,6 +1162,7 @@
     "1f471cb1ec629e37",
     "1f82f3ecbe109136",
     "1f844f474702e35b",
+    "206bb0c49b2db5cf",
     "207350f718f7376b",
     "20a109ae6b97d505",
     "2249034e8dbb8bb9",
@@ -1313,6 +1178,7 @@
     "2613bcf4cbaa8fd3",
     "268f4115a8d0df09",
     "2763681ba39ffbba",
+    "2785419de2cb1c9d",
     "27a4ce24ab4a55cb",
     "27abffcdb22d1c8a",
     "2843ae010ed85afc",
@@ -1328,6 +1194,7 @@
     "322116e846cdfafa",
     "32597e3f0ad91d0e",
     "32b3417e2dc55376",
+    "32fd8c8d53fdc51a",
     "3309ba8f7b762727",
     "330d6f5b779aa0bc",
     "339f8a4a8aa83df7",
@@ -1342,6 +1209,7 @@
     "3b9450e10b3133a6",
     "3be7cb207db98355",
     "3c2de2a01231e804",
+    "3ce49daaefca5670",
     "3d9ab6bbf0793581",
     "3df6271381a974cd",
     "3f7e2dbed6f8d666",
@@ -1357,6 +1225,7 @@
     "455e4301eaf545df",
     "457c03e8de316072",
     "458d07922a54c14c",
+    "462e5a0e9fc37478",
     "46b7369dba17ecdf",
     "47776b17fecfbbee",
     "477a5b6856382643",
@@ -1369,6 +1238,7 @@
     "4d8c08a461f9d66a",
     "4df5c6167d7e98ff",
     "4e3af3000e39644a",
+    "4e9309ab87765f49",
     "4f57d15c336927b0",
     "4f76d7702700880c",
     "50916e2a6ff2b6b0",
@@ -1381,6 +1251,7 @@
     "55c192141967340e",
     "568bbd0047bc76e4",
     "56eeadb078c60762",
+    "575848d7bb61de7f",
     "576d7114be906da0",
     "585d8186f40228e7",
     "5a12db39adf3bbde",
@@ -1391,6 +1262,7 @@
     "5bf14c29d962dc70",
     "5d5e245c7f349d85",
     "5d8d86302d44ab73",
+    "5e3ef132103bb3af",
     "5f6c9f9133edf4c2",
     "602b793077428199",
     "6068b9b6dc8c93f6",
@@ -1407,6 +1279,7 @@
     "68f4e3bf8f149491",
     "69ffc79b638a7315",
     "6a62dde5897a973a",
+    "6c7db3dd130e2271",
     "6d6dcdcc6302e2bc",
     "6dec7dc781c3af8d",
     "6e00c32290c32e4e",
@@ -1424,6 +1297,7 @@
     "771cf5d36e6f6c47",
     "7759e79744ff35e9",
     "7832f663975124a0",
+    "79258452a6058abe",
     "796d907b46992b04",
     "798476613524f972",
     "7ba9a7d22b535fa7",
@@ -1441,6 +1315,7 @@
     "85fc5723e095ce4a",
     "873d82bb20dd0def",
     "88a5652c97aae1cb",
+    "892b5213c1cfd6a1",
     "8ad17bb7bf220e2a",
     "8b6880d1656ab65e",
     "8bbfa40be0a05636",
@@ -1456,6 +1331,7 @@
     "9455ce9752bfffe2",
     "94a531087c2b73b6",
     "94f7513569f9c3c2",
+    "96387e8cb36ff8de",
     "968c1c47577ca367",
     "9691c264513acb83",
     "9710a93f24e9210c",
@@ -1505,6 +1381,7 @@
     "b0ec548f45027e06",
     "b1099389f3bf1956",
     "b1e092e16bba2d03",
+    "b322f4b1db553c6c",
     "b4e8eebf69abb99f",
     "b4edfcebf1cb160f",
     "b5d74209721a28af",
@@ -1518,7 +1395,9 @@
     "b9a44f4e0e59193d",
     "b9d5d67e2ac18f64",
     "ba1f8ce6dfae571a",
+    "bb2ba45794266d12",
     "bc38bc7189efdaa5",
+    "bc68c86d197d5704",
     "bc6a874c7537edc1",
     "be3351fcfbe27918",
     "bf1ff32abef74457",
@@ -1544,6 +1423,7 @@
     "ccb6dc5f19fc9083",
     "cd04bff0c7fc6458",
     "cd07e231cf9530c4",
+    "cd46cc7e5c1a3391",
     "cd8d665a12289f90",
     "d01394f5f6bbc44a",
     "d1c4ed75edf4a9e4",
@@ -1593,6 +1473,7 @@
     "ededa0e3fd849160",
     "ee1397e00d2169e9",
     "ee4bbad4c9a2a6b0",
+    "ef19b5417e300d9b",
     "ef2ade762a76a684",
     "ef32cecfb88c7d17",
     "f029201a054249c9",
@@ -1620,7 +1501,7 @@
     "ff7186436117ec57"
    ],
    "key": "d40908fd13d4",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Green forest fire notification in Botswana",
    "tokens": [
     "africa",
@@ -1678,113 +1559,6 @@
    ]
   },
   {
-   "first_seen": "2026-11-13",
-   "item_ids": [
-    "af1bb13de8c34912"
-   ],
-   "key": "e4cecf14a83c",
-   "last_seen": "2026-11-14",
-   "title": "Microsoft scrambles to fix global outage affecting Teams and Outlook",
-   "tokens": [
-    "affect",
-    "company",
-    "down",
-    "fix",
-    "glob",
-    "issue",
-    "microsoft",
-    "outage",
-    "outlook",
-    "scrambl",
-    "teams",
-    "took"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "784dac54c9361079"
-   ],
-   "key": "00473a3e0a1b",
-   "last_seen": "2026-11-14",
-   "title": "'We'll get home one day' - US travellers impacted by nationwide ground stop",
-   "tokens": [
-    "day",
-    "get",
-    "ground",
-    "home",
-    "impact",
-    "ll",
-    "nationwide",
-    "one",
-    "stop",
-    "traveller",
-    "us",
-    "we"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "1f0d7e856498875d"
-   ],
-   "key": "00e4883897c8",
-   "last_seen": "2026-11-14",
-   "title": "NYC to bar surveillance pricing as momentum for bans grows nationwide",
-   "tokens": [
-    "bans",
-    "bar",
-    "grows",
-    "momentum",
-    "nationwide",
-    "nyc",
-    "pric",
-    "surveillance"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "eae5d91edff15a4b"
-   ],
-   "key": "01f46df6f8b4",
-   "last_seen": "2026-11-14",
-   "title": "Salah breaks Egypt scoring record, Tunisia lose to Libya in AFCON qualifier",
-   "tokens": [
-    "afcon",
-    "break",
-    "egypt",
-    "libya",
-    "lose",
-    "qualifier",
-    "record",
-    "salah",
-    "scor",
-    "tunisia"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "0ede6861b7582e13"
-   ],
-   "key": "0240561cb811",
-   "last_seen": "2026-11-14",
-   "title": "Hurry up and wait: Europe wants a place at the table, \u2018must make up its mind\u2019 over Ukraine",
-   "tokens": [
-    "europe",
-    "hurry",
-    "make",
-    "mind",
-    "must",
-    "place",
-    "table",
-    "ukraine",
-    "wait",
-    "wants"
-   ]
-  },
-  {
    "first_seen": "2026-11-14",
    "item_ids": [
     "362c54a96207fdcf",
@@ -1805,82 +1579,6 @@
     "mma",
     "nurmagomedov-dvalishvili",
     "sentenc"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "2101df4997219430"
-   ],
-   "key": "025e4fc00025",
-   "last_seen": "2026-11-14",
-   "title": "From Bollywood to Clippy: Nvidia scandal, Outlook glitch fuel meme storm",
-   "tokens": [
-    "bollywood",
-    "clippy",
-    "fuel",
-    "glitch",
-    "meme",
-    "nvidia",
-    "outlook",
-    "scand",
-    "storm"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c5cf3785da6a745a"
-   ],
-   "key": "031b3896efa7",
-   "last_seen": "2026-11-14",
-   "title": "SpaceX launches Starship rocket, fails to recover booster",
-   "tokens": [
-    "booster",
-    "fails",
-    "launch",
-    "recover",
-    "rocket",
-    "spacex",
-    "starship"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f99b6c1d4a658083"
-   ],
-   "key": "040d4007c17b",
-   "last_seen": "2026-11-14",
-   "title": "Ukraine: Zelenskyy says security deal could go to referendum",
-   "tokens": [
-    "deal",
-    "go",
-    "referendum",
-    "security",
-    "ukraine",
-    "zelenskyy"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "39cb521abcc8aadd"
-   ],
-   "key": "061e496b4e6f",
-   "last_seen": "2026-11-14",
-   "title": "Arrested generals and a threatened VP: President's son fuels Ugandan succession fever",
-   "tokens": [
-    "arrest",
-    "fever",
-    "fuels",
-    "general",
-    "president",
-    "son",
-    "succession",
-    "threaten",
-    "ugandan",
-    "vp"
    ]
   },
   {
@@ -1907,105 +1605,6 @@
   {
    "first_seen": "2026-11-14",
    "item_ids": [
-    "7b6b7c87546f07dc"
-   ],
-   "key": "0a6082c2f618",
-   "last_seen": "2026-11-14",
-   "title": "Torture survivors may have been sent to Sussex asylum camp unlawfully, documentary reveals",
-   "tokens": [
-    "asylum",
-    "been",
-    "camp",
-    "documentary",
-    "reveal",
-    "sent",
-    "survivor",
-    "sussex",
-    "torture",
-    "unlawfully"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "e48ed0b784b6f07e"
-   ],
-   "key": "0c7d68752720",
-   "last_seen": "2026-11-14",
-   "title": "Microsoft says all services working again",
-   "tokens": [
-    "again",
-    "all",
-    "microsoft",
-    "servic",
-    "work"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "d5504ad22eb91965"
-   ],
-   "key": "0ee07512d604",
-   "last_seen": "2026-11-14",
-   "title": "\u2018We must deliver\u2019: jubilant Democrats gather in Denver to chart way forward",
-   "tokens": [
-    "chart",
-    "deliver",
-    "democrat",
-    "denver",
-    "forward",
-    "gather",
-    "jubilant",
-    "must",
-    "way",
-    "we"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "36b70b23a745d61e"
-   ],
-   "key": "131d7948c301",
-   "last_seen": "2026-11-14",
-   "title": "Alberta reducing need for sciences, humanities courses to graduate high school",
-   "tokens": [
-    "alberta",
-    "cours",
-    "graduate",
-    "high",
-    "humaniti",
-    "need",
-    "reduc",
-    "school",
-    "scienc"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f804c993c2f5957b"
-   ],
-   "key": "1378ef2e5b09",
-   "last_seen": "2026-11-14",
-   "title": "EXCLUSIVE: Judge orders cognitive checks on Herm\u00e8s heir who says his fortune was stolen, sources say",
-   "tokens": [
-    "check",
-    "cognitive",
-    "exclusive",
-    "fortune",
-    "heir",
-    "herm",
-    "judge",
-    "order",
-    "sourc",
-    "stolen"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
     "c94b53f0e96ddc8b",
     "fba3145019e59296"
    ],
@@ -2026,46 +1625,6 @@
     "nation",
     "sovereignty",
     "strik"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "e90839104c4e5d88"
-   ],
-   "key": "1bb37d327370",
-   "last_seen": "2026-11-14",
-   "title": "Calgary's libraries, zoo could face budget cuts to bring proposed tax hike down",
-   "tokens": [
-    "bring",
-    "budget",
-    "calgary",
-    "cuts",
-    "down",
-    "face",
-    "hike",
-    "librari",
-    "propos",
-    "tax",
-    "zoo"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "8321263471026890"
-   ],
-   "key": "1cabb5f8b34b",
-   "last_seen": "2026-11-14",
-   "title": "Netanyahu may fall, but his far-right legacy in Israel is going nowhere",
-   "tokens": [
-    "fall",
-    "far-right",
-    "going",
-    "israel",
-    "legacy",
-    "netanyahu",
-    "nowhere"
    ]
   },
   {
@@ -2132,82 +1691,6 @@
   {
    "first_seen": "2026-11-14",
    "item_ids": [
-    "5c68b251b6ad63fe"
-   ],
-   "key": "1f8dadec699d",
-   "last_seen": "2026-11-14",
-   "title": "US Supreme Court to consider lawsuit over Robinhood's 2021 IPO",
-   "tokens": [
-    "2021",
-    "consider",
-    "court",
-    "ipo",
-    "lawsuit",
-    "robinhood",
-    "supreme",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c217b13782f0a57a"
-   ],
-   "key": "227d1dbd8c42",
-   "last_seen": "2026-11-14",
-   "title": "The dangers of revising Europe's security architecture",
-   "tokens": [
-    "architecture",
-    "danger",
-    "europe",
-    "revis",
-    "security"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "b232ef9e89cc59b8"
-   ],
-   "key": "2639b392931e",
-   "last_seen": "2026-11-14",
-   "title": "Protesters heckle Hakeem Jeffries at Democratic conference",
-   "tokens": [
-    "conference",
-    "democratic",
-    "hakeem",
-    "heckle",
-    "jeffri",
-    "protester"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "35dbb86acbe58428"
-   ],
-   "key": "285bebead6bd",
-   "last_seen": "2026-11-14",
-   "title": "U.S. flights cleared to take off again after ground stop order caused thousands of delays and cancellations",
-   "tokens": [
-    "again",
-    "cancellation",
-    "caus",
-    "clear",
-    "delay",
-    "flight",
-    "ground",
-    "off",
-    "order",
-    "stop",
-    "take",
-    "thousand",
-    "u.s."
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
     "0ef99121135e5268",
     "4a8f91421a5e467a"
    ],
@@ -2227,385 +1710,6 @@
     "spacex",
     "starship",
     "test"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "b5a2d510401dfa5e"
-   ],
-   "key": "2b183ca50837",
-   "last_seen": "2026-11-14",
-   "title": "Microsoft's widespread outages caused global chaos, including in the healthcasre industry",
-   "tokens": [
-    "caus",
-    "chaos",
-    "glob",
-    "healthcasre",
-    "includ",
-    "industry",
-    "microsoft",
-    "outag",
-    "widespread"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "44eded81bb78d1fe"
-   ],
-   "key": "332cb796264f",
-   "last_seen": "2026-11-14",
-   "title": "France among five major powers to represent EU in Ukraine talks",
-   "tokens": [
-    "among",
-    "eu",
-    "five",
-    "france",
-    "major",
-    "power",
-    "represent",
-    "talks",
-    "ukraine"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f83579e8f5b4efda"
-   ],
-   "key": "3710723f42f8",
-   "last_published": "2026-11-14",
-   "last_seen": "2026-11-14",
-   "title": "Sudan: Misery worsens amid plummeting aid for displaced people",
-   "tokens": [
-    "aid",
-    "displac",
-    "misery",
-    "people",
-    "plummet",
-    "sudan",
-    "worsen"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "9cf2241e07bcf9c7"
-   ],
-   "key": "3b66e3e27480",
-   "last_seen": "2026-11-14",
-   "title": "Can Nvidia survive without tech titan Jensen Huang?",
-   "tokens": [
-    "can",
-    "huang",
-    "jensen",
-    "nvidia",
-    "survive",
-    "tech",
-    "titan",
-    "without"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "a833e80bca5a42a3"
-   ],
-   "key": "3bc36ed64d3d",
-   "last_seen": "2026-11-14",
-   "title": "Live: France deploys 70,000 police for new wave of anti-government protests",
-   "tokens": [
-    "000",
-    "70",
-    "anti-government",
-    "deploy",
-    "france",
-    "live",
-    "police",
-    "protest",
-    "wave"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "9ef83166d516202b"
-   ],
-   "key": "3fcecdee6a29",
-   "last_seen": "2026-11-14",
-   "title": "Democratic Senate leader Schumer set to face leadership challenge",
-   "tokens": [
-    "challenge",
-    "democratic",
-    "face",
-    "leader",
-    "leadership",
-    "schumer",
-    "senate",
-    "set"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "ebbf999ed6c88b3f"
-   ],
-   "key": "4428c50852a4",
-   "last_seen": "2026-11-14",
-   "title": "Pacers hold off Knicks in NBA Cup thriller, Spurs rout Warriors",
-   "tokens": [
-    "cup",
-    "hold",
-    "knick",
-    "nba",
-    "off",
-    "pacer",
-    "rout",
-    "spurs",
-    "thriller",
-    "warrior"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f171629b63a7babe"
-   ],
-   "key": "4709e336da93",
-   "last_seen": "2026-11-14",
-   "title": "Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper",
-   "tokens": [
-    "check",
-    "deploy",
-    "esxi",
-    "gateway",
-    "hack",
-    "php2shell",
-    "point",
-    "via",
-    "vmware",
-    "wiper"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "01953ccb7b50e540"
-   ],
-   "key": "4a99438b1807",
-   "last_seen": "2026-11-14",
-   "title": "Eisenkot condemns Netanyahu\u2019s \u2018racist\u2019 campaign against Israel\u2019s Arab citizens",
-   "tokens": [
-    "against",
-    "arab",
-    "campaign",
-    "citizen",
-    "condemn",
-    "eisenkot",
-    "israel",
-    "netanyahu",
-    "racist"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "2059016fdffd256d"
-   ],
-   "key": "4d752afd0ec4",
-   "last_seen": "2026-11-14",
-   "title": "COMMENTARY: Nvidia shock, shifting Fed bets and Europe's electric gamble: The financial week in five charts",
-   "tokens": [
-    "bets",
-    "chart",
-    "commentary",
-    "electric",
-    "europe",
-    "fed",
-    "financi",
-    "five",
-    "gamble",
-    "nvidia",
-    "shift",
-    "shock",
-    "week"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c4947a8eabfe6132"
-   ],
-   "key": "51e366f59eff",
-   "last_seen": "2026-11-14",
-   "title": "Espionage accusations: a pressure tactic for Turkish government critics",
-   "tokens": [
-    "accusation",
-    "critic",
-    "espionage",
-    "government",
-    "pressure",
-    "tactic",
-    "turkish"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "b9ecf1438682f62a"
-   ],
-   "key": "57bffd1cfa52",
-   "last_seen": "2026-11-14",
-   "title": "Calgary water rules not expected to hamper Grey Cup as pubs promise plenty of beer",
-   "tokens": [
-    "beer",
-    "calgary",
-    "cup",
-    "expect",
-    "grey",
-    "hamper",
-    "plenty",
-    "promise",
-    "pubs",
-    "rules",
-    "water"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f4aab3e216f34e92"
-   ],
-   "key": "57e5597a9858",
-   "last_seen": "2026-11-14",
-   "title": "German spies handed new powers to tackle 'hybrid threats' from abroad",
-   "tokens": [
-    "abroad",
-    "german",
-    "hand",
-    "hybrid",
-    "power",
-    "spies",
-    "tackle",
-    "threat"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "44454294e0b6a22b"
-   ],
-   "key": "5827ff14d73e",
-   "last_seen": "2026-11-14",
-   "title": "Microsoft \u2018deeply sorry\u2019 for global outage that could have billion-dollar impact on Australia",
-   "tokens": [
-    "australia",
-    "billion-dollar",
-    "deeply",
-    "glob",
-    "impact",
-    "microsoft",
-    "outage",
-    "sorry"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "64fff2af6e2ec935"
-   ],
-   "key": "5b9052dc1599",
-   "last_seen": "2026-11-14",
-   "title": "15 United Conservative constituency presidents won't sign agreement to publicly back Alberta referendum result",
-   "tokens": [
-    "15",
-    "agreement",
-    "alberta",
-    "back",
-    "conservative",
-    "constituency",
-    "president",
-    "publicly",
-    "referendum",
-    "result",
-    "sign",
-    "unit",
-    "won"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c1f562600d14ac2f"
-   ],
-   "key": "5c0fcbdfb0d1",
-   "last_seen": "2026-11-14",
-   "title": "Ukraine, Russia race to build military satellite networks as war rages on",
-   "tokens": [
-    "build",
-    "military",
-    "network",
-    "race",
-    "rages",
-    "russia",
-    "satellite",
-    "ukraine",
-    "war"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "2571591934b47b6b"
-   ],
-   "key": "60c33dc96e5b",
-   "last_seen": "2026-11-14",
-   "title": "Missing Australian teenager reunites with his mother",
-   "tokens": [
-    "australian",
-    "miss",
-    "mother",
-    "reunit",
-    "teenager"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "0bd264bc3b4fba75"
-   ],
-   "key": "65bfec2d91a8",
-   "last_seen": "2026-11-14",
-   "title": "Reijnders\u2019 hat-trick fires Dutch to 7-0 rout of Greece, Germany beat Serbia",
-   "tokens": [
-    "7-0",
-    "beat",
-    "dutch",
-    "fires",
-    "germany",
-    "greece",
-    "hat-trick",
-    "reijnder",
-    "rout",
-    "serbia"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "3430d6796949695b"
-   ],
-   "key": "65f0f7da85ba",
-   "last_seen": "2026-11-14",
-   "title": "University hounded out of Hungary by Orb\u00e1n reaches out to new government",
-   "tokens": [
-    "government",
-    "hound",
-    "hungary",
-    "orb",
-    "reach",
-    "university"
    ]
   },
   {
@@ -2635,378 +1739,6 @@
   {
    "first_seen": "2026-11-14",
    "item_ids": [
-    "7951481886326c31"
-   ],
-   "key": "6940481506fe",
-   "last_seen": "2026-11-14",
-   "title": "The Downfall of AI\u2019s \u2018Rock Star\u2019 Boss, Ukraine: Who speaks for Europe? Protests & Presidents",
-   "tokens": [
-    "ai",
-    "boss",
-    "downfall",
-    "europe",
-    "president",
-    "protest",
-    "rock",
-    "speak",
-    "star",
-    "ukraine"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "dc03a868a1fd93dc"
-   ],
-   "key": "6b80464888a7",
-   "last_seen": "2026-11-14",
-   "title": "US-bound flights out of Australia delayed after telecommunications outage grounded American planes",
-   "tokens": [
-    "american",
-    "australia",
-    "delay",
-    "flight",
-    "ground",
-    "outage",
-    "plan",
-    "telecommunication",
-    "us-bound"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "064bcd96c4088f4a"
-   ],
-   "key": "6c1bca3bddc3",
-   "last_seen": "2026-11-14",
-   "title": "German parliament passes law giving spy agencies hacking, sabotage powers",
-   "tokens": [
-    "agenci",
-    "german",
-    "giv",
-    "hack",
-    "law",
-    "parliament",
-    "pass",
-    "power",
-    "sabotage",
-    "spy"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "ea103ecfec5a243e"
-   ],
-   "key": "6d5c9880bc8e",
-   "last_seen": "2026-11-14",
-   "title": "Eurovision is finally coming to Asia - meet the stars gearing up to take the stage",
-   "tokens": [
-    "asia",
-    "com",
-    "eurovision",
-    "finally",
-    "gear",
-    "meet",
-    "stage",
-    "stars",
-    "take"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "b1b62d5949006b15"
-   ],
-   "key": "6e019fe6870c",
-   "last_seen": "2026-11-14",
-   "title": "Elections Alberta reprimands Alberta Prosperity Project over advertising during citizen petition process",
-   "tokens": [
-    "advertis",
-    "alberta",
-    "citizen",
-    "dur",
-    "election",
-    "petition",
-    "proces",
-    "project",
-    "prosperity",
-    "reprimand"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "1b8f4fe01539a9ea"
-   ],
-   "key": "6fd7d95e734c",
-   "last_seen": "2026-11-14",
-   "title": "Alberta landowners should be allowed to kill problem grizzly bears, says rural municipalities group",
-   "tokens": [
-    "alberta",
-    "allow",
-    "bears",
-    "grizzly",
-    "group",
-    "kill",
-    "landowner",
-    "municipaliti",
-    "problem",
-    "rural",
-    "should"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "70a631c74f2479ad"
-   ],
-   "key": "6ff579ea4381",
-   "last_seen": "2026-11-14",
-   "title": "Ukraine is running out of options, and Russia knows it",
-   "tokens": [
-    "knows",
-    "option",
-    "runn",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "93d45a4bd0c35e77"
-   ],
-   "key": "7036c61de0f4",
-   "last_seen": "2026-11-14",
-   "title": "CFL commissioner says Quebec City has emerged as leading contender for expansion",
-   "tokens": [
-    "cfl",
-    "city",
-    "commissioner",
-    "contender",
-    "emerg",
-    "expansion",
-    "lead",
-    "quebec"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "eb24a1ccaa691a62"
-   ],
-   "key": "74e8d0a58406",
-   "last_seen": "2026-11-14",
-   "title": "France fend off South African comeback to clinch long-awaited win in Paris",
-   "tokens": [
-    "african",
-    "clinch",
-    "comeback",
-    "fend",
-    "france",
-    "long-await",
-    "off",
-    "paris",
-    "south",
-    "win"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c2fa4e9e37734ee9"
-   ],
-   "key": "75a3fbba8d9e",
-   "last_seen": "2026-11-14",
-   "title": "Aide to fugitive Ukrainian ex-PM wounded in latest Moscow car bombing",
-   "tokens": [
-    "aide",
-    "bomb",
-    "car",
-    "ex-pm",
-    "fugitive",
-    "latest",
-    "moscow",
-    "ukrainian",
-    "wound"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "0e255ae3c599e76f"
-   ],
-   "key": "7ad22419a471",
-   "last_seen": "2026-11-14",
-   "title": "Pochettino bids emotional farewell to US football ahead of Man Utd move",
-   "tokens": [
-    "ahead",
-    "bids",
-    "emotion",
-    "farewell",
-    "football",
-    "man",
-    "move",
-    "pochettino",
-    "us",
-    "utd"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "736f818b1362cc3e"
-   ],
-   "key": "7b05ae7fdb47",
-   "last_seen": "2026-11-14",
-   "title": "Alberta announces royalty program as part of plan to double oilsands production",
-   "tokens": [
-    "alberta",
-    "announc",
-    "double",
-    "oilsand",
-    "part",
-    "plan",
-    "production",
-    "program",
-    "royalty"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "3282dd85400a0635",
-    "a4db15e2b4ef120f"
-   ],
-   "key": "7b95e5bb8483",
-   "last_published": "2026-11-14",
-   "last_seen": "2026-11-14",
-   "title": "Iran says it targeted US military radar in Bahrain in retaliatory strike",
-   "tokens": [
-    "bahrain",
-    "iran",
-    "military",
-    "radar",
-    "retaliatory",
-    "strike",
-    "system",
-    "target",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c5e8add404aa53cc"
-   ],
-   "key": "7cc3b600ef78",
-   "last_seen": "2026-11-14",
-   "title": "Will Trump\u2019s lame duck presidency push him further beyond constraints of the law?",
-   "tokens": [
-    "beyond",
-    "constraint",
-    "duck",
-    "further",
-    "him",
-    "lame",
-    "law",
-    "presidency",
-    "push",
-    "trump"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "49b7f4e09f25e873"
-   ],
-   "key": "7d7d7a1170e9",
-   "last_seen": "2026-11-14",
-   "title": "Nvidia scandal fallout widens as Trump's treasury secretary blames cabinet colleague",
-   "tokens": [
-    "blam",
-    "cabinet",
-    "colleague",
-    "fallout",
-    "nvidia",
-    "scand",
-    "secretary",
-    "treasury",
-    "trump",
-    "widen"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "9dc553019a142b23"
-   ],
-   "key": "806c32e66b10",
-   "last_seen": "2026-11-14",
-   "title": "Former Hamas bodyguard convicted of Birmingham knife crime also wanted in Germany",
-   "tokens": [
-    "also",
-    "birmingham",
-    "bodyguard",
-    "convict",
-    "crime",
-    "former",
-    "germany",
-    "hamas",
-    "knife",
-    "want"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "42e4ac49238fa49b",
-    "a61501fbc50aff18",
-    "ba94a2c3f1ae1f4f"
-   ],
-   "key": "81438d7766a2",
-   "last_published": "2026-11-14",
-   "last_seen": "2026-11-14",
-   "title": "Microsoft says all services 'fully recovered' after global outage",
-   "tokens": [
-    "all",
-    "day-long",
-    "fully",
-    "glob",
-    "government",
-    "hits",
-    "microsoft",
-    "outage",
-    "recover",
-    "restor",
-    "servic"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "865ee0c1d4cb048a"
-   ],
-   "key": "81bbf26cd9a8",
-   "last_seen": "2026-11-14",
-   "title": "Half a million people gather for an open-air mass by Pope Leo in Peru",
-   "tokens": [
-    "gather",
-    "half",
-    "leo",
-    "mass",
-    "million",
-    "open-air",
-    "people",
-    "peru",
-    "pope"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
     "167d5d5b080399c0",
     "ae872c396c96e76e"
    ],
@@ -3024,468 +1756,6 @@
     "seeks",
     "term",
     "third"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "412d1643733cfda5"
-   ],
-   "key": "85b8ba2c7b06",
-   "last_seen": "2026-11-14",
-   "title": "Hungarian authorities uncover $20m during probe of Orb\u00e1n-era minister",
-   "tokens": [
-    "20m",
-    "authoriti",
-    "dur",
-    "hungarian",
-    "minister",
-    "n-era",
-    "orb",
-    "probe",
-    "uncover"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "23e546b71434b77c"
-   ],
-   "key": "8752b9ca481f",
-   "last_seen": "2026-11-14",
-   "title": "France secures thrilling Nations Championship victory over South Africa",
-   "tokens": [
-    "africa",
-    "championship",
-    "france",
-    "nation",
-    "secur",
-    "south",
-    "thrill",
-    "victory"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "da7892f5f31a11e0"
-   ],
-   "key": "88d8d2d77ac0",
-   "last_seen": "2026-11-14",
-   "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
-   "tokens": [
-    "claim",
-    "float",
-    "kill",
-    "membership",
-    "nato",
-    "option",
-    "russia",
-    "three",
-    "ukraine",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "e3f60fea12c21acf"
-   ],
-   "key": "88eb7d595a66",
-   "last_seen": "2026-11-14",
-   "title": "Noel Fielding \u2018horrified and deeply disturbed\u2019 by Russell Brand\u2019s crimes",
-   "tokens": [
-    "brand",
-    "crim",
-    "deeply",
-    "disturb",
-    "field",
-    "horrifi",
-    "noel",
-    "russell"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "919b466f45cc1d07"
-   ],
-   "key": "8965a60e9cf3",
-   "last_seen": "2026-11-14",
-   "title": "US to resume flights after air traffic network failure sparks chaos",
-   "tokens": [
-    "air",
-    "chaos",
-    "failure",
-    "flight",
-    "network",
-    "resume",
-    "spark",
-    "traffic",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "2fd43d584ac3c7c0"
-   ],
-   "key": "8ab82810855b",
-   "last_seen": "2026-11-14",
-   "title": "EXCLUSIVE: Brookfield, CPPIB consortium enters next round in Uniper sales process, sources say",
-   "tokens": [
-    "brookfield",
-    "consortium",
-    "cppib",
-    "enter",
-    "exclusive",
-    "next",
-    "proces",
-    "round",
-    "sales",
-    "sourc",
-    "uniper"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "c509f2f1f7a53af4"
-   ],
-   "key": "8ac4aeed892d",
-   "last_seen": "2026-11-14",
-   "title": "EXCLUSIVE: Ex-Nvidia CEO misled top lawyer on affair with Chinese businesswoman, sources say",
-   "tokens": [
-    "affair",
-    "businesswoman",
-    "ceo",
-    "chinese",
-    "ex-nvidia",
-    "exclusive",
-    "lawyer",
-    "misl",
-    "sourc",
-    "top"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "3a3d7473164ec533"
-   ],
-   "key": "8ac592387c74",
-   "last_seen": "2026-11-14",
-   "title": "Jojo the gorilla has spent his life alone. Can he finally find a companion?",
-   "tokens": [
-    "alone.",
-    "can",
-    "companion",
-    "finally",
-    "find",
-    "gorilla",
-    "he",
-    "jojo",
-    "life",
-    "spent"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "735993b21a18dc66"
-   ],
-   "key": "8b1ead16c520",
-   "last_seen": "2026-11-14",
-   "title": "Greenpeace boulders may delay building of \u00a312bn windfarms in North Sea",
-   "tokens": [
-    "12bn",
-    "boulder",
-    "build",
-    "delay",
-    "greenpeace",
-    "north",
-    "sea",
-    "windfarm"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "dabdfccbee087873"
-   ],
-   "key": "8ba027928bd4",
-   "last_seen": "2026-11-14",
-   "title": "France protests for fifth Saturday against living costs and heavy-handed policing",
-   "tokens": [
-    "against",
-    "costs",
-    "fifth",
-    "france",
-    "heavy-hand",
-    "liv",
-    "polic",
-    "protest",
-    "saturday"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "72ccdc87f4b54891"
-   ],
-   "key": "8f43c1bd013e",
-   "last_seen": "2026-11-14",
-   "title": "City of Osaka warns of data breach impacting 1 million as Japan reels from dozens of cyber incidents",
-   "tokens": [
-    "breach",
-    "city",
-    "cyber",
-    "data",
-    "dozen",
-    "impact",
-    "incident",
-    "japan",
-    "million",
-    "osaka",
-    "reels",
-    "warns"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "ebf9d86ad0b0b7de"
-   ],
-   "key": "961af9e940de",
-   "last_seen": "2026-11-14",
-   "title": "How the Jensen Huang scandal created a headache for business-friendly Singapore",
-   "tokens": [
-    "business-friendly",
-    "creat",
-    "headache",
-    "how",
-    "huang",
-    "jensen",
-    "scand",
-    "singapore"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f9311b37c25b364d"
-   ],
-   "key": "9652d9ff7ef1",
-   "last_seen": "2026-11-14",
-   "title": "Court of Appeal says class-action lawsuit over COVID restrictions 'bound to fail,' overturns certification",
-   "tokens": [
-    "appe",
-    "bound",
-    "certification",
-    "class-action",
-    "court",
-    "covid",
-    "fail",
-    "lawsuit",
-    "overturn",
-    "restriction"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "27f615305efd2467"
-   ],
-   "key": "9759b52ef907",
-   "last_seen": "2026-11-14",
-   "title": "After a summer win, India's Gen Z protesters face a winter of uncertainty",
-   "tokens": [
-    "face",
-    "gen",
-    "india",
-    "protester",
-    "summer",
-    "uncertainty",
-    "win",
-    "winter"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "5fe8dc54e26091e6"
-   ],
-   "key": "97635ef21a56",
-   "last_seen": "2026-11-14",
-   "title": "What we know about China's military exercises around Taiwan",
-   "tokens": [
-    "about",
-    "around",
-    "china",
-    "exercis",
-    "know",
-    "military",
-    "taiwan",
-    "we",
-    "what"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "f94d13ff0c77717d"
-   ],
-   "key": "980bd6a0a40f",
-   "last_seen": "2026-11-14",
-   "title": "The ANC\u2019s implosion was decades in the making",
-   "tokens": [
-    "anc",
-    "decad",
-    "implosion",
-    "mak"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "7c8915ec24c23b44"
-   ],
-   "key": "98f999da071a",
-   "last_seen": "2026-11-14",
-   "title": "How one AI agent exposed five critical enterprise security gaps",
-   "tokens": [
-    "agent",
-    "ai",
-    "critic",
-    "enterprise",
-    "expos",
-    "five",
-    "gaps",
-    "how",
-    "one",
-    "security"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "78a12542999d5d36"
-   ],
-   "key": "9c4d6a8829bc",
-   "last_seen": "2026-11-14",
-   "title": "Turkey and Qatar pledge unified stance against attacks in mutual defence pact",
-   "tokens": [
-    "against",
-    "attack",
-    "defence",
-    "mutu",
-    "pact",
-    "pledge",
-    "qatar",
-    "stance",
-    "turkey",
-    "unifi"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "a18d9c33cf1b6839"
-   ],
-   "key": "9dd8394e4c5c",
-   "last_seen": "2026-11-14",
-   "title": "Hungary seizes $18m cash tied to ex-Orban-era minister in probe",
-   "tokens": [
-    "18m",
-    "cash",
-    "ex-orban-era",
-    "hungary",
-    "minister",
-    "probe",
-    "seiz",
-    "tied"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "86cafb111fce7a93",
-    "8d6a28580c7d9f6c",
-    "8fca9e8bb8359c24",
-    "a75173ff301574b4",
-    "ee4c7a228fe5cb21"
-   ],
-   "key": "a126bd9f872d",
-   "last_published": "2026-11-14",
-   "last_seen": "2026-11-14",
-   "title": "Passengers face further cancellations as US flights slowly resume after ground stop",
-   "tokens": [
-    "all",
-    "cancellation",
-    "data",
-    "equipment",
-    "faa",
-    "face",
-    "flight",
-    "further",
-    "got",
-    "ground",
-    "happen",
-    "lift",
-    "lifts",
-    "nationwide",
-    "official",
-    "old",
-    "our",
-    "outage",
-    "overload",
-    "overwhelm",
-    "passenger",
-    "resume",
-    "router",
-    "slowly",
-    "stop",
-    "suggest",
-    "tech",
-    "trump",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "841377b7806ac5ec"
-   ],
-   "key": "a27af408421f",
-   "last_seen": "2026-11-14",
-   "title": "The Peruvian city that has embraced Pope Leo as one of its own",
-   "tokens": [
-    "city",
-    "embrac",
-    "leo",
-    "one",
-    "own",
-    "peruvian",
-    "pope"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "5619a21f12fd3e1b"
-   ],
-   "key": "a2dcfada3af0",
-   "last_seen": "2026-11-14",
-   "title": "Guardian to follow lives of eight young people in their search for work",
-   "tokens": [
-    "eight",
-    "follow",
-    "guardian",
-    "lives",
-    "people",
-    "search",
-    "work",
-    "young"
    ]
   },
   {
@@ -3514,287 +1784,6 @@
   {
    "first_seen": "2026-11-14",
    "item_ids": [
-    "5a47cf12a376e34e"
-   ],
-   "key": "a33e0801c22b",
-   "last_seen": "2026-11-14",
-   "title": "Cerebras shares surge as forecast raise, surprise profit ease AI spending worries",
-   "tokens": [
-    "ai",
-    "cerebra",
-    "ease",
-    "forecast",
-    "profit",
-    "raise",
-    "shar",
-    "spend",
-    "surge",
-    "surprise",
-    "worri"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "e7b299eff0f699e4"
-   ],
-   "key": "a4c96b78c677",
-   "last_seen": "2026-11-14",
-   "title": "Hungary seizes $19.5m in cash found buried in forests amid graft inquiry",
-   "tokens": [
-    "19.5m",
-    "buri",
-    "cash",
-    "forest",
-    "found",
-    "graft",
-    "hungary",
-    "inquiry",
-    "seiz"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "bea6c8926b2dc6e5"
-   ],
-   "key": "a5ccaba6a115",
-   "last_seen": "2026-11-14",
-   "title": "\ud83d\udd34 US flight authority orders national ground stop over air traffic control 'communication issue'",
-   "tokens": [
-    "air",
-    "authority",
-    "communication",
-    "control",
-    "flight",
-    "ground",
-    "issue",
-    "nation",
-    "order",
-    "stop",
-    "traffic",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "637417af94c9052c"
-   ],
-   "key": "a6c680931122",
-   "last_seen": "2026-11-14",
-   "title": "FBI flash alert says Artex tool automating cyberattacks at \u2018machine speed\u2019",
-   "tokens": [
-    "alert",
-    "artex",
-    "automat",
-    "cyberattack",
-    "fbi",
-    "flash",
-    "machine",
-    "speed",
-    "tool"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "2402b30469bfd587"
-   ],
-   "key": "a89c55551897",
-   "last_seen": "2026-11-14",
-   "title": "Qatar and Turkiye sign a mutual defence pact: What do we know?",
-   "tokens": [
-    "defence",
-    "do",
-    "know",
-    "mutu",
-    "pact",
-    "qatar",
-    "sign",
-    "turkiye",
-    "we",
-    "what"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "898349f0fbd0b097"
-   ],
-   "key": "a8c5748b4091",
-   "last_seen": "2026-11-14",
-   "title": "Could one daily pill narrow the diabetes treatment gap in the Global South?",
-   "tokens": [
-    "daily",
-    "diabet",
-    "gap",
-    "glob",
-    "narrow",
-    "one",
-    "pill",
-    "south",
-    "treatment"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "fdb68417927b50a6"
-   ],
-   "key": "add16382db6d",
-   "last_seen": "2026-11-14",
-   "title": "'Miracle on Mississippi' - All passengers rescued after New Orleans cruise ship collision",
-   "tokens": [
-    "all",
-    "collision",
-    "cruise",
-    "miracle",
-    "mississippi",
-    "orlean",
-    "passenger",
-    "rescu",
-    "ship"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "7b4d7913fd00b870"
-   ],
-   "key": "afc355aeb082",
-   "last_seen": "2026-11-14",
-   "title": "UK-EU breakthrough will allow airport-style checks at Eurotunnel to avoid border \u2018chaos\u2019",
-   "tokens": [
-    "airport-style",
-    "allow",
-    "avoid",
-    "border",
-    "breakthrough",
-    "chaos",
-    "check",
-    "eurotunnel",
-    "uk-eu"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "50179aab4fba9bed"
-   ],
-   "key": "bc3af8a79aff",
-   "last_seen": "2026-11-14",
-   "title": "Gen Z protests: Do Baby Boomers really have it better than young people?",
-   "tokens": [
-    "baby",
-    "better",
-    "boomer",
-    "do",
-    "gen",
-    "people",
-    "protest",
-    "really",
-    "young"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "e3130f190e2ea915"
-   ],
-   "key": "bc9343ea10c6",
-   "last_seen": "2026-11-14",
-   "title": "Rosenberg: Uncompromising Putin ups demands for peace with Ukraine",
-   "tokens": [
-    "demand",
-    "peace",
-    "putin",
-    "rosenberg",
-    "ukraine",
-    "uncompromis",
-    "ups"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "5da1a06c813ded8c"
-   ],
-   "key": "bd8d991b1c53",
-   "last_seen": "2026-11-14",
-   "title": "Estonia bans Russian athletes as backlash intensifies",
-   "tokens": [
-    "athlet",
-    "backlash",
-    "bans",
-    "estonia",
-    "intensifi",
-    "russian"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "1b8b68a0a8e8b9fb"
-   ],
-   "key": "bf6e188140f1",
-   "last_seen": "2026-11-14",
-   "title": "EXCLUSIVE: Iraq turns to trucks to export oil in overland Syrian route revival",
-   "tokens": [
-    "exclusive",
-    "export",
-    "iraq",
-    "oil",
-    "overland",
-    "reviv",
-    "route",
-    "syrian",
-    "truck",
-    "turns"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "6ec396bd8fb323c5"
-   ],
-   "key": "c2d26cebf57a",
-   "last_seen": "2026-11-14",
-   "title": "Siege fuels disease fears in Yemen\u2019s Taiz",
-   "tokens": [
-    "disease",
-    "fears",
-    "fuels",
-    "siege",
-    "taiz",
-    "yemen"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "0ef880800537adb7"
-   ],
-   "key": "c48fbe91f05e",
-   "last_seen": "2026-11-14",
-   "title": "Lethbridge company fined $350K following 2024 worker death at McCain Foods plant",
-   "tokens": [
-    "2024",
-    "350k",
-    "company",
-    "death",
-    "fined",
-    "follow",
-    "foods",
-    "lethbridge",
-    "mccain",
-    "plant",
-    "worker"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
     "28fa12b792d092a0",
     "dfa2f6c3eb514949"
    ],
@@ -3813,410 +1802,6 @@
     "us",
     "walks",
     "win"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "89879a69c60f85e7"
-   ],
-   "key": "ca79bbd5b742",
-   "last_seen": "2026-11-14",
-   "title": "Russia is \u2018setting traps\u2019 in Ukraine talks, EU foreign policy chief warns",
-   "tokens": [
-    "chief",
-    "eu",
-    "foreign",
-    "policy",
-    "russia",
-    "sett",
-    "talks",
-    "traps",
-    "ukraine",
-    "warns"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "4ac0af864ab3aea6"
-   ],
-   "key": "cdd16ca44124",
-   "last_seen": "2026-11-14",
-   "title": "UN says 25 seafarers killed in, around Hormuz since US-Israel war on Iran",
-   "tokens": [
-    "25",
-    "around",
-    "hormuz",
-    "iran",
-    "kill",
-    "seafarer",
-    "since",
-    "un",
-    "us-israel",
-    "war"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "84168e02a7483c38"
-   ],
-   "key": "cef172145512",
-   "last_seen": "2026-11-14",
-   "title": "Philippine court orders arrest of jailed, US-wanted celebrity preacher",
-   "tokens": [
-    "arrest",
-    "celebrity",
-    "court",
-    "jail",
-    "order",
-    "philippine",
-    "preacher",
-    "us-want"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "9056b4d75f77598c"
-   ],
-   "key": "cff86f52e9ce",
-   "last_seen": "2026-11-14",
-   "title": "New facilities in Laos and Cambodia: Is China expanding its military presence in Southeast Asia?",
-   "tokens": [
-    "asia",
-    "cambodia",
-    "china",
-    "expand",
-    "faciliti",
-    "laos",
-    "military",
-    "presence",
-    "southeast"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "4711ab322dc99e5c"
-   ],
-   "key": "d0bea2d983d1",
-   "last_seen": "2026-11-14",
-   "title": "Snowbirds set to fly iconic jets for last time this weekend",
-   "tokens": [
-    "fly",
-    "iconic",
-    "jets",
-    "last",
-    "set",
-    "snowbird",
-    "time",
-    "weekend"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "de3c137903859ae9"
-   ],
-   "key": "d3600f22bea1",
-   "last_seen": "2026-11-14",
-   "title": "Stuart Bonds made \u2018racist\u2019 and \u2018divisive\u2019 comments. But One Nation is showing no sign of dumping the NSW candidate",
-   "tokens": [
-    "bonds",
-    "candidate",
-    "comments.",
-    "divisive",
-    "dump",
-    "made",
-    "nation",
-    "no",
-    "nsw",
-    "one",
-    "racist",
-    "show",
-    "sign",
-    "stuart"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "9de4c5255cd37771"
-   ],
-   "key": "d383f79238be",
-   "last_seen": "2026-11-14",
-   "title": "EXCLUSIVE: Investors flock to Anthropic IPO but question durability of AI lead",
-   "tokens": [
-    "ai",
-    "anthropic",
-    "durability",
-    "exclusive",
-    "flock",
-    "investor",
-    "ipo",
-    "lead",
-    "question"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "6871622e07078d7b"
-   ],
-   "key": "d4265a308826",
-   "last_seen": "2026-11-14",
-   "title": "Southeast Asian leaders to meet as Trump visit highlights trade disruption",
-   "tokens": [
-    "asian",
-    "disruption",
-    "highlight",
-    "leader",
-    "meet",
-    "southeast",
-    "trade",
-    "trump",
-    "visit"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "7519279815e4b650"
-   ],
-   "key": "d5ae9826e14a",
-   "last_seen": "2026-11-14",
-   "title": "Great Outdoors Comedy Festival organizer announces bankruptcy",
-   "tokens": [
-    "announc",
-    "bankruptcy",
-    "comedy",
-    "festiv",
-    "great",
-    "organizer",
-    "outdoor"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "bd25f08848575b09"
-   ],
-   "key": "d748d5caaa30",
-   "last_seen": "2026-11-14",
-   "title": "Tanker collides with cruise ship on Mississippi in New Orleans",
-   "tokens": [
-    "collid",
-    "cruise",
-    "mississippi",
-    "orlean",
-    "ship",
-    "tanker"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "6756af101ccd97a8"
-   ],
-   "key": "d84b1d48eb79",
-   "last_seen": "2026-11-14",
-   "title": "Setback for SpaceX Starship rocket's double-catch test",
-   "tokens": [
-    "double-catch",
-    "rocket",
-    "setback",
-    "spacex",
-    "starship",
-    "test"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "6679984f7ed6c3fb"
-   ],
-   "key": "d94894af4007",
-   "last_seen": "2026-11-14",
-   "title": "SpaceX not being honest about \u2018political\u2019 reasons for slowing Starshield, says Zelenskyy",
-   "tokens": [
-    "about",
-    "being",
-    "honest",
-    "politic",
-    "reason",
-    "slow",
-    "spacex",
-    "starshield",
-    "zelenskyy"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "19442dc24f6da9d7"
-   ],
-   "key": "dadc1c4aa664",
-   "last_seen": "2026-11-14",
-   "title": "German military drone operations disrupted by cyberattack",
-   "tokens": [
-    "cyberattack",
-    "disrupt",
-    "drone",
-    "german",
-    "military",
-    "operation"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "ff3fa2cedfe4da38"
-   ],
-   "key": "de11a566651c",
-   "last_seen": "2026-11-14",
-   "title": "University of Texas at Arlington warns personal information stolen during cyberattack",
-   "tokens": [
-    "arlington",
-    "cyberattack",
-    "dur",
-    "information",
-    "person",
-    "stolen",
-    "texas",
-    "university",
-    "warns"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "23c90df4ddc4221f"
-   ],
-   "key": "ea709d89fff7",
-   "last_seen": "2026-11-14",
-   "title": "Airport chaos continues after US ground stop lifted \u2013 as it happened",
-   "tokens": [
-    "airport",
-    "chaos",
-    "continu",
-    "ground",
-    "happen",
-    "lift",
-    "stop",
-    "us"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "cc9b3440cdb37a3f"
-   ],
-   "key": "eabdc6ef9b9d",
-   "last_seen": "2026-11-14",
-   "title": "Nearly $20m found in Hungary\u2019s forests, buildings amid corruption probe",
-   "tokens": [
-    "20m",
-    "building",
-    "corruption",
-    "forest",
-    "found",
-    "hungary",
-    "nearly",
-    "probe"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "ea88a8036fe711d6"
-   ],
-   "key": "ecc53911630c",
-   "last_seen": "2026-11-14",
-   "title": "Sabalenka crashes out of season-ending WTA Finals after losing to Svitolina",
-   "tokens": [
-    "crash",
-    "final",
-    "los",
-    "sabalenka",
-    "season-end",
-    "svitolina",
-    "wta"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "80808f4f114e6ddb"
-   ],
-   "key": "f14af4a9af1a",
-   "last_seen": "2026-11-14",
-   "title": "South Sudan postpones first-ever national elections until February",
-   "tokens": [
-    "election",
-    "february",
-    "first-ever",
-    "nation",
-    "postpon",
-    "south",
-    "sudan",
-    "until"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "2f046ff963179209"
-   ],
-   "key": "f39128034cfa",
-   "last_seen": "2026-11-14",
-   "title": "France's school principals say threats and violence have become unbearable",
-   "tokens": [
-    "become",
-    "france",
-    "principal",
-    "school",
-    "threat",
-    "unbearable",
-    "violence"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "efcd734e294a1041"
-   ],
-   "key": "f80010f39474",
-   "last_seen": "2026-11-14",
-   "title": "Trezor confirms crypto-stealing implants in three wallets, releases fix",
-   "tokens": [
-    "confirm",
-    "crypto-steal",
-    "fix",
-    "implant",
-    "releas",
-    "three",
-    "trezor",
-    "wallet"
-   ]
-  },
-  {
-   "first_seen": "2026-11-14",
-   "item_ids": [
-    "0deca8ec905a0ff7"
-   ],
-   "key": "fbb4c0159065",
-   "last_seen": "2026-11-14",
-   "title": "Warner accuses Cricket Australia of \u2018cover-up\u2019 in ball-tampering scandal",
-   "tokens": [
-    "accus",
-    "australia",
-    "ball-tamper",
-    "cover-up",
-    "cricket",
-    "scand",
-    "warner"
    ]
   },
   {
@@ -8391,17 +5976,22 @@
   {
    "first_seen": "2026-11-16",
    "item_ids": [
-    "40c76eb04edd8ce7"
+    "40c76eb04edd8ce7",
+    "9c2cc9671e448ec4"
    ],
    "key": "e6c19933c9b4",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-29",
    "title": "YARA-X 1.23.0 Release, (Sun, Nov 15th)",
    "tokens": [
     "1.23.0",
+    "1.24.0",
+    "1.25.0",
     "15th",
+    "29th",
     "nov",
     "release",
     "sun",
+    "xa",
     "yara-x"
    ]
   },
@@ -23668,18 +21258,22 @@
   {
    "first_seen": "2026-11-22",
    "item_ids": [
-    "7f2652693b649212"
+    "7f2652693b649212",
+    "b38db5d0d8602072"
    ],
    "key": "6902f2f60c01",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-29",
    "title": "Thailand plans to block exports of chemicals used in Myanmar rare earth mining, Asia News",
    "tokens": [
     "asia",
+    "ban",
     "block",
     "chemical",
     "earth",
     "export",
+    "issue",
     "min",
+    "monday",
     "myanmar",
     "news",
     "plans",
@@ -25009,7 +22603,7 @@
     "5b70092ca5a87ec7"
    ],
    "key": "f537e3f7ea5f",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "India\u2019s Youth Congress brings its Instagram fight to Meta\u2019s doorstep",
    "tokens": [
     "bring",
@@ -28118,18 +25712,23 @@
   {
    "first_seen": "2026-11-24",
    "item_ids": [
+    "4c86c2d0219a3c0f",
     "b0c82564616ce4c6"
    ],
    "key": "4f44d864f61a",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-29",
    "title": "Spain set to head to polls in snap election that could boost far right",
    "tokens": [
     "boost",
     "election",
+    "enter",
     "far",
+    "government",
     "head",
+    "open",
     "polls",
     "right",
+    "see",
     "set",
     "snap",
     "spain"
@@ -33827,20 +31426,25 @@
   {
    "first_seen": "2026-11-26",
    "item_ids": [
-    "1c7bbcee76a76b64"
+    "1c7bbcee76a76b64",
+    "ec90b87d72c7b2a3"
    ],
    "key": "0816f0f91edf",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space",
    "tokens": [
+    "ai",
     "authoriz",
     "center",
     "data",
     "deploy",
+    "many",
     "million",
     "satellit",
+    "so",
     "space",
     "spacex",
+    "unknown",
     "us"
    ]
   },
@@ -33867,21 +31471,26 @@
   {
    "first_seen": "2026-11-26",
    "item_ids": [
-    "c61a463d7d7edb68"
+    "c61a463d7d7edb68",
+    "ff4c5612ba861a86"
    ],
    "key": "0d462032d86c",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "title": "Powerful US storm forces historic postponement of New York's Thanksgiving Day Parade",
    "tokens": [
+    "100th",
     "day",
     "forc",
     "historic",
+    "macy",
     "parade",
     "postponement",
     "powerful",
+    "return",
     "storm",
     "thanksgiv",
     "us",
+    "year",
     "york"
    ]
   },
@@ -34479,18 +32088,22 @@
   {
    "first_seen": "2026-11-26",
    "item_ids": [
-    "01a5a99362954125"
+    "01a5a99362954125",
+    "b0801872826021cd"
    ],
    "key": "3dc6b07d2856",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "title": "Myanmar refuses to comply with parts of ICJ genocide ruling",
    "tokens": [
     "comply",
     "genocide",
     "icj",
     "myanmar",
+    "nationalist",
     "parts",
+    "protest",
     "refus",
+    "rohingya",
     "rul"
    ]
   },
@@ -36763,19 +34376,24 @@
    "first_seen": "2026-11-27",
    "item_ids": [
     "34a04aa6806b5c9c",
-    "41e97f6bfde1ee28"
+    "41e97f6bfde1ee28",
+    "739dec1aaadf89ec"
    ],
    "key": "0e675da0dd74",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Threat from China looms large over Taiwan\u2019s local elections",
    "tokens": [
     "await",
     "china",
     "election",
+    "gains",
     "large",
     "local",
     "looms",
+    "makes",
+    "party",
     "result",
+    "rul",
     "taiwan",
     "threat",
     "watch"
@@ -39622,18 +37240,29 @@
   {
    "first_seen": "2026-11-28",
    "item_ids": [
-    "ec89f0560f504921"
+    "a34c4236bcf75c85",
+    "ec89f0560f504921",
+    "ef5d554b2ee4695b"
    ],
    "key": "430bbf1a006b",
-   "last_seen": "2026-11-28",
+   "last_published": "2026-11-29",
+   "last_seen": "2026-11-29",
    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
    "tokens": [
+    "charity",
     "clinic",
+    "condemn",
+    "decin",
+    "drone",
+    "fronti",
     "gaza",
     "israeli",
     "kill",
     "medic",
     "msf",
+    "outside",
+    "res",
+    "sans",
     "staff",
     "strike",
     "two"
@@ -40355,7 +37984,7 @@
     "a73fdec89d52dece"
    ],
    "key": "95e1e8feac43",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
    "tokens": [
     "adhd",
@@ -40431,7 +38060,7 @@
     "8b5bc555b906b190"
    ],
    "key": "9f9b7df320e2",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
    "tokens": [
     "10",
@@ -40843,12 +38472,14 @@
   {
    "first_seen": "2026-11-28",
    "item_ids": [
+    "140fd65664aeff48",
     "ac660dfea8466301",
-    "d7e4c6c06a68be3e"
+    "d7e4c6c06a68be3e",
+    "dd56a60f6737bc89"
    ],
    "key": "bc03e26cb67d",
    "last_published": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Israeli \u2018direct hit \u2018on Doctors Without Borders Gaza clinic kills 2 staff",
    "tokens": [
     "border",
@@ -40856,9 +38487,13 @@
     "direct",
     "doctor",
     "gaza",
+    "hamas",
     "hit",
+    "israel",
     "israeli",
     "kills",
+    "links",
+    "medic",
     "staff",
     "strike",
     "two",
@@ -40928,10 +38563,11 @@
    "first_seen": "2026-11-28",
    "item_ids": [
     "3205cd57da8fa9b0",
-    "9c1fdd017471886e"
+    "9c1fdd017471886e",
+    "a1b0ef60278b8802"
    ],
    "key": "c4c3913dabd2",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "France holds nationwide protests against violence towards women",
    "tokens": [
     "against",
@@ -41246,10 +38882,11 @@
   {
    "first_seen": "2026-11-28",
    "item_ids": [
+    "d07a4c6e3b94c7aa",
     "d81fee9e659901d8"
    ],
    "key": "e4fd3b037778",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Air Force Cloud One Breach: Updates Blocked, Migration Paused, Scope Unknown",
    "tokens": [
     "air",
@@ -41257,10 +38894,14 @@
     "breach",
     "cloud",
     "force",
+    "hacker",
+    "halt",
     "migration",
     "one",
     "paus",
     "scope",
+    "software",
+    "system",
     "unknown",
     "updat"
    ]
@@ -41413,12 +39054,15 @@
   {
    "first_seen": "2026-11-28",
    "item_ids": [
+    "0241982f4f0932a4",
     "13703c88841dcbc0"
    ],
    "key": "eb7fb42b22fa",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
    "tokens": [
+    "acces",
+    "allege",
     "breach",
     "code",
     "confirm",
@@ -41427,6 +39071,7 @@
     "incident",
     "report",
     "sap",
+    "security",
     "software",
     "source"
    ]
@@ -41437,7 +39082,7 @@
     "b40213c8f5805349"
    ],
    "key": "eca0e29d8c5e",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "title": "Spain to vote in election that could put far right in power for first time since Franco",
    "tokens": [
     "election",
@@ -41450,6 +39095,7 @@
     "since",
     "spain",
     "time",
+    "vot",
     "vote"
    ]
   },
@@ -41608,12 +39254,2304 @@
     "take",
     "wealthiest"
    ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "a1c851cf032b0cbd"
+   ],
+   "key": "01e9d6cb786b",
+   "last_seen": "2026-11-29",
+   "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province, Asia News",
+   "tokens": [
+    "asia",
+    "challeng",
+    "chinese",
+    "illeg",
+    "news",
+    "northern",
+    "off",
+    "philippin",
+    "province",
+    "survey",
+    "vessel"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "9a2c930e0d51b26d"
+   ],
+   "key": "065d99ac3011",
+   "last_seen": "2026-11-29",
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "tokens": [
+    "arms",
+    "debate",
+    "eas",
+    "export",
+    "neutrality",
+    "rules",
+    "swiss",
+    "vote"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "a1f10e5342f1dbc2",
+    "ba28f9f9451b61f9"
+   ],
+   "key": "1207f1880c51",
+   "last_seen": "2026-11-29",
+   "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+   "tokens": [
+    "ces",
+    "debut",
+    "electronic",
+    "first",
+    "gears",
+    "humanoid",
+    "january",
+    "readi",
+    "robot",
+    "samsung"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "01ce1159b5ad9d1f"
+   ],
+   "key": "16467f3fb872",
+   "last_seen": "2026-11-29",
+   "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
+   "tokens": [
+    "against",
+    "iranian",
+    "israeli",
+    "match",
+    "opponent",
+    "player",
+    "tenni",
+    "withdraw",
+    "yazdani"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "db9e1de7767d7da0"
+   ],
+   "key": "170cdf2c5a24",
+   "last_seen": "2026-11-29",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "tokens": [
+    "board",
+    "breach",
+    "chang",
+    "college",
+    "confirm",
+    "data",
+    "password",
+    "unauthoriz"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "57ec1e5f863b75e9"
+   ],
+   "key": "1b110a27a771",
+   "last_seen": "2026-11-29",
+   "title": "Ukraine restricts reporting on impact of Russian strikes",
+   "tokens": [
+    "impact",
+    "report",
+    "restrict",
+    "russian",
+    "strik",
+    "ukraine"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "8754918e77039c9a"
+   ],
+   "key": "2289489c7621",
+   "last_seen": "2026-11-29",
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "tokens": [
+    "2026",
+    "29th",
+    "challenge",
+    "hack",
+    "holiday",
+    "nov",
+    "now",
+    "open",
+    "sun"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "44fc94fda0edfae7"
+   ],
+   "key": "28b5c999cdba",
+   "last_seen": "2026-11-29",
+   "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
+   "tokens": [
+    "coalition",
+    "eisenkot",
+    "israel",
+    "leadership",
+    "meet",
+    "netanyahu",
+    "rival",
+    "talks"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "f51f5d5c9d1106f6"
+   ],
+   "key": "2b71593e4241",
+   "last_seen": "2026-11-29",
+   "title": "Spanish journalist assaulted by Israeli settlers",
+   "tokens": [
+    "assault",
+    "israeli",
+    "journalist",
+    "settler",
+    "spanish"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "38d7ca68fb4c23d5"
+   ],
+   "key": "2e1cb0a3ee23",
+   "last_seen": "2026-11-29",
+   "title": "David Lisnard: \u2018Pacman\u2019 of the French Presidential Race",
+   "tokens": [
+    "david",
+    "french",
+    "lisnard",
+    "pacman",
+    "presidenti",
+    "race"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "7be43de7275e3a45"
+   ],
+   "key": "2fd5f0732eaa",
+   "last_seen": "2026-11-29",
+   "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
+   "tokens": [
+    "alleg",
+    "american",
+    "attack",
+    "cair",
+    "crime",
+    "died",
+    "driver",
+    "hate",
+    "somali",
+    "uber"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "89805a58c5e6c4cc"
+   ],
+   "key": "32d4c8c33ad3",
+   "last_seen": "2026-11-29",
+   "title": "Is there still hope for democracy in the Middle East?",
+   "tokens": [
+    "democracy",
+    "east",
+    "hope",
+    "middle",
+    "still",
+    "there"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "19aaee4d986be758",
+    "806f06d18a7dd6db"
+   ],
+   "key": "3364165142d2",
+   "last_seen": "2026-11-29",
+   "title": "Hackers infiltrated the Cloud One control layer, the U.S. Air Force's cloud platform, according to Reuters.",
+   "tokens": [
+    "accord",
+    "air",
+    "cloud",
+    "control",
+    "force",
+    "hacker",
+    "infiltrat",
+    "layer",
+    "one",
+    "platform",
+    "primary",
+    "reuters.",
+    "u.s."
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "4718df2f50f72470"
+   ],
+   "key": "354899c7b9e9",
+   "last_seen": "2026-11-29",
+   "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+   "tokens": [
+    "eisenkot",
+    "first",
+    "israel",
+    "netanyahu",
+    "pm",
+    "premiership",
+    "propos",
+    "rival",
+    "rotat",
+    "serve"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "6edaead775a1dd80"
+   ],
+   "key": "3936877cb448",
+   "last_seen": "2026-11-29",
+   "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+   "tokens": [
+    "2-1",
+    "alav",
+    "bellingham",
+    "defeat",
+    "jude",
+    "la",
+    "liga",
+    "madrid",
+    "off",
+    "real",
+    "sent"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "c0da4664392e0f5d"
+   ],
+   "key": "3e8a28a48dec",
+   "last_seen": "2026-11-29",
+   "title": "Rodrigo Duterte\u2019s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "tokens": [
+    "against",
+    "begin",
+    "charg",
+    "crim",
+    "duterte",
+    "fac",
+    "former",
+    "humanity",
+    "icc",
+    "philippine",
+    "president",
+    "rodrigo",
+    "trial"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "330fcf74332fde0b"
+   ],
+   "key": "3e9075280be8",
+   "last_seen": "2026-11-29",
+   "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+   "tokens": [
+    "ali",
+    "azerbaijan",
+    "bars",
+    "behind",
+    "karimli",
+    "leader",
+    "opposition",
+    "year"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "83ca4dc2c38660d4"
+   ],
+   "key": "3f8fd18387f2",
+   "last_seen": "2026-11-29",
+   "title": "Israeli leadership rivals hold talks to break election deadlock",
+   "tokens": [
+    "break",
+    "deadlock",
+    "election",
+    "hold",
+    "israeli",
+    "leadership",
+    "rival",
+    "talks"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "9a6f1400c8f26946"
+   ],
+   "key": "40894dd2e6e7",
+   "last_seen": "2026-11-29",
+   "title": "Russian convoy reroutes in Mediterranean after Benghazi drone strike",
+   "tokens": [
+    "benghazi",
+    "convoy",
+    "drone",
+    "mediterranean",
+    "rerout",
+    "russian",
+    "strike"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "73e521bf3cd1e5f3"
+   ],
+   "key": "416e45303296",
+   "last_seen": "2026-11-29",
+   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "tokens": [
+    "capture",
+    "claim",
+    "kill",
+    "moscow",
+    "russian",
+    "strik",
+    "three",
+    "ukraine",
+    "village"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "13380afeb5e3c853"
+   ],
+   "key": "45c028c99fad",
+   "last_seen": "2026-11-29",
+   "title": "Why Spain's election is so important",
+   "tokens": [
+    "election",
+    "important",
+    "so",
+    "spain",
+    "why"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "a59e20d7794d60d9"
+   ],
+   "key": "472df6ba0f73",
+   "last_seen": "2026-11-29",
+   "title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock",
+   "tokens": [
+    "attack",
+    "deadlock",
+    "oil",
+    "pric",
+    "rise",
+    "ship",
+    "talks",
+    "us-iran"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "e40c1cfae896c319"
+   ],
+   "key": "484132e73b04",
+   "last_seen": "2026-11-29",
+   "title": "France and seven other countries call for Palestinian elections in early 2027",
+   "tokens": [
+    "2027",
+    "call",
+    "countri",
+    "early",
+    "election",
+    "france",
+    "other",
+    "palestinian",
+    "seven"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "75696c10c79d9f56"
+   ],
+   "key": "49b54876bf00",
+   "last_seen": "2026-11-29",
+   "title": "Spain votes in snap election dominated by housing and immigration issues",
+   "tokens": [
+    "dominat",
+    "election",
+    "hous",
+    "immigration",
+    "issu",
+    "snap",
+    "spain",
+    "votes"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "aae93de8559c412e"
+   ],
+   "key": "49cb655540a4",
+   "last_seen": "2026-11-29",
+   "title": "Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019 \u2013 as it happened",
+   "tokens": [
+    "acknowledge",
+    "allan",
+    "andrew",
+    "daniel",
+    "happen",
+    "jacinta",
+    "labor",
+    "time",
+    "tough"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "084cbe75d1e3ee32"
+   ],
+   "key": "4a2dff649b8e",
+   "last_seen": "2026-11-29",
+   "title": "Labour consider charging licence fee to Netflix viewers, reports say \u2013 UK politics live",
+   "tokens": [
+    "charg",
+    "consider",
+    "fee",
+    "labour",
+    "licence",
+    "live",
+    "netflix",
+    "politic",
+    "report",
+    "uk",
+    "viewer"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "b14065a1d685835a"
+   ],
+   "key": "4bd0d12f5564",
+   "last_seen": "2026-11-29",
+   "title": "Senegal's Abdallah Sima scores fives as heroic Lens rally past Angers",
+   "tokens": [
+    "abdallah",
+    "anger",
+    "fives",
+    "heroic",
+    "lens",
+    "past",
+    "rally",
+    "scor",
+    "seneg",
+    "sima"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "8b0b00e85f4bb017"
+   ],
+   "key": "4be467931588",
+   "last_seen": "2026-11-29",
+   "title": "The unlikely hobby bringing young people back into nature",
+   "tokens": [
+    "back",
+    "bring",
+    "hobby",
+    "nature",
+    "people",
+    "unlikely",
+    "young"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "e26e152631aebe16"
+   ],
+   "key": "4c65d4059baa",
+   "last_seen": "2026-11-29",
+   "title": "\u2018Historic moment\u2019 as Europe to decide on continent\u2019s first human space programme",
+   "tokens": [
+    "continent",
+    "decide",
+    "europe",
+    "first",
+    "historic",
+    "human",
+    "moment",
+    "programme",
+    "space"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "cde025568e773cfc"
+   ],
+   "key": "4c7d840a51b7",
+   "last_seen": "2026-11-29",
+   "title": "Zelenskyy says Ukraine respects Libya\u2019s sovereignty after Russian ships hit",
+   "tokens": [
+    "hit",
+    "libya",
+    "respect",
+    "russian",
+    "ships",
+    "sovereignty",
+    "ukraine",
+    "zelenskyy"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d0b0038285e12620"
+   ],
+   "key": "4c92f1bc566e",
+   "last_seen": "2026-11-29",
+   "title": "Danielle Smith walks back health minister's comments on abortion 'review'",
+   "tokens": [
+    "abortion",
+    "back",
+    "comment",
+    "danielle",
+    "health",
+    "minister",
+    "review",
+    "smith",
+    "walks"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "53926fde7f1f1cd8"
+   ],
+   "key": "4daa8a99a8b4",
+   "last_seen": "2026-11-29",
+   "title": "Distilling US AI Models Gets Harder: GLM-5.5 Slips",
+   "tokens": [
+    "ai",
+    "distill",
+    "gets",
+    "glm-5.5",
+    "harder",
+    "model",
+    "slips",
+    "us"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "fb7c0040b0a5dfcd"
+   ],
+   "key": "4ebc0f3984b5",
+   "last_seen": "2026-11-29",
+   "title": "Labor insiders say Victorian election result shows party \u2018consumed by its own hubris\u2019",
+   "tokens": [
+    "consum",
+    "election",
+    "hubri",
+    "insider",
+    "labor",
+    "own",
+    "party",
+    "result",
+    "shows",
+    "victorian"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "15eb69b0e203adae",
+    "c9b1a173bd499671"
+   ],
+   "key": "55f9735d17a7",
+   "last_seen": "2026-11-29",
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "tokens": [
+    "award",
+    "bars",
+    "costa",
+    "country",
+    "enter",
+    "palestinian",
+    "rapporteur",
+    "rica",
+    "speci",
+    "territori",
+    "un"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "805a5265d7d9567b"
+   ],
+   "key": "5933dbf681e9",
+   "last_seen": "2026-11-29",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "tokens": [
+    "dozen",
+    "kill",
+    "military",
+    "myanmar",
+    "school",
+    "strik",
+    "venue",
+    "wedd"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "46a602ab69ae89f2"
+   ],
+   "key": "5b0609ac2d71",
+   "last_seen": "2026-11-29",
+   "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "tokens": [
+    "bank",
+    "economy",
+    "industri",
+    "israeli",
+    "palestinian",
+    "settler",
+    "strangl",
+    "west"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "892e59a78dca785e"
+   ],
+   "key": "5c6ea2ec78c3",
+   "last_seen": "2026-11-29",
+   "title": "Reconstruction: How America rewrote the end of slavery",
+   "tokens": [
+    "america",
+    "end",
+    "how",
+    "reconstruction",
+    "rewrote",
+    "slavery"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "798eab8c4c9527e9",
+    "d57b0623e7d9ccab"
+   ],
+   "key": "5df186cf80cb",
+   "last_seen": "2026-11-29",
+   "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+   "tokens": [
+    "chiang",
+    "election",
+    "kuomintang",
+    "mayor",
+    "race",
+    "re-elect",
+    "taipei",
+    "tight",
+    "wan-an"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "517023de0f4d69d5"
+   ],
+   "key": "5f7f16fc2136",
+   "last_seen": "2026-11-29",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected",
+   "tokens": [
+    "cyberattack",
+    "department",
+    "hit",
+    "payment",
+    "pension",
+    "servic",
+    "uk",
+    "unaffect"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d4ab2da257ed61c8"
+   ],
+   "key": "5facf58f1fa6",
+   "last_seen": "2026-11-29",
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "tokens": [
+    "ai",
+    "belgian",
+    "centre",
+    "construction",
+    "data",
+    "google",
+    "halts",
+    "illeg"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "cd7ab2160d43f450"
+   ],
+   "key": "60f7fc9fa384",
+   "last_seen": "2026-11-29",
+   "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
+   "tokens": [
+    "asia",
+    "cup",
+    "final",
+    "lanka",
+    "live",
+    "pakistan",
+    "ris",
+    "sri",
+    "stars",
+    "vs"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "fec31a0ef7ccd494"
+   ],
+   "key": "629e66cbbfd8",
+   "last_published": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+   "tokens": [
+    "coalition",
+    "houthi",
+    "saudi-l",
+    "strik",
+    "target",
+    "yemen"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "db367a35fb282de9"
+   ],
+   "key": "63323e9648ff",
+   "last_seen": "2026-11-29",
+   "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+   "tokens": [
+    "belgian",
+    "build",
+    "cease",
+    "datacentre",
+    "google",
+    "lack",
+    "permit",
+    "plann",
+    "told"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "46045cffe02ce077"
+   ],
+   "key": "65ff3200d631",
+   "last_seen": "2026-11-29",
+   "title": "Coffee, office and photos with the police commissioner: Jess Wilson \u2018straight to work\u2019 after Victorian election win",
+   "tokens": [
+    "coffee",
+    "commissioner",
+    "election",
+    "jess",
+    "office",
+    "photo",
+    "police",
+    "straight",
+    "victorian",
+    "wilson",
+    "win",
+    "work"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "34e82d5b6242b3ad"
+   ],
+   "key": "66b34b11256b",
+   "last_seen": "2026-11-29",
+   "title": "Most followed golfers in world revealed with Bryson DeChambeau beating PGA Tour rivals including Rory McIlroy",
+   "tokens": [
+    "beat",
+    "bryson",
+    "dechambeau",
+    "follow",
+    "golfer",
+    "includ",
+    "mcilroy",
+    "most",
+    "pga",
+    "reveal",
+    "rival",
+    "rory",
+    "tour",
+    "world"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "9405d37d76568a23"
+   ],
+   "key": "67aa8ab3623f",
+   "last_seen": "2026-11-29",
+   "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+   "tokens": [
+    "explain",
+    "irish",
+    "lock",
+    "promise",
+    "reform",
+    "row",
+    "tear",
+    "triple"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "1d8a7d4acb6cfed8"
+   ],
+   "key": "6816263b4950",
+   "last_seen": "2026-11-29",
+   "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+   "tokens": [
+    "85",
+    "beach",
+    "boys",
+    "co-founder",
+    "dies",
+    "frontman",
+    "love",
+    "mike"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "47ec02355d2d9c3d"
+   ],
+   "key": "689fe87f9c4e",
+   "last_seen": "2026-11-29",
+   "title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+   "tokens": [
+    "6.7",
+    "62",
+    "km",
+    "nnw",
+    "russia",
+    "yelizovo"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "bfe0a32c0de1691e"
+   ],
+   "key": "6a19d016acc7",
+   "last_seen": "2026-11-29",
+   "title": "Credit rating agency S&P may downgrade France's credit rating",
+   "tokens": [
+    "agency",
+    "credit",
+    "downgrade",
+    "france",
+    "rat"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d77d24615220a1bf"
+   ],
+   "key": "6ad822085c06",
+   "last_seen": "2026-11-29",
+   "title": "Fate of Iran Peace Talks Uncertain as Deadline Approaches for End of Ceasefire",
+   "tokens": [
+    "approach",
+    "ceasefire",
+    "deadline",
+    "end",
+    "fate",
+    "iran",
+    "peace",
+    "talks",
+    "uncertain"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "035c1668d39a8ece"
+   ],
+   "key": "6d60bf397b8a",
+   "last_seen": "2026-11-29",
+   "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+   "tokens": [
+    "climate",
+    "crackdown",
+    "crisi",
+    "displac",
+    "guatemalan",
+    "hopes",
+    "shatter",
+    "trump",
+    "us"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "ea80e5b96f2c85b1"
+   ],
+   "key": "74d3cc9f78b8",
+   "last_seen": "2026-11-29",
+   "title": "Spain votes as far right eyes first government role in half a century",
+   "tokens": [
+    "century",
+    "eyes",
+    "far",
+    "first",
+    "government",
+    "half",
+    "right",
+    "role",
+    "spain",
+    "votes"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "05e9c2a7e3db1954"
+   ],
+   "key": "7544cffce1d9",
+   "last_seen": "2026-11-29",
+   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "tokens": [
+    "10",
+    "110",
+    "afghanistan",
+    "eastern",
+    "explosion",
+    "kills",
+    "school",
+    "wound"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "7ea881c678ec23a5"
+   ],
+   "key": "75903bc2f05f",
+   "last_seen": "2026-11-29",
+   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "tokens": [
+    "beij",
+    "critic",
+    "fends",
+    "hold",
+    "mayoralty",
+    "off",
+    "opposition",
+    "taipei",
+    "taiwan"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "fadec3e37e1ec3e1"
+   ],
+   "key": "7646faa6b42a",
+   "last_seen": "2026-11-29",
+   "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
+   "tokens": [
+    "annu",
+    "candidat",
+    "clean",
+    "gener",
+    "meet",
+    "sweep",
+    "ucp",
+    "unity"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "dce7931f64283185"
+   ],
+   "key": "7929937d3097",
+   "last_published": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "tokens": [
+    "30",
+    "airstrik",
+    "kill",
+    "least",
+    "market",
+    "military",
+    "myanmar",
+    "wedd"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "5d037d755872a3f0"
+   ],
+   "key": "7a3a29ef0edf",
+   "last_seen": "2026-11-29",
+   "title": "Channel 4\u2019s decision to platform Huw Edwards \u2018disappointing\u2019, Lucy Powell says",
+   "tokens": [
+    "channel",
+    "decision",
+    "disappoint",
+    "edward",
+    "huw",
+    "lucy",
+    "platform",
+    "powell"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "a5c3a3099e3fcd64"
+   ],
+   "key": "7cb151a24aa5",
+   "last_seen": "2026-11-29",
+   "title": "Greens could become Victoria\u2019s official opposition, leader says, as party doubles its numbers",
+   "tokens": [
+    "become",
+    "doubl",
+    "green",
+    "leader",
+    "number",
+    "offici",
+    "opposition",
+    "party",
+    "victoria"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "190b2b868f740122"
+   ],
+   "key": "7cb1592040d9",
+   "last_seen": "2026-11-29",
+   "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+   "tokens": [
+    "balloon",
+    "crowd",
+    "festiv",
+    "firework",
+    "hit",
+    "malfunction",
+    "myanmar"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "66c8b46111749df7"
+   ],
+   "key": "7d8697f39dfc",
+   "last_seen": "2026-11-29",
+   "title": "Philippine families seek justice as Duterte\u2019s ICC trial set to open",
+   "tokens": [
+    "duterte",
+    "famili",
+    "icc",
+    "justice",
+    "open",
+    "philippine",
+    "seek",
+    "set",
+    "trial"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "f3fbc23cfc8e77c8"
+   ],
+   "key": "7de6f4097ed4",
+   "last_seen": "2026-11-29",
+   "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+   "tokens": [
+    "election",
+    "eyes",
+    "far",
+    "feijoo",
+    "gains",
+    "live",
+    "pm",
+    "race",
+    "right",
+    "sanchez",
+    "spain",
+    "vox"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "b6d4b3814925f89b"
+   ],
+   "key": "85b2621a39d2",
+   "last_seen": "2026-11-29",
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "tokens": [
+    "drug",
+    "ex-president",
+    "just",
+    "kept",
+    "kill",
+    "memori",
+    "murder",
+    "re-open",
+    "trial",
+    "violent",
+    "war"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "cc4c1c18d6169eba"
+   ],
+   "key": "89ebf2988774",
+   "last_seen": "2026-11-29",
+   "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
+   "tokens": [
+    "education",
+    "expert",
+    "help",
+    "impact",
+    "limit",
+    "neets",
+    "population",
+    "shrink",
+    "work"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "9d13cd2bcc2b3a1c"
+   ],
+   "key": "8a5b11581e6b",
+   "last_seen": "2026-11-29",
+   "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+   "tokens": [
+    "aggression",
+    "athlet",
+    "ban",
+    "estonia",
+    "eu",
+    "he",
+    "kremlin",
+    "legitimise",
+    "pm",
+    "push",
+    "russian",
+    "sport",
+    "using"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "4d72d0c8c09c3044"
+   ],
+   "key": "8aa2ec681f77",
+   "last_seen": "2026-11-29",
+   "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+   "tokens": [
+    "ahead",
+    "antonelli",
+    "frustrat",
+    "gp",
+    "merced",
+    "pole",
+    "qatar",
+    "russell",
+    "teammate"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "16811b85117e66ce"
+   ],
+   "key": "91c308c75965",
+   "last_seen": "2026-11-29",
+   "title": "\u2018Spent nothing and got nothing\u2019: One Nation candidates question Victorian election campaign strategy",
+   "tokens": [
+    "campaign",
+    "candidat",
+    "election",
+    "got",
+    "nation",
+    "noth",
+    "one",
+    "question",
+    "spent",
+    "strategy",
+    "victorian"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "5681d5102dc2a8dd"
+   ],
+   "key": "97f1d721b080",
+   "last_seen": "2026-11-29",
+   "title": "Marches planned in France amid alarming global statistics on women\u2019s safety",
+   "tokens": [
+    "alarm",
+    "france",
+    "glob",
+    "march",
+    "plann",
+    "safety",
+    "statistic",
+    "women"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "e66f1aa3f09f4aaa"
+   ],
+   "key": "9861754a7c0a",
+   "last_seen": "2026-11-29",
+   "title": "Eight European countries call on Palestinian Authority to hold elections",
+   "tokens": [
+    "authority",
+    "call",
+    "countri",
+    "eight",
+    "election",
+    "european",
+    "hold",
+    "palestinian"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "30ba1595c9e983e6"
+   ],
+   "key": "9a9091f0de1e",
+   "last_seen": "2026-11-29",
+   "title": "Spaniards vote in general election with PM Sanchez in tight race",
+   "tokens": [
+    "election",
+    "gener",
+    "pm",
+    "race",
+    "sanchez",
+    "spaniard",
+    "tight",
+    "vote"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "634ce0a81f6b71d1"
+   ],
+   "key": "9b210f9def5c",
+   "last_seen": "2026-11-29",
+   "title": "Millions of Canadians skipped the time change. How is life under permanent daylight time?",
+   "tokens": [
+    "canadian",
+    "change.",
+    "daylight",
+    "how",
+    "life",
+    "million",
+    "permanent",
+    "skipp",
+    "time",
+    "under"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "f6d16680c26547a3"
+   ],
+   "key": "9edd81cb7806",
+   "last_seen": "2026-11-29",
+   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "tokens": [
+    "29th",
+    "4.6.10",
+    "nov",
+    "releas",
+    "sun",
+    "wireshark"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "72f2de7050d7ebcc"
+   ],
+   "key": "9f641ed975d3",
+   "last_seen": "2026-11-29",
+   "title": "Calgary basketball association cries foul over school gym rental fees",
+   "tokens": [
+    "association",
+    "basketball",
+    "calgary",
+    "cries",
+    "fees",
+    "foul",
+    "gym",
+    "rent",
+    "school"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d5c84cb0ddeab10f",
+    "f6770c52512a04b3"
+   ],
+   "key": "9fd35186db9c",
+   "last_published": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "tokens": [
+    "against",
+    "arabia",
+    "boost",
+    "defenc",
+    "houthi",
+    "pakistan",
+    "ports",
+    "red",
+    "saudi",
+    "sea",
+    "sends",
+    "threaten",
+    "troop",
+    "yemen"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "155860a0abd0b3f2"
+   ],
+   "key": "a09e61084268",
+   "last_seen": "2026-11-29",
+   "title": "Watch: Flight aborts landing at LAX due to earthquake",
+   "tokens": [
+    "abort",
+    "due",
+    "earthquake",
+    "flight",
+    "land",
+    "lax",
+    "watch"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "62306b27efbf9d50"
+   ],
+   "key": "a50fb73fba3e",
+   "last_seen": "2026-11-29",
+   "title": "Trump-backed World Liberty crypto token falls around 50% overnight By Reuters",
+   "tokens": [
+    "50",
+    "around",
+    "crypto",
+    "falls",
+    "liberty",
+    "overnight",
+    "reuter",
+    "token",
+    "trump-back",
+    "world"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "81aaf57fba9d5080"
+   ],
+   "key": "a8189a4fd0c6",
+   "last_seen": "2026-11-29",
+   "title": "Bondi Beach attack hero receives Australia\u2019s highest bravery award",
+   "tokens": [
+    "attack",
+    "australia",
+    "award",
+    "beach",
+    "bondi",
+    "bravery",
+    "hero",
+    "highest",
+    "receiv"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "207ea87b7fc4d426"
+   ],
+   "key": "aab8f85f91d2",
+   "last_seen": "2026-11-29",
+   "title": "Brazil police arrest former Banco Master CEO, sources say",
+   "tokens": [
+    "arrest",
+    "banco",
+    "brazil",
+    "ceo",
+    "former",
+    "master",
+    "police",
+    "sourc"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "7fe5a12658c19c7c"
+   ],
+   "key": "aaea76dd9bfa",
+   "last_seen": "2026-11-29",
+   "title": "Who will reap the riches of the AI Gilded Age?",
+   "tokens": [
+    "age",
+    "ai",
+    "gild",
+    "reap",
+    "rich"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "cd586f9527684716"
+   ],
+   "key": "aebe90bd267e",
+   "last_seen": "2026-11-29",
+   "title": "Protests explode as firecrackers thrown at police & masked yobs storm banks as thousands take to streets in Albania - www.the-sun.com",
+   "tokens": [
+    "albania",
+    "banks",
+    "explode",
+    "firecracker",
+    "mask",
+    "police",
+    "protest",
+    "storm",
+    "street",
+    "take",
+    "thousand",
+    "thrown",
+    "www.the-sun.com",
+    "yobs"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "526838920698c95c"
+   ],
+   "key": "b0e37ea1438d",
+   "last_seen": "2026-11-29",
+   "title": "OPEC+ likely to hold oil output targets for at least Q1 2027, Reuters sources say",
+   "tokens": [
+    "2027",
+    "hold",
+    "least",
+    "likely",
+    "oil",
+    "opec",
+    "output",
+    "q1",
+    "reuter",
+    "sourc",
+    "target"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "22412791f6dd8de0"
+   ],
+   "key": "b49403bbc1cf",
+   "last_seen": "2026-11-29",
+   "title": "Pakistan Deploys Troops to Saudi Arabia Following Mecca Defence Alliance Meeting",
+   "tokens": [
+    "alliance",
+    "arabia",
+    "defence",
+    "deploy",
+    "follow",
+    "mecca",
+    "meet",
+    "pakistan",
+    "saudi",
+    "troop"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "4a5a0790d467e2db"
+   ],
+   "key": "b544e0fa32ef",
+   "last_seen": "2026-11-29",
+   "title": "Argentina fails to block oil drilling off Falkland Islands",
+   "tokens": [
+    "argentina",
+    "block",
+    "drill",
+    "fails",
+    "falkland",
+    "island",
+    "off",
+    "oil"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "6be3124bcdc031e1"
+   ],
+   "key": "bcc9445da825",
+   "last_seen": "2026-11-29",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "tokens": [
+    "compromis",
+    "desktopok",
+    "push",
+    "python",
+    "q-dir",
+    "rat",
+    "utiliti",
+    "window"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "5cabad6a8b842b7f"
+   ],
+   "key": "be7d3da46c78",
+   "last_seen": "2026-11-29",
+   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "tokens": [
+    "caretaker",
+    "eisenkot",
+    "government",
+    "invit",
+    "netanyahu",
+    "pm",
+    "propos",
+    "talks",
+    "unity"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "6cb40ef1b6842356"
+   ],
+   "key": "bead7a11176b",
+   "last_seen": "2026-11-29",
+   "title": "Protesters against gender-based violence denounce 149 femicides in France",
+   "tokens": [
+    "149",
+    "against",
+    "denounce",
+    "femicid",
+    "france",
+    "gender-bas",
+    "protester",
+    "violence"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "3bedfc9c4f0458ad"
+   ],
+   "key": "c0caf493156d",
+   "last_seen": "2026-11-29",
+   "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
+   "tokens": [
+    "drink",
+    "elevat",
+    "epa",
+    "explosion",
+    "finds",
+    "follow",
+    "iowa",
+    "lead",
+    "level",
+    "no",
+    "water"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "ce51f9b088dbdc5c"
+   ],
+   "key": "c6ab6fb72941",
+   "last_seen": "2026-11-29",
+   "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+   "tokens": [
+    "american",
+    "attack",
+    "dies",
+    "driver",
+    "injuri",
+    "minneapoli",
+    "somali",
+    "uber"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "882fd3df116ffdad"
+   ],
+   "key": "c854f7aa38f2",
+   "last_seen": "2026-11-29",
+   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+   "tokens": [
+    "attack",
+    "elon",
+    "forc",
+    "iran",
+    "musk",
+    "post",
+    "report",
+    "starlink",
+    "u.s.",
+    "used",
+    "washington"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "33c433b5585491db",
+    "b74e2279156cf95c",
+    "d7c6e5a2d9049a28"
+   ],
+   "key": "ca2b734070a1",
+   "last_seen": "2026-11-29",
+   "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+   "tokens": [
+    "4.0",
+    "4.5",
+    "5.0",
+    "beach",
+    "ca",
+    "hermosa",
+    "km",
+    "manhattan",
+    "sw",
+    "wsw"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "31fb7442ec66c6b1"
+   ],
+   "key": "cb53b186a5cb",
+   "last_seen": "2026-11-29",
+   "title": "Haryana Police Use Water Cannon on Congress Protesters Outside Meta Office",
+   "tokens": [
+    "cannon",
+    "congres",
+    "haryana",
+    "meta",
+    "office",
+    "outside",
+    "police",
+    "protester",
+    "use",
+    "water"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "0bdfe50ea97530e8"
+   ],
+   "key": "cb952f1c063d",
+   "last_seen": "2026-11-29",
+   "title": "Hackers breach US Air Force Cloud One platform, media reports",
+   "tokens": [
+    "air",
+    "breach",
+    "cloud",
+    "force",
+    "hacker",
+    "media",
+    "one",
+    "platform",
+    "report",
+    "us"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "0fa5a71bfa951319"
+   ],
+   "key": "d11305c67b68",
+   "last_seen": "2026-11-29",
+   "title": "Chinese AI model delays: reported GLM-5.5 and Kimi K4 timelines",
+   "tokens": [
+    "ai",
+    "chinese",
+    "delay",
+    "glm-5.5",
+    "k4",
+    "kimi",
+    "model",
+    "report",
+    "timelin"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d569a81206be8f70"
+   ],
+   "key": "d75dab53b698",
+   "last_seen": "2026-11-29",
+   "title": "Pakistan\u2019s donkey trade to China puts rural livelihoods at risk",
+   "tokens": [
+    "china",
+    "donkey",
+    "livelihood",
+    "pakistan",
+    "puts",
+    "risk",
+    "rural",
+    "trade"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "45e8a25437641685"
+   ],
+   "key": "d7894033d0f5",
+   "last_seen": "2026-11-29",
+   "title": "Ukraine's expertise comes in handy for international drone alliances",
+   "tokens": [
+    "allianc",
+    "comes",
+    "drone",
+    "expertise",
+    "handy",
+    "internation",
+    "ukraine"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "b5d54d8e22d828ef"
+   ],
+   "key": "d8958f5d0c64",
+   "last_seen": "2026-11-29",
+   "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+   "tokens": [
+    "40",
+    "aftershock",
+    "area",
+    "earthquake",
+    "hits",
+    "la",
+    "magnitude",
+    "trigger"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "ba622b4547a6bca0"
+   ],
+   "key": "dbc0d02e2034",
+   "last_published": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "title": "Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UTC, 60 thousand in MMI IV.",
+   "tokens": [
+    "11",
+    "13",
+    "15",
+    "188.422km",
+    "2026",
+    "28",
+    "6.7m",
+    "60",
+    "depth",
+    "earthquake",
+    "green",
+    "iv.",
+    "magnitude",
+    "mmi",
+    "russia",
+    "thousand",
+    "utc"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d4185b8f0ef1b369"
+   ],
+   "key": "dbefd1068718",
+   "last_seen": "2026-11-29",
+   "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+   "tokens": [
+    "cyber-attack",
+    "dwp",
+    "fallout",
+    "hack",
+    "minister",
+    "risk",
+    "senior",
+    "warns"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "7bcb43d2c51ea9d4"
+   ],
+   "key": "dce40e4d9305",
+   "last_seen": "2026-11-29",
+   "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
+   "tokens": [
+    "best",
+    "decade",
+    "democracy",
+    "party",
+    "result",
+    "rul",
+    "secur",
+    "taiwan",
+    "victory"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "2151813e9be65d04"
+   ],
+   "key": "dd40a9d9c82f",
+   "last_seen": "2026-11-29",
+   "title": "Iran's Flogging of Singer Was Warning From Anxious Hardliners, Insiders Say",
+   "tokens": [
+    "anxiou",
+    "flogg",
+    "hardliner",
+    "insider",
+    "iran",
+    "singer",
+    "warn"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "c75c6f34805842c3"
+   ],
+   "key": "dff2fdf9cc11",
+   "last_seen": "2026-11-29",
+   "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+   "tokens": [
+    "bite",
+    "dollar",
+    "hits",
+    "inflation",
+    "iran",
+    "low",
+    "million",
+    "near",
+    "per",
+    "record",
+    "rial",
+    "sanction"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "25de0d5c1a793057"
+   ],
+   "key": "e4668b367bcf",
+   "last_seen": "2026-11-29",
+   "title": "Green flood alert in Argentina",
+   "tokens": [
+    "alert",
+    "argentina",
+    "flood",
+    "green"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "05daeff86b8abdda"
+   ],
+   "key": "e4c9db8cdfc6",
+   "last_seen": "2026-11-29",
+   "title": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
+   "tokens": [
+    "against",
+    "eu",
+    "hit",
+    "houthi",
+    "march",
+    "oil",
+    "pictur",
+    "saudi",
+    "talks",
+    "tense",
+    "turn",
+    "violence",
+    "week",
+    "women"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "3a2bfe4633f3360f"
+   ],
+   "key": "e8243a484881",
+   "last_seen": "2026-11-29",
+   "title": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns",
+   "tokens": [
+    "concern",
+    "corruption",
+    "disdain",
+    "intervention",
+    "nvidia",
+    "shows",
+    "trump",
+    "voter"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "317d4db428ac5d3e"
+   ],
+   "key": "eb610e33ba49",
+   "last_seen": "2026-11-29",
+   "title": "Iran Deal Includes $300 Billion Fund, More Than Half of Which Already Committed, Source Says",
+   "tokens": [
+    "300",
+    "already",
+    "billion",
+    "committ",
+    "deal",
+    "fund",
+    "half",
+    "includ",
+    "iran",
+    "source",
+    "which"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "4de8d8258c608ac9"
+   ],
+   "key": "ec2960a6a320",
+   "last_published": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
+   "tokens": [
+    "drench",
+    "ecuador",
+    "el",
+    "ni",
+    "overflow",
+    "peru",
+    "powerful",
+    "region",
+    "river"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "072040c989bfecb3"
+   ],
+   "key": "ec520c0caf38",
+   "last_seen": "2026-11-29",
+   "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+   "tokens": [
+    "bid",
+    "can",
+    "kenya",
+    "politic",
+    "popularity",
+    "presidenti",
+    "ris",
+    "star",
+    "turn"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "54fea01a695bf23c"
+   ],
+   "key": "f3a95a36a931",
+   "last_seen": "2026-11-29",
+   "title": "At least 14 dead migrants have been found in the Canary Islands \u2014 Reuters",
+   "tokens": [
+    "14",
+    "been",
+    "canary",
+    "dead",
+    "found",
+    "island",
+    "least",
+    "migrant",
+    "reuter"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "21aa0184e482ad24"
+   ],
+   "key": "f85f6dd959a1",
+   "last_seen": "2026-11-29",
+   "title": "Tourists caught smuggling 677 LIVE animals including scorpions in suitcases at airport for bizarre holiday gifts",
+   "tokens": [
+    "677",
+    "airport",
+    "animal",
+    "bizarre",
+    "caught",
+    "gifts",
+    "holiday",
+    "includ",
+    "live",
+    "scorpion",
+    "smuggl",
+    "suitcas",
+    "tourist"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "c36e6e91a8e9694d",
+    "f12ee180362b150d"
+   ],
+   "key": "fa2d57607cfe",
+   "last_seen": "2026-11-29",
+   "title": "At Risk of Losing Power, Netanyahu Makes Long-Shot Unity Appeal to Rival Eisenkot",
+   "tokens": [
+    "appe",
+    "eisenkot",
+    "long-shot",
+    "los",
+    "makes",
+    "netanyahu",
+    "power",
+    "risk",
+    "rival",
+    "unity"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "a7a528ebd0d83e5c"
+   ],
+   "key": "fadca6c71eb0",
+   "last_seen": "2026-11-29",
+   "title": "Journalism is quietly stifled across Latin America",
+   "tokens": [
+    "acros",
+    "america",
+    "journalism",
+    "latin",
+    "quietly",
+    "stifl"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "cc20b4c02c57dbe3"
+   ],
+   "key": "fbcc233580bc",
+   "last_seen": "2026-11-29",
+   "title": "After Wainwright, Canada must be better prepared to respond to next mass casualty event, Hamilton expert says",
+   "tokens": [
+    "better",
+    "canada",
+    "casualty",
+    "event",
+    "expert",
+    "hamilton",
+    "mass",
+    "must",
+    "next",
+    "prepar",
+    "respond",
+    "wainwright"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "a41785405e824f47"
+   ],
+   "key": "fcc4f500f661",
+   "last_seen": "2026-11-29",
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "tokens": [
+    "argentina",
+    "bid",
+    "drill",
+    "falkland",
+    "oil",
+    "reject",
+    "stop"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "d5b19661528e8dd0"
+   ],
+   "key": "ff0d88892427",
+   "last_seen": "2026-11-29",
+   "title": "Teachers\u2019 pensions stopped as transfer to new administrator unleashes chaos",
+   "tokens": [
+    "administrator",
+    "chaos",
+    "pension",
+    "stopp",
+    "teacher",
+    "transfer",
+    "unleash"
+   ]
+  },
+  {
+   "first_seen": "2026-11-29",
+   "item_ids": [
+    "703ede7d77fbf15c"
+   ],
+   "key": "ff9959fb6c02",
+   "last_seen": "2026-11-29",
+   "title": "Mexico and Canada women\u2019s football teams qualify for World Cup, LA Olympics",
+   "tokens": [
+    "canada",
+    "cup",
+    "football",
+    "la",
+    "mexico",
+    "olympic",
+    "qualify",
+    "teams",
+    "women",
+    "world"
+   ]
   }
  ],
  "http": {
   "aljazeera": {
-   "etag": "W/\"7c3c685b573f8a68a84a31dc27e9942f\"",
-   "last_modified": "Sat, 28 Nov 2026 12:00:45 GMT"
+   "etag": "W/\"1b4090c0e845402f457cf00951d52e7a\"",
+   "last_modified": "Sun, 29 Nov 2026 11:44:23 GMT"
   },
   "bbc_world": {
    "etag": null,
@@ -41621,7 +41559,7 @@
   },
   "bleepingcomputer": {
    "etag": null,
-   "last_modified": "Sat, 28 Nov 2026 11:56:10 GMT"
+   "last_modified": "Sun, 29 Nov 2026 12:00:44 GMT"
   },
   "cbc_calgary": {
    "etag": null,
@@ -41648,11 +41586,11 @@
    "last_modified": "Fri, 27 Nov 2026 21:00:18 GMT"
   },
   "gdacs": {
-   "etag": "W/\"c572c6c1307fdd1:0\"",
-   "last_modified": "Sat, 28 Nov 2026 12:05:27 GMT"
+   "etag": "W/\"32238e9f97fdd1:0\"",
+   "last_modified": "Sun, 29 Nov 2026 12:05:22 GMT"
   },
   "guardian_world": {
-   "etag": "W/\"hash707974527196918329\"",
+   "etag": "W/\"hash2082363192960548766\"",
    "last_modified": null
   },
   "reuters_gn": {
@@ -41660,8 +41598,8 @@
    "last_modified": null
   },
   "sans_isc": {
-   "etag": "\"1a14-66154f89cb3a3\"",
-   "last_modified": "Sat, 28 Nov 2026 12:03:56 GMT"
+   "etag": "\"1751-6616916650088\"",
+   "last_modified": "Sun, 29 Nov 2026 12:03:55 GMT"
   },
   "therecord": {
    "etag": null,
@@ -41669,17 +41607,17 @@
   },
   "usgs_sig": {
    "etag": null,
-   "last_modified": "Sat, 28 Nov 2026 12:05:25 GMT"
+   "last_modified": "Sun, 29 Nov 2026 12:05:01 GMT"
   }
  },
  "spend": {
-  "2026-11-21": 0.0,
   "2026-11-22": 0.0,
   "2026-11-23": 0.0,
   "2026-11-24": 0.0,
   "2026-11-25": 0.0,
   "2026-11-26": 0.0,
   "2026-11-27": 0.0,
-  "2026-11-28": 0.0
+  "2026-11-28": 0.0,
+  "2026-11-29": 0.0
  }
 }
