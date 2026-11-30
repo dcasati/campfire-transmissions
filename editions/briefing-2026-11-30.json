@@ -1,0 +1,268 @@
+{
+ "bluf": "Highest-ranked development: Powerful Alaska earthquake prompts brief tsunami warning. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 120,
+  "items": 156,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [
+  {
+   "event_id": "E8",
+   "kind": "observed",
+   "refs": [
+    8
+   ],
+   "section": "Significant Disasters",
+   "text": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV."
+  }
+ ],
+ "edition": "2026-11-30",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E8",
+   "score": 7.05,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-11-30T12:05:46.702727+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Middle East",
+     "text": "According to France 24: SpaceX says report Iran used Starlink to attack US forces is 'patently false'"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Is Iran carrying out double-tap attacks on ships passing through Hormuz?"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to Reuters (via Google News): Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Powerful Alaska earthquake prompts brief tsunami warning"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Other Regions",
+     "text": "According to France 24: Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "afcbb11eac6a1b1c",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-11-30T09:52:09+00:00",
+   "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+   "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o"
+  },
+  {
+   "id": "537335e67cea00be",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-11-30T05:00:30+00:00",
+   "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+   "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+  },
+  {
+   "id": "33e5ba64922cce78",
+   "n": 3,
+   "name": "Reuters (via Google News)",
+   "published": "2026-11-30T03:05:00+00:00",
+   "title": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0taYkdnbWxuMlYzTlRnWGlKZldtczhrNlpndkdudlA5ZWV1eVcyWVVtMGhObXlPSTVTUkZXSkkwWHFNb3dPUjdXbDc0VjFSN1h2ZVBNUEczamhGMGZwblI3M1FoRVJsaVU0Q1VKS2hXZWdRVkxPMUg0cGZfcHhWT0xhanp1SlE2TTRKbl9rc0lqVHJWZVlCUGF2R2x5bjhuc3pfM3ZFQkh3TzJZa05YV0xB?oc=5"
+  },
+  {
+   "id": "ec0c7e491c7d301c",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-11-30T03:51:47+00:00",
+   "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+   "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
+  },
+  {
+   "id": "2d4fe1fa7654f284",
+   "n": 5,
+   "name": "Al Jazeera",
+   "published": "2026-11-30T11:07:01+00:00",
+   "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+  },
+  {
+   "id": "75f01038e21c2b85",
+   "n": 6,
+   "name": "France 24",
+   "published": "2026-11-30T11:37:09+00:00",
+   "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+   "url": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
+  },
+  {
+   "id": "10524e4c21af9d66",
+   "n": 7,
+   "name": "Al Jazeera",
+   "published": "2026-11-30T10:53:11+00:00",
+   "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
+  },
+  {
+   "id": "0ca544b6f85ffb4f",
+   "n": 8,
+   "name": "GDACS",
+   "published": "2026-11-30T03:18:30+00:00",
+   "title": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Powerful Alaska earthquake prompts brief tsunami warning",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-11-30T12:05:46.702727+00:00",
+ "window_start": "2026-11-29T12:05:46.702727+00:00",
+ "words": 199
+}
