@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-11-30T12:05:46.702727+00:00</updated>
+<updated>2026-12-01T12:05:26.685742+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-01</id><title>Campfire Transmissions 2026-12-01</title><updated>2026-12-01T12:05:26.685742+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-01.epub"/><summary>Highest-ranked development: Our reporters look back at the war in Ukraine – FRANCE 24&#x27;s 20th anniversary. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to Reuters (via Google News): Escalating Ukrainian drone attacks shrink traffic at Moscow airports &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Russian daytime attacks kill four people in Ukraine’s capital, Kyiv &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;li&gt;Israeli extremists set fire to churches in West Bank, drawing outrage &lt;i&gt;(observed)&lt;/i&gt; [6][7][8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to Al Jazeera: US military says six killed in strike on alleged drug boat in Caribbean Sea &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to SANS Internet Storm Center: When a &amp;quot;significant&amp;quot; cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st) &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: US military says six killed in strike on alleged drug boat in Caribbean Sea&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261201-our-reporters-look-back-at-the-war-in-ukraine-%E2%80%93-france-24-s-20th-anniversary&quot;&gt;France 24: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide&quot;&gt;The Guardian World: Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss&quot;&gt;Al Jazeera: US military says six killed in strike on alleged drug boat in Caribbean Sea&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates&quot;&gt;The Guardian World: Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMixwFBVV95cUxQc3NNOHp3ejhBQVRnSmdVZGdQZEd0N21TNjBQaklaZmd5Q0NsX0VNQWlxM0dRaDFjMTV0WWIzaVNCbTZac3ZkUDg1eklOelItczI3YTNJVFNsNWJpS2p5OTBlSFFSSXlzZUxTOG1BejNjNHFkVUZXQkQ2amJsUFN1ZXVPaF9Pc2FENGJqQ3JwU3o2Xzd6SlZrUWpoMTl5dUFTdHZYeVhCM1p5NVVPZXNGRXZQSnFYWnhJSWowMGFkd194bHhacVVj?oc=5&quot;&gt;Reuters (via Google News): Escalating Ukrainian drone attacks shrink traffic at Moscow airports&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cmn907005893o&quot;&gt;BBC News World: Israeli extremists set fire to churches in West Bank, drawing outrage&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank&quot;&gt;France 24: Israeli settlers vandalise, set fire to churches in occupied West Bank&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss&quot;&gt;Al Jazeera: Israeli settlers set fire to three churches in West Bank&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss&quot;&gt;Al Jazeera: Russian daytime attacks kill four people in Ukraine’s capital, Kyiv&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://isc.sans.edu/diary/rss/33562&quot;&gt;SANS Internet Storm Center: When a &amp;quot;significant&amp;quot; cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-11-30</id><title>Campfire Transmissions 2026-11-30</title><updated>2026-11-30T12:05:46.702727+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-30.epub"/><summary>Highest-ranked development: Powerful Alaska earthquake prompts brief tsunami warning. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Powerful Alaska earthquake prompts brief tsunami warning. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to The Guardian World: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
@@ -347,35 +382,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.cbc.ca/news/canada/edmonton/tc-energy-pipeline-expansion-9.7425116?cmp=rss&quot;&gt;CBC Calgary: TC Energy plans Alberta pipeline expansion to serve natural gas demand&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://therecord.media/kazakh-suspected-extradited-charges-8-digits-team-inc-lynx&quot;&gt;The Record: Kazakh ransomware hacking suspect extradited from Italy&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/crkgvxxwpwz2o&quot;&gt;BBC News World: Rubio says US not &amp;#x27;under systemic attack&amp;#x27; after series of tech outages&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-17</id><title>Campfire Transmissions 2026-11-17</title><updated>2026-11-17T12:05:26.559363+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-17.epub"/><summary>BBC News World reported that continuing Russian strikes are hampering efforts to recover bodies after a double-tap strike in southern Ukraine. France 24 reported that Russian strikes on two bridges in Kyiv disrupted water and power supplies. A third US aircraft carrier has arrived in the Middle East, US Central Command said.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; BBC News World reported that continuing Russian strikes are hampering efforts to recover bodies after a double-tap strike in southern Ukraine. France 24 reported that Russian strikes on two bridges in Kyiv disrupted water and power supplies. A third US aircraft carrier has arrived in the Middle East, US Central Command said.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;BBC News World reported that officials said continuing Russian strikes were hampering efforts to recover bodies after a double-tap strike in southern Ukraine. Ukraine accused Russia of targeting the rescue operation. &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;li&gt;France 24 reported that Russian forces struck two bridges across the Dnipro River in Kyiv late Monday, causing water and power cuts in parts of the city. &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;The Guardian World reported that Ukraine hit the Kerch bridge linking Russia and occupied Crimea during an overnight drone barrage, temporarily restricting traffic. &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;The Guardian World reported that Ukraine critically damaged the Kerch bridge in an overnight missile attack, leaving it no longer usable. &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;li&gt;Al Jazeera reported that a Moscow-installed governor said traffic was suspended after a second attack on the bridge between Crimea and Russia in two days. &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;A third US aircraft carrier arrived in the Middle East, US Central Command said, bringing thousands more troops to the region. &lt;i&gt;(observed)&lt;/i&gt; [1][2]&lt;/li&gt;
-&lt;li&gt;Al Jazeera reported that Bahrain thwarted a drone attack and that Iran claimed to have targeted US radar. The IRGC said the attack was intended to counter US forces&amp;#x27; activities in the region. &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;BleepingComputer reported that a Kazakh national was extradited from Italy to the US to face charges alleging ransomware attacks targeting US schools, hospitals and healthcare entities. &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated since previous brief: Iran claims attack on US military airbase in Bahrain [9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/nov/16/aircraft-middle-east-trump-military&quot;&gt;The Guardian World: Third US aircraft carrier brings thousands more troops to Middle East&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261117-third-us-aircraft-carrier-arrives-in-the-middle-east-as-iran-targets-bahrain&quot;&gt;France 24: Third US aircraft carrier arrives in the Middle East as Iran targets Bahrain&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c30rk8x5g80qo&quot;&gt;BBC News World: Ukraine accuses Russia of targeting rescue operation after &amp;#x27;double-tap&amp;#x27; strike kills 72&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison&quot;&gt;BleepingComputer: Ransomware affiliate suspect extradited to US, faces 27 years in prison&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261117-russian-strikes-hit-two-key-bridges-in-kyiv-disrupting-water-and-power-supplies-ukraine&quot;&gt;France 24: Russian strikes hit two key bridges in Kyiv, disrupting water and power supplies&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/nov/16/ukraine-drone-kerch-bridge-russia-occupied-crimea&quot;&gt;The Guardian World: Ukraine hits Kerch bridge between Russia and occupied Crimea&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/nov/17/first-thing-russia-crimea-kerch-bridge-ukraine-strike&quot;&gt;The Guardian World: Bridge between Russia and occupied Crimea ‘no longer usable’ after Kyiv strike | First Thing&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/17/ukrainian-drone-attack-kills-two-in-crimea-as-kyiv-targets-kerch-bridge?traffic_source=rss&quot;&gt;Al Jazeera: Ukraine drone attack kills two in Crimea as Kyiv targets bridge to Russia&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/17/bahrain-thwarts-drone-attack-iran-claims-targeting-us-military-radar?traffic_source=rss&quot;&gt;Al Jazeera: Bahrain thwarts drone attack; Iran claims targeting US radar&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
