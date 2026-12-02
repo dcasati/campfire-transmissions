@@ -1,0 +1,276 @@
+{
+ "bluf": "Highest-ranked development: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 168,
+  "items": 209,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-02",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E8",
+   "score": 7.7,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-02T12:05:28.971742+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Al Jazeera: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Germany rejects call for Nato to shoot down Russian missiles over Ukraine"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Andy Burnham to face Kemi Badenoch at PMQs – UK politics live"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: The hospital bombed in a ceasefire – podcast"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "observed",
+     "refs": [
+      8,
+      9
+     ],
+     "section": "Indo-Pacific",
+     "text": "North Korea and China pledged closer ties in Kim's first state visit"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecb51b2f4b85ec2c",
+   "n": 1,
+   "name": "Al Jazeera",
+   "published": "2026-12-02T09:08:20+00:00",
+   "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+  },
+  {
+   "id": "2f64765ac1e78490",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-12-02T11:44:56+00:00",
+   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+  },
+  {
+   "id": "8474a082ac748929",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-02T08:19:26+00:00",
+   "title": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
+   "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say"
+  },
+  {
+   "id": "d50f6bb6be3f1750",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-02T03:00:18+00:00",
+   "title": "The hospital bombed in a ceasefire – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast"
+  },
+  {
+   "id": "08fc895b6b70fbb6",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-01T17:43:22+00:00",
+   "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+  },
+  {
+   "id": "785c3551bed2cdc3",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-02T10:40:46+00:00",
+   "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+   "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+  },
+  {
+   "id": "0194913d4f92137f",
+   "n": 7,
+   "name": "The Guardian World",
+   "published": "2026-12-02T11:51:05+00:00",
+   "title": "Andy Burnham to face Kemi Badenoch at PMQs – UK politics live",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates"
+  },
+  {
+   "id": "7d8339d9cd2de292",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-02T05:04:02+00:00",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+  },
+  {
+   "id": "325f36ca4637e04e",
+   "n": 9,
+   "name": "France 24",
+   "published": "2026-12-02T04:15:22+00:00",
+   "title": "Xi says China and North Korea reached 'important' agreements during Kim's state visit",
+   "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-02T12:05:28.971742+00:00",
+ "window_start": "2026-12-01T12:05:28.971742+00:00",
+ "words": 241
+}
