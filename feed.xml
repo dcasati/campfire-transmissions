@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-02T12:05:28.971742+00:00</updated>
+<updated>2026-12-03T12:05:28.670123+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-03</id><title>Campfire Transmissions 2026-12-03</title><updated>2026-12-03T12:05:28.670123+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-03.epub"/><summary>Highest-ranked development: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;li&gt;According to France 24: Ukraine: Projectile damages National Opera and German embassy in Kyiv &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to France 24: Russian strike kills four in Kyiv as Ukraine launches massive drone attack &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to Reuters (via Google News): Russian drone attacks kill eight, hit city centre, Zelenskiy says &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Watch: Moment drone strike hits near Kyiv Opera House &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Record: Russian hackers target Kyiv electric utility website amid widespread power outages &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to The Record: Accenture, Foxconn confirm breaches after ransomware groups claim attacks &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv [4]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Ukraine: Projectile damages National Opera and German embassy in Kyiv&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit&quot;&gt;France 24: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/ck879rx3ywxxo&quot;&gt;BBC News World: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv&quot;&gt;France 24: Ukraine: Projectile damages National Opera and German embassy in Kyiv&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships&quot;&gt;France 24: Russian strike kills four in Kyiv as Ukraine launches massive drone attack&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://therecord.media/russia-kyiv-cyberattack-electricity&quot;&gt;The Record: Russian hackers target Kyiv electric utility website amid widespread power outages&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://therecord.media/accenture-foxconn-ransomware-cyber&quot;&gt;The Record: Accenture, Foxconn confirm breaches after ransomware groups claim attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMisgFBVV95cUxQZE84N1d1bV9pY2VuRnhHZ3VMVThsQ1hxbkFLRDE0NlhwNUx3U3kxVHJSeFVMNTVlS2hPUlFubFVZeUMyZmdWc0d4Yk13MFJDLTFtOVRBSmwyUzVaRUthR2UtbEFrNHNUVnhIbGxTNUFidUpkRVFyNmFCTzE4NlBJRmVmYzQwSTNoc0M2TmgyMjhPb0xUbzVvQXVaM1hnTHlYdHVIV25jVWIxaWM2S2R2dFRB?oc=5&quot;&gt;Reuters (via Google News): Russian drone attacks kill eight, hit city centre, Zelenskiy says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/cj752xn29g41o&quot;&gt;BBC News World: Watch: Moment drone strike hits near Kyiv Opera House&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-02</id><title>Campfire Transmissions 2026-12-02</title><updated>2026-12-02T12:05:28.971742+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-02.epub"/><summary>Highest-ranked development: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to Al Jazeera: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
@@ -363,30 +395,5 @@
 &lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/white-house-replaces-cyber-security-chief-after-tech-outages/a-79998531?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: White House replaces cyber security chief after tech outages&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cm879dqn3e1jo&quot;&gt;BBC News World: Putin vows &amp;#x27;far more painful&amp;#x27; response to Ukraine&amp;#x27;s strikes on Crimean Bridge&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1578280&quot;&gt;GDACS: Green earthquake (Magnitude 5.6M, Depth:10km) in Southeast Of Loyalty Islands 20/11/2026 00:49 UTC, [unknown].&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-19</id><title>Campfire Transmissions 2026-11-19</title><updated>2026-11-19T12:05:30.522596+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-19.epub"/><summary>France 24 reported that Israeli tanks moved east of Nuseirat in central Gaza as Israel launched an operation in a Hamas-controlled area; strikes killed at least three people on Wednesday. BBC News World reported that Kuwait said it repelled an Iranian attack and Bahrain said it was also attacked following a US air strike on Qeshm. Al Jazeera reported that a Saudi-led coalition intercepted Houthi missiles targeting Riyadh and the south.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; France 24 reported that Israeli tanks moved east of Nuseirat in central Gaza as Israel launched an operation in a Hamas-controlled area; strikes killed at least three people on Wednesday. BBC News World reported that Kuwait said it repelled an Iranian attack and Bahrain said it was also attacked following a US air strike on Qeshm. Al Jazeera reported that a Saudi-led coalition intercepted Houthi missiles targeting Riyadh and the south.&lt;/p&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;France 24 reported that witnesses described heavy shelling, gunfire and airstrikes east of the Nuseirat refugee camp; the Israeli military said it launched an operation in a Hamas-controlled area. Strikes killed at least three people on Wednesday. &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;Al Jazeera reported that a Saudi-led coalition intercepted Houthi missiles targeting Riyadh and the south, and that falling debris caused material damage. &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;li&gt;BBC News World reported that Kuwait said it repelled an Iranian attack and Bahrain said it was also attacked by Iran, following a US air strike on the Iranian island of Qeshm on Tuesday. &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;The IAEA said North Korea was expanding a uranium enrichment facility; its chief called the expansion a cause for serious concern. The agency said North Korea can produce highly enriched uranium and weapons-grade plutonium at its facilities. &lt;i&gt;(observed)&lt;/i&gt; [5][6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;The Guardian World reported record rainfall in downtown San Francisco and flooding and power outages across California’s Bay area. The storm was expected to move into southern California, with LA residents warned of potential evacuation orders. &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;GDACS recorded a magnitude 6.1 earthquake at a depth of 10 km in the Pacific-Antarctic Ridge at 19:14 UTC. The area potentially affected was unknown. &lt;i&gt;(observed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;6 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/gaza-israel-launched-new-offensive-on-nuseirat&quot;&gt;France 24: Gaza: Israel launched new offensive on Nuseirat&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/nov/18/california-atmospheric-river-flooding&quot;&gt;The Guardian World: Record-breaking rain lashes California’s Bay area as ‘atmospheric river’ arrives&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south?traffic_source=rss&quot;&gt;Al Jazeera: Saudi-led coalition intercepts Houthi missiles targeting Riyadh and south&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o&quot;&gt;BBC News World: Kuwait says it repelled first Iranian attack in two months after US strikes island&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/north-korea-expanded-uranium-enrichment-plant-says-iaea-head/a-79982758?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: North Korea expanded uranium enrichment plant, says IAEA head&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/19/north-korea-expanding-uranium-enrichment-facility-un-nuclear-watchdog-says?traffic_source=rss&quot;&gt;Al Jazeera: North Korea expanding uranium enrichment facility, UN nuclear watchdog says&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1578046&quot;&gt;GDACS: Green earthquake (Magnitude 6.1M, Depth:10km) in Pacific-Antarctic Ridge 18/11/2026 19:14 UTC, [unknown].&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>

@@ -1,0 +1,273 @@
+{
+ "bluf": "Highest-ranked development: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    4
+   ],
+   "text": "Updated since previous brief: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 163,
+  "items": 196,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E5",
+   "kind": "attributed",
+   "refs": [
+    5
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to The Record: Russian hackers target Kyiv electric utility website amid widespread power outages"
+  },
+  {
+   "event_id": "E6",
+   "kind": "attributed",
+   "refs": [
+    6
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to The Record: Accenture, Foxconn confirm breaches after ransomware groups claim attacks"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-03",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.85,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.85,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.8,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-03T12:05:28.670123+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Ukraine: Projectile damages National Opera and German embassy in Kyiv"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Russian strike kills four in Kyiv as Ukraine launches massive drone attack"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Russian drone attacks kill eight, hit city centre, Zelenskiy says"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Watch: Moment drone strike hits near Kyiv Opera House"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "27874ac0c62d883e",
+   "n": 1,
+   "name": "France 24",
+   "published": "2026-12-03T11:20:28+00:00",
+   "title": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
+   "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit"
+  },
+  {
+   "id": "2fec9ec12b33ee29",
+   "n": 2,
+   "name": "BBC News World",
+   "published": "2026-12-03T11:58:48+00:00",
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+  },
+  {
+   "id": "12ef87ecc13b784e",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-03T11:10:13+00:00",
+   "title": "Ukraine: Projectile damages National Opera and German embassy in Kyiv",
+   "url": "https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv"
+  },
+  {
+   "id": "b8825eb2a516447c",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-12-03T07:02:53+00:00",
+   "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+   "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+  },
+  {
+   "id": "96077c624a785662",
+   "n": 5,
+   "name": "The Record",
+   "published": "2026-12-02T15:45:00+00:00",
+   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity"
+  },
+  {
+   "id": "28521c014aeca975",
+   "n": 6,
+   "name": "The Record",
+   "published": "2026-12-02T18:30:00+00:00",
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+  },
+  {
+   "id": "93837ab5062870a8",
+   "n": 7,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-02T15:49:43+00:00",
+   "title": "Russian drone attacks kill eight, hit city centre, Zelenskiy says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZE84N1d1bV9pY2VuRnhHZ3VMVThsQ1hxbkFLRDE0NlhwNUx3U3kxVHJSeFVMNTVlS2hPUlFubFVZeUMyZmdWc0d4Yk13MFJDLTFtOVRBSmwyUzVaRUthR2UtbEFrNHNUVnhIbGxTNUFidUpkRVFyNmFCTzE4NlBJRmVmYzQwSTNoc0M2TmgyMjhPb0xUbzVvQXVaM1hnTHlYdHVIV25jVWIxaWM2S2R2dFRB?oc=5"
+  },
+  {
+   "id": "fe7fb901f8fb8261",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-03T05:11:47+00:00",
+   "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+   "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Ukraine: Projectile damages National Opera and German embassy in Kyiv",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-03T12:05:28.670123+00:00",
+ "window_start": "2026-12-02T12:05:28.670123+00:00",
+ "words": 232
+}
