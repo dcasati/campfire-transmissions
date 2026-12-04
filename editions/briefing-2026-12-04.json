@@ -1,0 +1,295 @@
+{
+ "bluf": "Highest-ranked development: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 163,
+  "items": 209,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E4",
+   "kind": "attributed",
+   "refs": [
+    6
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Hackers now exploiting critical Veeam flaws patched in August"
+  },
+  {
+   "event_id": "E6",
+   "kind": "attributed",
+   "refs": [
+    8
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to The Record: UK moves forward on ransomware ban, waters down reporting requirements"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-04",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.85,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E7",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-04T12:05:27.167708+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "observed",
+     "refs": [
+      2,
+      3,
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "Live: Fire at Russian nuclear research centre kills five staff members"
+    },
+    {
+     "event_id": "E7",
+     "kind": "observed",
+     "refs": [
+      9,
+      10
+     ],
+     "section": "Europe / Russia",
+     "text": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to BBC News World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Middle East",
+     "text": "According to France 24: Houthi rebels strike central Riyadh for first time in years-long war"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      11
+     ],
+     "section": "Other Regions",
+     "text": "According to The Guardian World: At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "b88cf9fa4c103b56",
+   "n": 1,
+   "name": "The Guardian World",
+   "published": "2026-12-03T20:06:58+00:00",
+   "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+  },
+  {
+   "id": "4868de2d2ba3d978",
+   "n": 2,
+   "name": "France 24",
+   "published": "2026-12-04T06:37:57+00:00",
+   "title": "Live: Fire at Russian nuclear research centre kills five staff members",
+   "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
+  },
+  {
+   "id": "87c7f0292a0d2d73",
+   "n": 3,
+   "name": "Al Jazeera",
+   "published": "2026-12-04T08:54:56+00:00",
+   "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+  },
+  {
+   "id": "f4b8767f25677a7b",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-04T11:51:52+00:00",
+   "title": "Five killed in fire at Russian nuclear research centre",
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+  },
+  {
+   "id": "7b1e7b470ef6cf3d",
+   "n": 5,
+   "name": "BBC News World",
+   "published": "2026-12-03T19:10:57+00:00",
+   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o"
+  },
+  {
+   "id": "37139ab31ab74a1d",
+   "n": 6,
+   "name": "BleepingComputer",
+   "published": "2026-12-04T10:50:25+00:00",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+  },
+  {
+   "id": "fc2d5c5a4ebef3e0",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-03T22:39:23+00:00",
+   "title": "Houthi rebels strike central Riyadh for first time in years-long war",
+   "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
+  },
+  {
+   "id": "ad898d1486f37db8",
+   "n": 8,
+   "name": "The Record",
+   "published": "2026-12-03T13:30:00+00:00",
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban"
+  },
+  {
+   "id": "f7006817de01820c",
+   "n": 9,
+   "name": "France 24",
+   "published": "2026-12-03T17:13:53+00:00",
+   "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+   "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+  },
+  {
+   "id": "ee7712a02d702aa0",
+   "n": 10,
+   "name": "Al Jazeera",
+   "published": "2026-12-04T10:24:28+00:00",
+   "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss"
+  },
+  {
+   "id": "bb00577d384d109e",
+   "n": 11,
+   "name": "The Guardian World",
+   "published": "2026-12-03T13:55:56+00:00",
+   "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Hackers now exploiting critical Veeam flaws patched in August",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-04T12:05:27.167708+00:00",
+ "window_start": "2026-12-03T12:05:27.167708+00:00",
+ "words": 221
+}

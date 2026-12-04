@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-03T12:05:28.670123+00:00</updated>
+<updated>2026-12-04T12:05:27.167708+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-04</id><title>Campfire Transmissions 2026-12-04</title><updated>2026-12-04T12:05:27.167708+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-04.epub"/><summary>Highest-ranked development: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Live: Fire at Russian nuclear research centre kills five staff members &lt;i&gt;(observed)&lt;/i&gt; [2][3][4]&lt;/li&gt;
+&lt;li&gt;&amp;#x27;Crude forgery&amp;#x27;: Russia summons UK, French ambassadors over &amp;#x27;fake&amp;#x27; Macron-Burnham call on Ukraine &lt;i&gt;(observed)&lt;/i&gt; [9][10]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to France 24: Houthi rebels strike central Riyadh for first time in years-long war &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests &lt;i&gt;(attributed)&lt;/i&gt; [11]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Hackers now exploiting critical Veeam flaws patched in August &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;li&gt;According to The Record: UK moves forward on ransomware ban, waters down reporting requirements &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Hackers now exploiting critical Veeam flaws patched in August&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers&quot;&gt;The Guardian World: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes&quot;&gt;France 24: Live: Fire at Russian nuclear research centre kills five staff members&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss&quot;&gt;Al Jazeera: Fire at Russian nuclear research centre kills five, no wider risk reported&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident&quot;&gt;The Guardian World: Five killed in fire at Russian nuclear research centre&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cmwy8161dg59o&quot;&gt;BBC News World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august&quot;&gt;BleepingComputer: Hackers now exploiting critical Veeam flaws patched in August&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war&quot;&gt;France 24: Houthi rebels strike central Riyadh for first time in years-long war&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://therecord.media/ransomware-united-kingdom-ban&quot;&gt;The Record: UK moves forward on ransomware ban, waters down reporting requirements&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine&quot;&gt;France 24: &amp;#x27;Crude forgery&amp;#x27;: Russia summons UK, French ambassadors over &amp;#x27;fake&amp;#x27; Macron-Burnham call on Ukraine&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss&quot;&gt;Al Jazeera: UK, France ambassadors summoned by Russia after ‘fake’ call: What we know&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary&quot;&gt;The Guardian World: At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-03</id><title>Campfire Transmissions 2026-12-03</title><updated>2026-12-03T12:05:28.670123+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-03.epub"/><summary>Highest-ranked development: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to France 24: Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
@@ -363,37 +399,5 @@
 &lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/c65y19wy3xl8o&quot;&gt;BBC News World: What we know about the latest Russian missile strikes on Ukraine&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/houthis-launch-strikes-on-saudi-arabia&quot;&gt;France 24: Houthis launch strikes on Saudi Arabia&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day&quot;&gt;The Record: Amazon says Chinese hackers used Cairn AI tool to discover apparent zero-day during attack on university&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-20</id><title>Campfire Transmissions 2026-11-20</title><updated>2026-11-20T12:05:25.236860+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-20.epub"/><summary>BBC News World reported that three bridges in Kyiv were hit during a major Russian missile attack, killing five people. France 24 reported that Poland said no one was hurt after Warsaw alleged a Russian missile hit southeast Poland during an attack on Ukraine; BleepingComputer reported that Broadcom released updates for a VMware vCenter vulnerability exploited in attacks.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; BBC News World reported that three bridges in Kyiv were hit during a major Russian missile attack, killing five people. France 24 reported that Poland said no one was hurt after Warsaw alleged a Russian missile hit southeast Poland during an attack on Ukraine; BleepingComputer reported that Broadcom released updates for a VMware vCenter vulnerability exploited in attacks.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;BBC News World reported that three Kyiv bridges were hit during a major Russian missile attack, killing five people; it said the strikes followed Ukraine&amp;#x27;s targeting of the Crimean Bridge. The event time was not stated, and the report was not independently corroborated. &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;France 24 reported that Poland said no one was hurt after Warsaw alleged a Russian missile hit southeast Poland during an attack on Ukraine. Polish authorities were investigating reports that at least two unknown objects had fallen near the border with Ukraine. The event time was not stated, and the report was not independently corroborated. &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;BBC News World reported that Putin vowed a “far more painful” response to Ukraine&amp;#x27;s strikes on the Crimean Bridge, which suffered major damage following a combined attack by Ukraine earlier that week. The event time was not stated, and the report was not independently corroborated. &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Deutsche Welle reported that Sean Cairncross was leaving the national cyber director role after a week of tech outages and that Kirsten Davies would assume it in an acting capacity. BBC News World reported that CBS said Cairncross had been fired after losing the confidence of White House chief of staff Stephen Miller. The event time was not stated. &lt;i&gt;(attributed)&lt;/i&gt; [4][5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;BleepingComputer reported that Broadcom released security updates for a critical VMware vCenter Server authentication bypass vulnerability that Chinese-linked hackers had exploited in zero-day attacks since September 2026. The update&amp;#x27;s event time was not stated, and the report was not independently corroborated. &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;GDACS listed a magnitude 5.6 earthquake at a depth of 10 km southeast of the Loyalty Islands at 00:49 UTC on 20/11/2026. The report was not independently corroborated. &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;5 new and 1 updated development(s) reported.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated since previous brief: Green earthquake (Magnitude 6.4M, Depth:10km) in Southeast Of Easter Island 29/10/2026 07:49 UTC, [unknown]. [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Polish authorities&amp;#x27; findings on the unknown objects near the Ukraine border&lt;/b&gt; Could clarify the reports of a possible missile impact in southeast Poland. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Whether Broadcom&amp;#x27;s vCenter security updates are applied&lt;/b&gt; Would indicate remediation of the authentication bypass vulnerability reported as exploited in attacks. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c6x29gn4pdn9o&quot;&gt;BBC News World: Three Kyiv bridges hit during major Russian missile attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261120-poland-says-russian-missile-hit-its-territory-during-attack-on-ukraine&quot;&gt;France 24: Poland&amp;#x27;s Tusk denounces Russian &amp;#x27;provocation&amp;#x27; after Warsaw says missile hit territory&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september&quot;&gt;BleepingComputer: VMware patches vCenter zero-day exploited in attacks since September&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo&quot;&gt;BBC News World: White House removes cyber-security chief after series of tech outages&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/white-house-replaces-cyber-security-chief-after-tech-outages/a-79998531?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: White House replaces cyber security chief after tech outages&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cm879dqn3e1jo&quot;&gt;BBC News World: Putin vows &amp;#x27;far more painful&amp;#x27; response to Ukraine&amp;#x27;s strikes on Crimean Bridge&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1578280&quot;&gt;GDACS: Green earthquake (Magnitude 5.6M, Depth:10km) in Southeast Of Loyalty Islands 20/11/2026 00:49 UTC, [unknown].&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
