@@ -1,8 +1,8 @@
 {
- "last_success": "2026-12-04T12:05:27.167708+00:00",
- "edition": "2026-12-04",
+ "last_success": "2026-12-05T12:05:24.173566+00:00",
+ "edition": "2026-12-05",
  "mode": "evidence-only",
- "words": 221,
+ "words": 203,
  "usage": {
   "calls": 0,
   "tokens_in": 0,

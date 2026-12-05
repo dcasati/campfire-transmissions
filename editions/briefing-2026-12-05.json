@@ -1,0 +1,270 @@
+{
+ "bluf": "Highest-ranked development: At least 30 hostages taken at Canadian-run mine in Pakistan. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    8
+   ],
+   "text": "Updated since previous brief: Russian daytime attacks kill four people in Ukraine’s capital, Kyiv"
+  }
+ ],
+ "changes_summary": "6 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 162,
+  "items": 204,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E5",
+   "kind": "attributed",
+   "refs": [
+    7
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to SANS Internet Storm Center: Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-05",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 10.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E4",
+   "score": 8.671,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.95,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.8,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-05T12:05:24.173566+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Al Jazeera: At least four people killed in Russian attack on Ukraine"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Five killed in explosion at Russian nuclear centre, officials say"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to France 24: At least 30 hostages taken at Canadian-run mine in Pakistan"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to BBC News World: Five killed and foreign hostages seized in militant attack on Pakistan mine"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "observed",
+     "refs": [
+      4,
+      5,
+      6
+     ],
+     "section": "Other Regions",
+     "text": "US fighter jet crashes near Strait of Hormuz, pilot rescued"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "f7869dfbcc2e1979",
+   "n": 1,
+   "name": "France 24",
+   "published": "2026-12-05T06:12:11+00:00",
+   "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
+   "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+  },
+  {
+   "id": "a2bf7bdc7a40e46e",
+   "n": 2,
+   "name": "France 24",
+   "published": "2026-12-05T11:53:24+00:00",
+   "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+   "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine"
+  },
+  {
+   "id": "49d57092980b244a",
+   "n": 3,
+   "name": "BBC News World",
+   "published": "2026-12-05T11:46:11+00:00",
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+  },
+  {
+   "id": "e0c2577ef6172216",
+   "n": 4,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-05T04:37:12+00:00",
+   "title": "US fighter jet crashes near Strait of Hormuz, pilot rescued",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1NTdGFoVkRHRlpna3UyTHM3NFlfbTF6bWhKMHQ0N0ZmaFUwM1RlUTVSN24wX24xU0ZveVdqWXZXRWstOGliNlQzajI3WEZIUGZ0OGFLNThnUE1xOWphT0RzWUVXMkFfanM2ZGJnTGg1ZmFSeDZIdFlhSm9jTGhXRzBZTGgzRk1oQ3QwdC1rTGd2a19QUDlSeGl0cFhWM2g2?oc=5"
+  },
+  {
+   "id": "76be0da5ea175d2f",
+   "n": 5,
+   "name": "BBC News World",
+   "published": "2026-12-05T11:20:56+00:00",
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+  },
+  {
+   "id": "abcc2ee88c2c0519",
+   "n": 6,
+   "name": "Deutsche Welle",
+   "published": "2026-12-05T00:33:00+00:00",
+   "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+   "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "d896f99dd4cbb0db",
+   "n": 7,
+   "name": "SANS Internet Storm Center",
+   "published": "2026-12-04T17:26:31+00:00",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "url": "https://isc.sans.edu/diary/rss/33576"
+  },
+  {
+   "id": "000e700d8be49238",
+   "n": 8,
+   "name": "Al Jazeera",
+   "published": "2026-12-05T05:28:55+00:00",
+   "title": "At least four people killed in Russian attack on Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+  },
+  {
+   "id": "7d574095e596728f",
+   "n": 9,
+   "name": "BBC News World",
+   "published": "2026-12-04T18:19:52+00:00",
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: At least 30 hostages taken at Canadian-run mine in Pakistan",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-05T12:05:24.173566+00:00",
+ "window_start": "2026-12-04T12:05:24.173566+00:00",
+ "words": 203
+}
