@@ -1,0 +1,302 @@
+{
+ "bluf": "Highest-ranked development: Three foreigners among eight killed in militant attack on Pakistan mine. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    11
+   ],
+   "text": "Updated since previous brief: Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 122,
+  "items": 161,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-06",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.7,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 8.667,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.85,
+   "status": "updated"
+  }
+ ],
+ "generated_at": "2026-12-06T12:05:37.342726+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Iran says it seized US sea drone that rescued downed F-16 pilot"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Indo-Pacific",
+     "text": "Three foreigners among eight killed in militant attack on Pakistan mine"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to France 24: Pakistan says all attackers are dead following a mining camp attack"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Former soldier named as Australian hostage killed by militants in Pakistan mine"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      11
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to France 24: At least five killed in Pakistan mine attack, dozens still held hostage"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "observed",
+     "refs": [
+      4,
+      5
+     ],
+     "section": "Other Regions",
+     "text": "US military executes Fort Hood attacker by firing squad"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Other Regions",
+     "text": "According to The Guardian World: UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "49d57092980b244a",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-12-06T03:21:21+00:00",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+  },
+  {
+   "id": "0d746e7c1a9364c6",
+   "n": 2,
+   "name": "Deutsche Welle",
+   "published": "2026-12-05T20:01:00+00:00",
+   "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+   "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "d794d3bdfe31eaa5",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-05T22:02:53+00:00",
+   "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+   "url": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine"
+  },
+  {
+   "id": "e41ed4613b50b0ad",
+   "n": 4,
+   "name": "BBC News World",
+   "published": "2026-12-05T21:48:29+00:00",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+  },
+  {
+   "id": "e50071fbdce0c7c0",
+   "n": 5,
+   "name": "France 24",
+   "published": "2026-12-05T19:40:17+00:00",
+   "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+   "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+  },
+  {
+   "id": "db818bfad322944c",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-05T15:56:01+00:00",
+   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+   "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+  },
+  {
+   "id": "2f92a0ac3e19688b",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-06T09:52:02+00:00",
+   "title": "Pakistan says all attackers are dead following a mining camp attack",
+   "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack"
+  },
+  {
+   "id": "f13c5dc16af00791",
+   "n": 8,
+   "name": "The Guardian World",
+   "published": "2026-12-06T07:00:49+00:00",
+   "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+   "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+  },
+  {
+   "id": "5052fc7642d0a030",
+   "n": 9,
+   "name": "Al Jazeera",
+   "published": "2026-12-06T10:23:58+00:00",
+   "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
+  },
+  {
+   "id": "88f34cbd7017dae0",
+   "n": 10,
+   "name": "The Guardian World",
+   "published": "2026-12-06T09:43:22+00:00",
+   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+  },
+  {
+   "id": "537073cc256bf3fa",
+   "n": 11,
+   "name": "France 24",
+   "published": "2026-12-05T16:24:29+00:00",
+   "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+   "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Pakistan says all attackers are dead following a mining camp attack",
+   "refs": [
+    7
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+   "refs": [
+    8
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-06T12:05:37.342726+00:00",
+ "window_start": "2026-12-05T12:05:37.342726+00:00",
+ "words": 215
+}
