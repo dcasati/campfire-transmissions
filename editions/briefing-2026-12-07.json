@@ -1,0 +1,276 @@
+{
+ "bluf": "Highest-ranked development: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    4
+   ],
+   "text": "Updated since previous brief: US military says six killed in strike on alleged drug boat in Caribbean Sea"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 136,
+  "items": 183,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E2",
+   "kind": "attributed",
+   "refs": [
+    2
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Microsoft warns of Exchange Server zero-day exploited in attacks"
+  }
+ ],
+ "disasters": [
+  {
+   "event_id": "E7",
+   "kind": "observed",
+   "refs": [
+    7
+   ],
+   "section": "Significant Disasters",
+   "text": "Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI>=III."
+  }
+ ],
+ "edition": "2026-12-07",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E7",
+   "score": 7.05,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.8,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-07T12:05:40.974609+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Israeli air strike in Gaza kills at least two Palestinians"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to BBC News World: Pakistan accuses India's spy agency of masterminding copper mine attack"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Other Regions",
+     "text": "According to The Guardian World: US military kills 2 in strike on alleged drug boat in Caribbean"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "f9c8c9fcfd16c2ca",
+   "n": 1,
+   "name": "The Guardian World",
+   "published": "2026-12-06T23:12:36+00:00",
+   "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+  },
+  {
+   "id": "f4cd269b76c4346f",
+   "n": 2,
+   "name": "BleepingComputer",
+   "published": "2026-12-07T08:30:41+00:00",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks"
+  },
+  {
+   "id": "60376254b7a26626",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-07T01:05:11+00:00",
+   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+  },
+  {
+   "id": "40b33ab17791291b",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-06T23:24:58+00:00",
+   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+  },
+  {
+   "id": "4bb9aec2571772c9",
+   "n": 5,
+   "name": "Al Jazeera",
+   "published": "2026-12-07T10:02:39+00:00",
+   "title": "Israeli air strike in Gaza kills at least two Palestinians",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+  },
+  {
+   "id": "a86dff05c8527c4b",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-07T11:40:55+00:00",
+   "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+  },
+  {
+   "id": "378603a75c42cc6a",
+   "n": 7,
+   "name": "GDACS",
+   "published": "2026-12-06T12:38:20+00:00",
+   "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI>=III.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581321"
+  },
+  {
+   "id": "7ff17fedabb70afe",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-07T11:11:22+00:00",
+   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-07T12:05:40.974609+00:00",
+ "window_start": "2026-12-06T12:05:40.974609+00:00",
+ "words": 244
+}

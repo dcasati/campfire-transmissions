@@ -2,10 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-06T12:05:37.342726+00:00</updated>
+<updated>2026-12-07T12:05:40.974609+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-07</id><title>Campfire Transmissions 2026-12-07</title><updated>2026-12-07T12:05:40.974609+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-07.epub"/><summary>Highest-ranked development: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Israeli air strike in Gaza kills at least two Palestinians &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BBC News World: Pakistan accuses India&amp;#x27;s spy agency of masterminding copper mine attack &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: US military kills 2 in strike on alleged drug boat in Caribbean &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Microsoft warns of Exchange Server zero-day exploited in attacks &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI&amp;gt;=III. &lt;i&gt;(observed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: US military says six killed in strike on alleged drug boat in Caribbean Sea [4]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Microsoft warns of Exchange Server zero-day exploited in attacks&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting&quot;&gt;The Guardian World: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks&quot;&gt;BleepingComputer: Microsoft warns of Exchange Server zero-day exploited in attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia&quot;&gt;The Guardian World: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean&quot;&gt;The Guardian World: US military kills 2 in strike on alleged drug boat in Caribbean&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss&quot;&gt;Al Jazeera: Israeli air strike in Gaza kills at least two Palestinians&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates&quot;&gt;The Guardian World: Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1581321&quot;&gt;GDACS: Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI&amp;gt;=III.&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c60rkxvdvp54o&quot;&gt;BBC News World: Pakistan accuses India&amp;#x27;s spy agency of masterminding copper mine attack&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-06</id><title>Campfire Transmissions 2026-12-06</title><updated>2026-12-06T12:05:37.342726+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-06.epub"/><summary>Highest-ranked development: Three foreigners among eight killed in militant attack on Pakistan mine. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Three foreigners among eight killed in militant attack on Pakistan mine. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to The Guardian World: Russian drones target people gathering round Christmas tree in Zaporizhzhia &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
@@ -399,21 +437,5 @@
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmhnSnZ4S1JwbENFNHBadThZSHJTTzZoanZSSzN1UEVncjBELWoyRlhYcnZndEVLZnNCYndvQzAwRGFZOGp3RERwalFlYVAwYjFOVFFXZVVUNnFXS3lvS3JIVktxT2ZGanEtRXI3TExKWERsZVpOOEdUYnVKUV8xYzhfLU5oWUs1MjVZalNTZkZhVU1lMzFxZ25vcjVkclZtTzV2dnZObU5wZ0FzdTlxT3Robmxzdw?oc=5&quot;&gt;Reuters (via Google News): Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c60rk1yj07xeo&quot;&gt;BBC News World: Bangladesh&amp;#x27;s ex-PM Sheikh Hasina says she plans to return on 16 December&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss&quot;&gt;Al Jazeera: Sheikh Hasina plans to return to Bangladesh from exile on December 16&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-23</id><title>Campfire Transmissions 2026-11-23</title><updated>2026-11-23T12:05:24.994379+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-23.epub"/><summary>France 24 reported that Zelensky said Ukraine sank a Russian naval corvette in a Libyan port on Sunday in an attack involving seven naval drones. Al Jazeera reported at least 15 killed in Ukraine’s Kyiv region amid intensified Russian attacks.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; France 24 reported that Zelensky said Ukraine sank a Russian naval corvette in a Libyan port on Sunday in an attack involving seven naval drones. Al Jazeera reported at least 15 killed in Ukraine’s Kyiv region amid intensified Russian attacks.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;France 24 reported that Zelensky said Ukraine sank a Russian naval corvette in a Libyan port on Sunday in an attack involving seven naval drones. &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;Al Jazeera reported at least 15 killed in Ukraine’s Kyiv region amid intensified Russian attacks; the event time was not stated. &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;BBC News World reported that Finnish defence forces said Ukraine was likely behind a drone strike on a Russia-bound ship in the Gulf of Finland on Saturday; Kyiv had yet to comment. &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;France 24 reported that drone strikes damaged homes and a United Nations building in Khartoum early Sunday, and that Sudan’s army accused neighbouring Ethiopia of launching them. &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;4 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261123-zelensky-says-ukraine-sank-russian-warship-off-libya&quot;&gt;France 24: Zelensky says Ukraine sank Russian warship off Libya&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/23/death-toll-rises-after-deadly-russian-attacks-on-ukraine?traffic_source=rss&quot;&gt;Al Jazeera: At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cj752ddve27ko&quot;&gt;BBC News World: Russia-bound ship towed away after it was attacked in Gulf of Finland&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261123-drone-strikes-hit-homes-united-nations-building-in-sudan-s-capital&quot;&gt;France 24: Drone strikes hit homes, United Nations building in Sudan&amp;#x27;s capital&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
