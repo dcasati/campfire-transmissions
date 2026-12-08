@@ -1,0 +1,255 @@
+{
+ "bluf": "Highest-ranked development: California sentences Park Fire arsonist to 34 years to life in prison. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "7 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 170,
+  "items": 202,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E3",
+   "kind": "attributed",
+   "refs": [
+    3
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Hackers flood GitHub with fake Windows apps to spread infostealers"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-08",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 6.75,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E4",
+   "score": 6.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 6.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 6.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-08T12:05:46.394625+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "observed",
+     "refs": [
+      4,
+      5
+     ],
+     "section": "Middle East",
+     "text": "Torrential rain damages more than 100,000 tents, worsening conditions for Gaza’s displaced"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to Al Jazeera: Pakistani air strike kills three Afghan soldiers in Nimroz, official says"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to Al Jazeera: Afghanistan says at least three soldiers killed in Pakistani strike"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Other Regions",
+     "text": "According to Al Jazeera: California sentences Park Fire arsonist to 34 years to life in prison"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "4fd8d7821095700a",
+   "n": 1,
+   "name": "Al Jazeera",
+   "published": "2026-12-08T06:38:08+00:00",
+   "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+   "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+  },
+  {
+   "id": "5ef67db4220b170c",
+   "n": 2,
+   "name": "Al Jazeera",
+   "published": "2026-12-08T04:43:57+00:00",
+   "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+   "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
+  },
+  {
+   "id": "8e3ff0d3df948cf9",
+   "n": 3,
+   "name": "BleepingComputer",
+   "published": "2026-12-07T22:32:02+00:00",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks"
+  },
+  {
+   "id": "d92d5f2bc1f82864",
+   "n": 4,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-07T17:24:53+00:00",
+   "title": "Torrential rain damages more than 100,000 tents, worsening conditions for Gaza’s displaced",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW9seU11WEJmWGNYUU5UODNpVEZTN3BnQlFzQl9oUUFQNHd5S09mcGxwVHlveWY4bDViSXhwd0lhZUZpejBuM3V4Z0VrejAyRTVmdUVxeEVaLWhXcHB6Qk5xbjhkRG1nRVp0YkZFMHpfeVBYeFZrTjVjaW40RUpXT0N5VERrV29KMG96eE56QkFKMk9zeDB5TzJvbVpIOVk5MWhFeFpYSFhxWjRjVWdScTN6STd5ZXFEeDVCX3JsenI?oc=5"
+  },
+  {
+   "id": "63b47efa381c4029",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-07T18:07:21+00:00",
+   "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+   "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+  },
+  {
+   "id": "3a62eebabd74e79e",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-07T19:16:38+00:00",
+   "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+   "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+  },
+  {
+   "id": "c47f34eca0cae003",
+   "n": 7,
+   "name": "Al Jazeera",
+   "published": "2026-12-08T08:00:47+00:00",
+   "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss"
+  },
+  {
+   "id": "11fb397b01cfe681",
+   "n": 8,
+   "name": "The Guardian World",
+   "published": "2026-12-08T08:05:41+00:00",
+   "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: California sentences Park Fire arsonist to 34 years to life in prison",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-08T12:05:46.394625+00:00",
+ "window_start": "2026-12-07T12:05:46.394625+00:00",
+ "words": 198
+}
