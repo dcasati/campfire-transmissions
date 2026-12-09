@@ -1,0 +1,287 @@
+{
+ "bluf": "Highest-ranked development: Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 177,
+  "items": 230,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E2",
+   "kind": "attributed",
+   "refs": [
+    4
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-09",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 11.633,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-09T12:05:41.144644+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Tracing the victims of one of Russia's deadliest attacks on Ukraine"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Middle East",
+     "text": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to BBC News World: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to Reuters (via Google News): Afghanistan Carries Out Airstrikes in Pakistan's Balochistan in Retaliation for Strikes"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to Deutsche Welle: Pakistan attacks Afghan site after terror attack on mine project"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "North America",
+     "text": "According to The Guardian World: ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack"
+    }
+   ],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "fbb00d68d7c48513",
+   "n": 1,
+   "name": "Deutsche Welle",
+   "published": "2026-12-09T04:21:00+00:00",
+   "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+   "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "a2887e87560c79df",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-12-09T03:08:29+00:00",
+   "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+  },
+  {
+   "id": "b19e6735abcdbfbf",
+   "n": 3,
+   "name": "Al Jazeera",
+   "published": "2026-12-09T10:33:41+00:00",
+   "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
+  },
+  {
+   "id": "0a98f4aac90a8e91",
+   "n": 4,
+   "name": "BleepingComputer",
+   "published": "2026-12-08T19:03:53+00:00",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days"
+  },
+  {
+   "id": "6816fc7e7e2cf213",
+   "n": 5,
+   "name": "BBC News World",
+   "published": "2026-12-09T10:33:42+00:00",
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+  },
+  {
+   "id": "cb3571cf9d811c91",
+   "n": 6,
+   "name": "BBC News World",
+   "published": "2026-12-09T09:31:05+00:00",
+   "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do"
+  },
+  {
+   "id": "df02e23392b60512",
+   "n": 7,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-09T07:15:01+00:00",
+   "title": "Afghanistan Carries Out Airstrikes in Pakistan's Balochistan in Retaliation for Strikes",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5"
+  },
+  {
+   "id": "abca5e599750f231",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-09T05:54:58+00:00",
+   "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o"
+  },
+  {
+   "id": "edcc09f23a68653e",
+   "n": 9,
+   "name": "Deutsche Welle",
+   "published": "2026-12-08T12:49:00+00:00",
+   "title": "Pakistan attacks Afghan site after terror attack on mine project",
+   "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "415450d0837e7781",
+   "n": 10,
+   "name": "The Guardian World",
+   "published": "2026-12-09T00:37:21+00:00",
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-09T12:05:41.144644+00:00",
+ "window_start": "2026-12-08T12:05:41.144644+00:00",
+ "words": 213
+}
