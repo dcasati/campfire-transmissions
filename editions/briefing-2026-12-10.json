@@ -1,0 +1,293 @@
+{
+ "bluf": "Highest-ranked development: Colombian president says his helicopter was targeted in drone attack that killed woman. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    4
+   ],
+   "text": "Updated since previous brief: Microsoft warns of Exchange Server zero-day exploited in attacks"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 186,
+  "items": 211,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E2",
+   "kind": "attributed",
+   "refs": [
+    4
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Cisco warns of new Secure Email Gateway zero-day exploited in attacks"
+  },
+  {
+   "event_id": "E4",
+   "kind": "attributed",
+   "refs": [
+    6
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Texas, Maryland confirm cyber incidents as unemployment sites go dark"
+  },
+  {
+   "event_id": "E5",
+   "kind": "attributed",
+   "refs": [
+    7
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Critical NemesIIS Microsoft flaw now widely exploited in attacks"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-10",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.0,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-10T12:05:36.528246+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Blast at Russian nuclear weapons centre killed scientists working on military projects – Reuters"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Macron rekindles France’s 80-year love affair with nuclear power"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Other Regions",
+     "text": "Colombian president says his helicopter was targeted in drone attack that killed woman"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "77812dc6184bf15c",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-12-10T06:07:39+00:00",
+   "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+   "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
+  },
+  {
+   "id": "d92f2ed2dee29c96",
+   "n": 2,
+   "name": "Deutsche Welle",
+   "published": "2026-12-10T04:04:00+00:00",
+   "title": "Colombia president says he was targeted by drone strike",
+   "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "54bebccfd4acfcc3",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-09T23:29:12+00:00",
+   "title": "Colombia president says his helicopter targeted in drone attack",
+   "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+  },
+  {
+   "id": "4f904abc063b0c0d",
+   "n": 4,
+   "name": "BleepingComputer",
+   "published": "2026-12-10T09:44:22+00:00",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks"
+  },
+  {
+   "id": "801b9671a2bf86d4",
+   "n": 5,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-10T10:42:00+00:00",
+   "title": "Blast at Russian nuclear weapons centre killed scientists working on military projects – Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lS2s0SURVX212ekhoTmhRWjdEUnZuVHFNRFFOalJqeVFvaWszUm4tT0J5LWlyWlZGUm9nV0NYZTJUdTdGVU9zOV9OTGRzbjJwQ3BKWkx6ak1VOVhpMzZtX3hOTGPSAXBBVV95cUxQSXVrU0lIcVR2TWVYejFWU2YtZDhZcndPUk95RDFGN2drOVdPV3pJNmljXzNnNUJnR3IyenlrZE1fVmZPYjlzVUg2UFBKZVg2WDRqZGZhSFhuVURtZG9jRWJLaU0yR3pqbVo3T0RKV3ph?oc=5"
+  },
+  {
+   "id": "9ba76b79524c4cbc",
+   "n": 6,
+   "name": "BleepingComputer",
+   "published": "2026-12-10T08:01:11+00:00",
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
+  },
+  {
+   "id": "3839f95bebc63cfc",
+   "n": 7,
+   "name": "BleepingComputer",
+   "published": "2026-12-10T07:35:31+00:00",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks"
+  },
+  {
+   "id": "222e286b3d6e39f0",
+   "n": 8,
+   "name": "France 24",
+   "published": "2026-12-09T16:10:54+00:00",
+   "title": "Macron rekindles France’s 80-year love affair with nuclear power",
+   "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power"
+  },
+  {
+   "id": "db5fbd816b9fb424",
+   "n": 9,
+   "name": "The Guardian World",
+   "published": "2026-12-10T09:28:31+00:00",
+   "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+  },
+  {
+   "id": "2b05c6b5aa45afd6",
+   "n": 10,
+   "name": "France 24",
+   "published": "2026-12-09T20:24:03+00:00",
+   "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Blast at Russian nuclear weapons centre killed scientists working on military projects – Reuters",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-10T12:05:36.528246+00:00",
+ "window_start": "2026-12-09T12:05:36.528246+00:00",
+ "words": 226
+}
