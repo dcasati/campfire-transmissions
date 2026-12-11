@@ -1,0 +1,268 @@
+{
+ "bluf": "Highest-ranked development: Colombian president says 20 Farc dissidents killed in airstrike on camp. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 182,
+  "items": 239,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E3",
+   "kind": "attributed",
+   "refs": [
+    3
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+  },
+  {
+   "event_id": "E4",
+   "kind": "attributed",
+   "refs": [
+    4
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: F5 warns of BIG-IP APM, AI security zero-days exploited in attacks"
+  },
+  {
+   "event_id": "E5",
+   "kind": "attributed",
+   "refs": [
+    5
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-11",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-11T12:05:40.366225+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Ukrainian strike on Russian city of Taganrog kills 14, authorities say"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: ‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Colombian president says 20 Farc dissidents killed in airstrike on camp"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "d7a60624fcb2a4be",
+   "n": 1,
+   "name": "The Guardian World",
+   "published": "2026-12-11T06:23:16+00:00",
+   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+  },
+  {
+   "id": "7646154d8a642782",
+   "n": 2,
+   "name": "BBC News World",
+   "published": "2026-12-10T19:23:11+00:00",
+   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+  },
+  {
+   "id": "52b9d112bf64b324",
+   "n": 3,
+   "name": "BleepingComputer",
+   "published": "2026-12-10T23:15:51+00:00",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls"
+  },
+  {
+   "id": "f445af6f383ca39b",
+   "n": 4,
+   "name": "BleepingComputer",
+   "published": "2026-12-11T09:34:17+00:00",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+  },
+  {
+   "id": "5679975b5eecc5f5",
+   "n": 5,
+   "name": "BleepingComputer",
+   "published": "2026-12-10T20:18:19+00:00",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks"
+  },
+  {
+   "id": "641e175eebb341d6",
+   "n": 6,
+   "name": "France 24",
+   "published": "2026-12-11T03:57:03+00:00",
+   "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+   "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+  },
+  {
+   "id": "f09d27b949f6bfa7",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-11T08:00:03+00:00",
+   "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+   "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+  },
+  {
+   "id": "cec9c04107f33087",
+   "n": 8,
+   "name": "The Guardian World",
+   "published": "2026-12-11T06:16:00+00:00",
+   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-11T12:05:40.366225+00:00",
+ "window_start": "2026-12-10T12:05:40.366225+00:00",
+ "words": 220
+}
