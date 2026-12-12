@@ -1,0 +1,295 @@
+{
+ "bluf": "Highest-ranked development: Several dead, hundreds injured, in Serbian explosives factory blast. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 141,
+  "items": 217,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E4",
+   "kind": "attributed",
+   "refs": [
+    6
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Police seize Chaos ransomware sites, confirm link to BlackSuit"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-12",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 11.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E5",
+   "score": 7.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 6.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 6.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-12T12:05:25.779856+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: At scene of Kyiv car bomb attack that killed Ukrainian military chiefs"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to BBC News World: Gaza doctors save baby delivered from mother killed in Israeli air strike"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      11
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Palestinian basketball player Musa killed in Israeli attack on Gaza"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Other Regions",
+     "text": "Several dead, hundreds injured, in Serbian explosives factory blast"
+    },
+    {
+     "event_id": "E5",
+     "kind": "observed",
+     "refs": [
+      7,
+      8
+     ],
+     "section": "Other Regions",
+     "text": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "2b303742b7b7b979",
+   "n": 1,
+   "name": "Al Jazeera",
+   "published": "2026-12-12T06:51:55+00:00",
+   "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+   "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
+  },
+  {
+   "id": "eb47e2b62672f86c",
+   "n": 2,
+   "name": "France 24",
+   "published": "2026-12-12T08:36:07+00:00",
+   "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+   "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+  },
+  {
+   "id": "1109c73c5d27f66e",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-12T10:29:27+00:00",
+   "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+   "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+  },
+  {
+   "id": "d8a3a0920638b32c",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-11T21:41:24+00:00",
+   "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+  },
+  {
+   "id": "c9a78785354eaca0",
+   "n": 5,
+   "name": "BBC News World",
+   "published": "2026-12-12T11:25:39+00:00",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+  },
+  {
+   "id": "87ab1ad6eb468abc",
+   "n": 6,
+   "name": "BleepingComputer",
+   "published": "2026-12-11T17:09:20+00:00",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit"
+  },
+  {
+   "id": "bba42cd43b33ea3c",
+   "n": 7,
+   "name": "BBC News World",
+   "published": "2026-12-12T01:25:30+00:00",
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+  },
+  {
+   "id": "523af0d1e4a8fc34",
+   "n": 8,
+   "name": "The Guardian World",
+   "published": "2026-12-12T02:48:22+00:00",
+   "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+  },
+  {
+   "id": "b51b123cb07c56f6",
+   "n": 9,
+   "name": "BBC News World",
+   "published": "2026-12-11T16:43:48+00:00",
+   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko"
+  },
+  {
+   "id": "0b7fd7b1217368fc",
+   "n": 10,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-11T23:29:40+00:00",
+   "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
+  },
+  {
+   "id": "ca9c087c35fe5879",
+   "n": 11,
+   "name": "Al Jazeera",
+   "published": "2026-12-12T06:59:50+00:00",
+   "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-12T12:05:25.779856+00:00",
+ "window_start": "2026-12-11T12:05:25.779856+00:00",
+ "words": 204
+}

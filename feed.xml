@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-11T12:05:40.366225+00:00</updated>
+<updated>2026-12-12T12:05:25.779856+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-12</id><title>Campfire Transmissions 2026-12-12</title><updated>2026-12-12T12:05:25.779856+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-12.epub"/><summary>Highest-ranked development: Several dead, hundreds injured, in Serbian explosives factory blast. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Several dead, hundreds injured, in Serbian explosives factory blast. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BBC News World: At scene of Kyiv car bomb attack that killed Ukrainian military chiefs &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;li&gt;According to Reuters (via Google News): Kyiv car bomb kills general, 25 people dead in &amp;#x27;insane&amp;#x27; bus strikes &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Gaza doctors save baby delivered from mother killed in Israeli air strike &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Palestinian basketball player Musa killed in Israeli attack on Gaza &lt;i&gt;(attributed)&lt;/i&gt; [11]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Several dead, hundreds injured, in Serbian explosives factory blast &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
+&lt;li&gt;One person killed in &amp;#x27;targeted attack on Muslim community&amp;#x27; at Milwaukee mosque &lt;i&gt;(observed)&lt;/i&gt; [7][8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Police seize Chaos ransomware sites, confirm link to BlackSuit &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Gaza doctors save baby delivered from mother killed in Israeli air strike&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Police seize Chaos ransomware sites, confirm link to BlackSuit&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss&quot;&gt;Al Jazeera: Several dead, hundreds injured, in Serbian explosives factory blast&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds&quot;&gt;France 24: Huge blast at a Serbian explosives factory causes fatalities and injures hundreds&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area&quot;&gt;The Guardian World: Huge blast at Serbian explosives factory injures at least 700 people&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm&quot;&gt;The Guardian World: Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo&quot;&gt;BBC News World: Gaza doctors save baby delivered from mother killed in Israeli air strike&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit&quot;&gt;BleepingComputer: Police seize Chaos ransomware sites, confirm link to BlackSuit&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cq4gnd3v81dro&quot;&gt;BBC News World: One person killed in &amp;#x27;targeted attack on Muslim community&amp;#x27; at Milwaukee mosque&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center&quot;&gt;The Guardian World: One person dead and another injured in ‘targeted attack’ on Milwaukee mosque&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/cqp86rd69d7ko&quot;&gt;BBC News World: At scene of Kyiv car bomb attack that killed Ukrainian military chiefs&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5&quot;&gt;Reuters (via Google News): Kyiv car bomb kills general, 25 people dead in &amp;#x27;insane&amp;#x27; bus strikes&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss&quot;&gt;Al Jazeera: Palestinian basketball player Musa killed in Israeli attack on Gaza&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-11</id><title>Campfire Transmissions 2026-12-11</title><updated>2026-12-11T12:05:40.366225+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-11.epub"/><summary>Highest-ranked development: Colombian president says 20 Farc dissidents killed in airstrike on camp. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Colombian president says 20 Farc dissidents killed in airstrike on camp. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to BBC News World: Ukrainian strike on Russian city of Taganrog kills 14, authorities say &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
@@ -454,27 +490,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss&quot;&gt;Al Jazeera: Saudi-led coalition strikes Houthi targets in Yemen&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region&quot;&gt;The Guardian World: Rivers overflow in Peru and Ecuador as powerful El Niño drenches region&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1579763&quot;&gt;GDACS: Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UTC, 60 thousand in MMI IV.&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-28</id><title>Campfire Transmissions 2026-11-28</title><updated>2026-11-28T12:05:27.462215+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-28.epub"/><summary>Al Jazeera and France 24 reported that two Doctors Without Borders staff were killed in an Israeli strike at a Gaza clinic; MSF said the clinic was marked with its logos and its location was known to the Israeli military. BleepingComputer reported that a Cacti vulnerability was publicly disclosed with a proof-of-concept that enables unauthenticated command execution on vulnerable servers.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Al Jazeera and France 24 reported that two Doctors Without Borders staff were killed in an Israeli strike at a Gaza clinic; MSF said the clinic was marked with its logos and its location was known to the Israeli military. BleepingComputer reported that a Cacti vulnerability was publicly disclosed with a proof-of-concept that enables unauthenticated command execution on vulnerable servers.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;France 24 reported that a senior Ukrainian official said Ukraine had offered a Black Sea ceasefire to enable food exports and was awaiting Russia’s response. &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;li&gt;France 24 reported that Russian authorities said Russia shot down over 1,200 drones targeting Moscow overnight. &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Al Jazeera and France 24 reported that an Israeli strike killed two Doctors Without Borders staff at a clinic in Gaza. France 24 reported that the Israeli army labelled the pair as Hamas “terrorists”; Al Jazeera reported that MSF said the clinic was clearly marked and its location known to the Israeli military. &lt;i&gt;(attributed)&lt;/i&gt; [1][2]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;BleepingComputer reported that a Cacti zero-day vulnerability was publicly disclosed with a proof-of-concept enabling unauthenticated attackers to execute commands on vulnerable servers. &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;4 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;A response from Moscow to Ukraine’s Black Sea ceasefire offer&lt;/b&gt; Would indicate whether the proposed arrangement to enable food exports is being considered. [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss&quot;&gt;Al Jazeera: Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza&quot;&gt;France 24: Israeli strike kills two Doctors Without Borders staff in Gaza&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution&quot;&gt;BleepingComputer: Unpatched Cacti zero-day with public PoC gives remote code execution&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response&quot;&gt;France 24: Ukraine submits Black Sea ceasefire offer, awaits Russian response&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault&quot;&gt;France 24: Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
