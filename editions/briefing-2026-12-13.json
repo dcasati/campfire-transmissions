@@ -1,0 +1,301 @@
+{
+ "bluf": "Highest-ranked development: Gaza doctors save baby delivered from mother killed in Israeli air strike. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "text": "Updated since previous brief: Gaza doctors save baby delivered from mother killed in Israeli air strike"
+  },
+  {
+   "refs": [
+    7
+   ],
+   "text": "Updated since previous brief: Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral"
+  }
+ ],
+ "changes_summary": "6 new and 2 updated development(s) reported.",
+ "collection": {
+  "clusters": 125,
+  "items": 132,
+  "quarantined": 0,
+  "sources_ok": 11,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-13",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 9.917,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 6.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.8,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-13T12:05:43.113013+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Ukrainian drone strike kills man in Russia’s Belgorod region"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Middle East",
+     "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Middle East",
+     "text": "According to France 24: Houthis say 55 killed in prison strike"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to Reuters (via Google News): 🇸🇦 Saudi Arabia has imposed new restrictions on Reuters' coverage of attacks in Riyadh. On Thursday, Reuters announced it was removing a video covering repeated Houthi attacks on Riyadh, citing \"updated digital restrictions.\" It followed a Houthi missile att - X"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Middle East",
+     "text": "According to France 24: Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Middle East",
+     "text": "According to Reuters (via Google News): Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Other Regions",
+     "text": "According to Reuters (via Google News): Macron announces plans for eight more French nuclear reactors, Reuters reports"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "c9a78785354eaca0",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-12-12T12:44:39+00:00",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+  },
+  {
+   "id": "a355577b8c6be0a3",
+   "n": 2,
+   "name": "France 24",
+   "published": "2026-12-12T14:45:27+00:00",
+   "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+   "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+  },
+  {
+   "id": "e0290eed5f19314d",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-12T16:35:24+00:00",
+   "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+   "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+  },
+  {
+   "id": "c1268b8e17b9d773",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-12-12T15:01:57+00:00",
+   "title": "Houthis say 55 killed in prison strike",
+   "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
+  },
+  {
+   "id": "b6a26e6aa364917f",
+   "n": 5,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-12T13:45:00+00:00",
+   "title": "🇸🇦 Saudi Arabia has imposed new restrictions on Reuters' coverage of attacks in Riyadh. On Thursday, Reuters announced it was removing a video covering repeated Houthi attacks on Riyadh, citing \"updated digital restrictions.\" It followed a Houthi missile att - X",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95aFBwYmtqYXBHRTVpQ1JxWURQNXhPbzhMbFNFQWVENENaRExGWXFUOEZrdUxzXzBvNldNejNySk9ZQTlZRGRpSjJVNmpsOXNoQ01nSzJIOF90OWZjSFpTcV8wbFNCRi1fYXNHMg?oc=5"
+  },
+  {
+   "id": "65c2ed05b43f83f3",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-12T20:15:54+00:00",
+   "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+  },
+  {
+   "id": "3d27f42dc36ec1b0",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-12T21:59:37+00:00",
+   "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+   "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+  },
+  {
+   "id": "091afed6ae3827af",
+   "n": 8,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-12T20:17:53+00:00",
+   "title": "Ukrainian drone strike kills man in Russia’s Belgorod region",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1M0V2VYWXoyMDFEZmRfcUJHY2s3aWkzdXl6ZEw1Q3hROUVBVDM0NG5WRmVUMVJ5ak5KUWZiczVPQ25tZE5hVGhzNlhRZE0xNzRrak83SmhrS0o1QUVQMjl0X2pVLXVxanhvSi12ZW9oMkY3bzd2QVI2bnhfNXJJakY1ZHVPQ0E?oc=5"
+  },
+  {
+   "id": "8059ae6406b1c72e",
+   "n": 9,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-12T18:34:20+00:00",
+   "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5"
+  },
+  {
+   "id": "6ac1b9fd5efbef8c",
+   "n": 10,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-12T20:53:20+00:00",
+   "title": "Macron announces plans for eight more French nuclear reactors, Reuters reports",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRZElIdTdKajRsVDFVRlAxczZGak9tUmM1M1h5ZzNSeWxZZTRvaGFiMlpkUjJPRzFOODNrS0JMS1NCZU1jbk1yNUFIYzVBRHVKN0E?oc=5"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Partial coverage: 3 of 14 sources unavailable.",
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Houthis say 55 killed in prison strike",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: 🇸🇦 Saudi Arabia has imposed new restrictions on Reuters' coverage of attacks in Riyadh. On Thursday, Reuters announced it was removing a video covering repeated Houthi attacks on Riyadh, citing \"updated digital restrictions.\" It followed a Houthi missile att - X",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-13T12:05:43.113013+00:00",
+ "window_start": "2026-12-12T12:05:43.113013+00:00",
+ "words": 310
+}
