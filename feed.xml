@@ -2,10 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-13T12:05:43.113013+00:00</updated>
+<updated>2026-12-14T12:05:27.551518+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-14</id><title>Campfire Transmissions 2026-12-14</title><updated>2026-12-14T12:05:27.551518+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-14.epub"/><summary>Highest-ranked development: UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to France 24: Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: UK-made munition apparently used in deadly Saudi airstrike on Yemen &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’ &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BBC News World: Scores killed as earthquake strikes mountainous Chinese region &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;6 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Scores killed as earthquake strikes mountainous Chinese region&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: UK-made munition apparently used in deadly Saudi airstrike on Yemen&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://therecord.media/uk-blames-fsb-for-energy-cyberattack&quot;&gt;The Record: UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector&quot;&gt;The Guardian World: UK accuses Russia of launching major cyber-attack on energy sector&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector&quot;&gt;France 24: UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations &amp;#x27;groundless&amp;#x27;&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict&quot;&gt;The Guardian World: How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/c98r7638km4eo&quot;&gt;BBC News World: Scores killed as earthquake strikes mountainous Chinese region&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen&quot;&gt;The Guardian World: UK-made munition apparently used in deadly Saudi airstrike on Yemen&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20&quot;&gt;France 24: Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss&quot;&gt;Al Jazeera: Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-13</id><title>Campfire Transmissions 2026-12-13</title><updated>2026-12-13T12:05:43.113013+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-13.epub"/><summary>Highest-ranked development: Gaza doctors save baby delivered from mother killed in Israeli air strike. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Gaza doctors save baby delivered from mother killed in Israeli air strike. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to The Guardian World: Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
@@ -468,38 +497,5 @@
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss&quot;&gt;Al Jazeera: Israeli settlers set fire to three churches in West Bank&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss&quot;&gt;Al Jazeera: Russian daytime attacks kill four people in Ukraine’s capital, Kyiv&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://isc.sans.edu/diary/rss/33562&quot;&gt;SANS Internet Storm Center: When a &amp;quot;significant&amp;quot; cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-11-30</id><title>Campfire Transmissions 2026-11-30</title><updated>2026-11-30T12:05:46.702727+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-11-30.epub"/><summary>Highest-ranked development: Powerful Alaska earthquake prompts brief tsunami warning. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Powerful Alaska earthquake prompts brief tsunami warning. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;According to Al Jazeera: Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;According to France 24: SpaceX says report Iran used Starlink to attack US forces is &amp;#x27;patently false&amp;#x27; &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;According to Al Jazeera: Is Iran carrying out double-tap attacks on ships passing through Hormuz? &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Reuters (via Google News): Magnitude 5.2 earthquake strikes India&amp;#x27;s Kashmir, GFZ says &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BBC News World: Powerful Alaska earthquake prompts brief tsunami warning &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to France 24: Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV. &lt;i&gt;(observed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Powerful Alaska earthquake prompts brief tsunami warning&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Magnitude 5.2 earthquake strikes India&amp;#x27;s Kashmir, GFZ says&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cq39g7dxl293o&quot;&gt;BBC News World: Powerful Alaska earthquake prompts brief tsunami warning&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state&quot;&gt;The Guardian World: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0taYkdnbWxuMlYzTlRnWGlKZldtczhrNlpndkdudlA5ZWV1eVcyWVVtMGhObXlPSTVTUkZXSkkwWHFNb3dPUjdXbDc0VjFSN1h2ZVBNUEczamhGMGZwblI3M1FoRVJsaVU0Q1VKS2hXZWdRVkxPMUg0cGZfcHhWT0xhanp1SlE2TTRKbl9rc0lqVHJWZVlCUGF2R2x5bjhuc3pfM3ZFQkh3TzJZa05YV0xB?oc=5&quot;&gt;Reuters (via Google News): Magnitude 5.2 earthquake strikes India&amp;#x27;s Kashmir, GFZ says&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak&quot;&gt;France 24: Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss&quot;&gt;Al Jazeera: Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false&quot;&gt;France 24: SpaceX says report Iran used Starlink to attack US forces is &amp;#x27;patently false&amp;#x27;&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss&quot;&gt;Al Jazeera: Is Iran carrying out double-tap attacks on ships passing through Hormuz?&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1580027&quot;&gt;GDACS: Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV.&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>

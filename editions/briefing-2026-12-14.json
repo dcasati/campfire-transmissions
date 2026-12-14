@@ -1,0 +1,239 @@
+{
+ "bluf": "Highest-ranked development: UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "6 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 133,
+  "items": 196,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-14",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 10.85,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-14T12:05:27.551518+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: UK-made munition apparently used in deadly Saudi airstrike on Yemen"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to BBC News World: Scores killed as earthquake strikes mountainous Chinese region"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "ab31c75f2f11f51f",
+   "n": 1,
+   "name": "The Record",
+   "published": "2026-12-14T00:00:00+00:00",
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack"
+  },
+  {
+   "id": "758949de3a42620c",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-12-14T08:05:06+00:00",
+   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+  },
+  {
+   "id": "e0f064bdd0abb56c",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-14T08:05:14+00:00",
+   "title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+   "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+  },
+  {
+   "id": "71c29b77c60a5d66",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-14T07:41:12+00:00",
+   "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict"
+  },
+  {
+   "id": "4e9cdb128dd43ecd",
+   "n": 5,
+   "name": "BBC News World",
+   "published": "2026-12-14T09:19:52+00:00",
+   "title": "Scores killed as earthquake strikes mountainous Chinese region",
+   "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo"
+  },
+  {
+   "id": "4b54898742eccd89",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-14T05:00:25+00:00",
+   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+   "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+  },
+  {
+   "id": "2833a3abc118ceaf",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-14T00:20:38+00:00",
+   "title": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+   "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
+  },
+  {
+   "id": "f3767d5fc9e91a1f",
+   "n": 8,
+   "name": "Al Jazeera",
+   "published": "2026-12-14T09:06:21+00:00",
+   "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Scores killed as earthquake strikes mountainous Chinese region",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-14T12:05:27.551518+00:00",
+ "window_start": "2026-12-13T12:05:27.551518+00:00",
+ "words": 173
+}
