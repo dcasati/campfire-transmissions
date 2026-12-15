@@ -1,0 +1,268 @@
+{
+ "bluf": "Highest-ranked development: Akira ransomware disrupted in global takedown of 300 servers, domains. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 166,
+  "items": 215,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E1",
+   "kind": "attributed",
+   "refs": [
+    1
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Akira ransomware disrupted in global takedown of 300 servers, domains"
+  },
+  {
+   "event_id": "E2",
+   "kind": "attributed",
+   "refs": [
+    2
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Backup is now a security control: Building the 2027 MSP stack"
+  },
+  {
+   "event_id": "E5",
+   "kind": "attributed",
+   "refs": [
+    5
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to The Record: EU sanctions Iranian cyber unit over fridge sabotage attacks in France"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-15",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.85,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.8,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-15T13:28:47.055061+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to France 24: North Korea to revise nuclear posture over threats from South Korea and Japan"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Other Regions",
+     "text": "According to The Guardian World: Gunmen kill at least 13 people in guerrilla-controlled region of Colombia"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "f27bb35873a4dc56",
+   "n": 1,
+   "name": "BleepingComputer",
+   "published": "2026-12-14T16:36:17+00:00",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains"
+  },
+  {
+   "id": "b84dd7bb692b15df",
+   "n": 2,
+   "name": "BleepingComputer",
+   "published": "2026-12-14T15:01:11+00:00",
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack"
+  },
+  {
+   "id": "5b4be31bf254f2e0",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-15T12:03:45+00:00",
+   "title": "European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing",
+   "url": "https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump"
+  },
+  {
+   "id": "577ec93bdac0f20f",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-12-15T00:30:51+00:00",
+   "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+   "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+  },
+  {
+   "id": "7d5f097a3ed9f31b",
+   "n": 5,
+   "name": "The Record",
+   "published": "2026-12-14T14:30:00+00:00",
+   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu"
+  },
+  {
+   "id": "8106669e658f8c4c",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-14T14:34:54+00:00",
+   "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+   "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla"
+  },
+  {
+   "id": "86ee426e92013099",
+   "n": 7,
+   "name": "The Guardian World",
+   "published": "2026-12-15T08:12:43+00:00",
+   "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
+   "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs"
+  },
+  {
+   "id": "958a7fa030e4eb4e",
+   "n": 8,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-15T10:01:51+00:00",
+   "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Backup is now a security control: Building the 2027 MSP stack",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-15T13:28:47.055061+00:00",
+ "window_start": "2026-12-14T13:28:47.055061+00:00",
+ "words": 222
+}

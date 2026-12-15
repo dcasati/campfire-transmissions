@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-14T12:05:27.551518+00:00</updated>
+<updated>2026-12-15T13:28:47.055061+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-15</id><title>Campfire Transmissions 2026-12-15</title><updated>2026-12-15T13:28:47.055061+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-15.epub"/><summary>Highest-ranked development: Akira ransomware disrupted in global takedown of 300 servers, domains. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Akira ransomware disrupted in global takedown of 300 servers, domains. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to Reuters (via Google News): Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: North Korea to revise nuclear posture over threats from South Korea and Japan &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: Gunmen kill at least 13 people in guerrilla-controlled region of Colombia &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Akira ransomware disrupted in global takedown of 300 servers, domains &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to BleepingComputer: Backup is now a security control: Building the 2027 MSP stack &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;li&gt;According to The Record: EU sanctions Iranian cyber unit over fridge sabotage attacks in France &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Akira ransomware disrupted in global takedown of 300 servers, domains&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Backup is now a security control: Building the 2027 MSP stack&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains&quot;&gt;BleepingComputer: Akira ransomware disrupted in global takedown of 300 servers, domains&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack&quot;&gt;BleepingComputer: Backup is now a security control: Building the 2027 MSP stack&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump&quot;&gt;The Guardian World: European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan&quot;&gt;France 24: North Korea to revise nuclear posture over threats from South Korea and Japan&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://therecord.media/iran-cyberattacks-france-eu&quot;&gt;The Record: EU sanctions Iranian cyber unit over fridge sabotage attacks in France&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla&quot;&gt;The Guardian World: Gunmen kill at least 13 people in guerrilla-controlled region of Colombia&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs&quot;&gt;The Guardian World: Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5&quot;&gt;Reuters (via Google News): Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-14</id><title>Campfire Transmissions 2026-12-14</title><updated>2026-12-14T12:05:27.551518+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-14.epub"/><summary>Highest-ranked development: UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
@@ -462,40 +495,5 @@
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates&quot;&gt;The Guardian World: Andy Burnham to face Kemi Badenoch at PMQs – UK politics live&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo&quot;&gt;BBC News World: North Korea and China pledged closer ties in Kim&amp;#x27;s first state visit&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit&quot;&gt;France 24: Xi says China and North Korea reached &amp;#x27;important&amp;#x27; agreements during Kim&amp;#x27;s state visit&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-01</id><title>Campfire Transmissions 2026-12-01</title><updated>2026-12-01T12:05:26.685742+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-01.epub"/><summary>Highest-ranked development: Our reporters look back at the war in Ukraine – FRANCE 24&#x27;s 20th anniversary. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to France 24: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;li&gt;According to Reuters (via Google News): Escalating Ukrainian drone attacks shrink traffic at Moscow airports &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;According to Al Jazeera: Russian daytime attacks kill four people in Ukraine’s capital, Kyiv &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;Israeli extremists set fire to churches in West Bank, drawing outrage &lt;i&gt;(observed)&lt;/i&gt; [6][7][8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Al Jazeera: US military says six killed in strike on alleged drug boat in Caribbean Sea &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to SANS Internet Storm Center: When a &amp;quot;significant&amp;quot; cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st) &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: US military says six killed in strike on alleged drug boat in Caribbean Sea&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261201-our-reporters-look-back-at-the-war-in-ukraine-%E2%80%93-france-24-s-20th-anniversary&quot;&gt;France 24: Our reporters look back at the war in Ukraine – FRANCE 24&amp;#x27;s 20th anniversary&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide&quot;&gt;The Guardian World: Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss&quot;&gt;Al Jazeera: US military says six killed in strike on alleged drug boat in Caribbean Sea&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates&quot;&gt;The Guardian World: Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMixwFBVV95cUxQc3NNOHp3ejhBQVRnSmdVZGdQZEd0N21TNjBQaklaZmd5Q0NsX0VNQWlxM0dRaDFjMTV0WWIzaVNCbTZac3ZkUDg1eklOelItczI3YTNJVFNsNWJpS2p5OTBlSFFSSXlzZUxTOG1BejNjNHFkVUZXQkQ2amJsUFN1ZXVPaF9Pc2FENGJqQ3JwU3o2Xzd6SlZrUWpoMTl5dUFTdHZYeVhCM1p5NVVPZXNGRXZQSnFYWnhJSWowMGFkd194bHhacVVj?oc=5&quot;&gt;Reuters (via Google News): Escalating Ukrainian drone attacks shrink traffic at Moscow airports&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cmn907005893o&quot;&gt;BBC News World: Israeli extremists set fire to churches in West Bank, drawing outrage&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank&quot;&gt;France 24: Israeli settlers vandalise, set fire to churches in occupied West Bank&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss&quot;&gt;Al Jazeera: Israeli settlers set fire to three churches in West Bank&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss&quot;&gt;Al Jazeera: Russian daytime attacks kill four people in Ukraine’s capital, Kyiv&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://isc.sans.edu/diary/rss/33562&quot;&gt;SANS Internet Storm Center: When a &amp;quot;significant&amp;quot; cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
