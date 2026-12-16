@@ -1,8 +1,8 @@
 {
- "last_success": "2026-12-15T13:28:47.055061+00:00",
- "edition": "2026-12-15",
+ "last_success": "2026-12-16T12:05:26.748943+00:00",
+ "edition": "2026-12-16",
  "mode": "evidence-only",
- "words": 222,
+ "words": 220,
  "usage": {
   "calls": 0,
   "tokens_in": 0,
@@ -11,6 +11,7 @@
  },
  "label": null,
  "warnings": [
+  "Partial coverage: 1 of 14 sources unavailable.",
   "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
  ]
 }

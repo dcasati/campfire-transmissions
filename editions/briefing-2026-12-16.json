@@ -1,0 +1,268 @@
+{
+ "bluf": "Highest-ranked development: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 140,
+  "items": 199,
+  "quarantined": 0,
+  "sources_ok": 13,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E2",
+   "kind": "attributed",
+   "refs": [
+    2
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Trend Micro discloses data breach after NemesIIS attacks"
+  },
+  {
+   "event_id": "E6",
+   "kind": "attributed",
+   "refs": [
+    6
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to SANS Internet Storm Center: Apple Patches December 2026, (Tue, Dec 15th)"
+  },
+  {
+   "event_id": "E7",
+   "kind": "attributed",
+   "refs": [
+    7
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
+  },
+  {
+   "event_id": "E8",
+   "kind": "attributed",
+   "refs": [
+    8
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+  }
+ ],
+ "disasters": [
+  {
+   "event_id": "E5",
+   "kind": "observed",
+   "refs": [
+    5
+   ],
+   "section": "Significant Disasters",
+   "text": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km."
+  }
+ ],
+ "edition": "2026-12-16",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E5",
+   "score": 7.05,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 6.95,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 6.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.75,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-16T12:05:26.748943+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Australia cyber-attacks: what we know so far about the wave of data breaches"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "4f2db08f3fdf0260",
+   "n": 1,
+   "name": "The Guardian World",
+   "published": "2026-12-16T11:02:10+00:00",
+   "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+   "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+  },
+  {
+   "id": "655bfc70b96795ee",
+   "n": 2,
+   "name": "BleepingComputer",
+   "published": "2026-12-15T16:00:30+00:00",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
+  },
+  {
+   "id": "6d41dc156fca3ef7",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-16T06:22:27+00:00",
+   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+  },
+  {
+   "id": "a66b5da8e2a0110f",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-16T01:36:31+00:00",
+   "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82"
+  },
+  {
+   "id": "396fe286a3ee8938",
+   "n": 5,
+   "name": "GDACS",
+   "published": "2026-12-16T01:12:49+00:00",
+   "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816"
+  },
+  {
+   "id": "536d5ce90f24c674",
+   "n": 6,
+   "name": "SANS Internet Storm Center",
+   "published": "2026-12-15T13:33:19+00:00",
+   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+   "url": "https://isc.sans.edu/diary/rss/33626"
+  },
+  {
+   "id": "73a16a05118eaec8",
+   "n": 7,
+   "name": "BleepingComputer",
+   "published": "2026-12-15T20:53:52+00:00",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed"
+  },
+  {
+   "id": "2ee7f48a6c110bba",
+   "n": 8,
+   "name": "BleepingComputer",
+   "published": "2026-12-15T16:18:25+00:00",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Partial coverage: 1 of 14 sources unavailable.",
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Trend Micro discloses data breach after NemesIIS attacks",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Australia cyber-attacks: what we know so far about the wave of data breaches",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-16T12:05:26.748943+00:00",
+ "window_start": "2026-12-15T12:05:26.748943+00:00",
+ "words": 220
+}

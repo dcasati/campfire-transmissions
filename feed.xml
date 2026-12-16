@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-15T13:28:47.055061+00:00</updated>
+<updated>2026-12-16T12:05:26.748943+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-16</id><title>Campfire Transmissions 2026-12-16</title><updated>2026-12-16T12:05:26.748943+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-16.epub"/><summary>Highest-ranked development: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’ &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Australia cyber-attacks: what we know so far about the wave of data breaches &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82 &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Trend Micro discloses data breach after NemesIIS attacks &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;li&gt;According to SANS Internet Storm Center: Apple Patches December 2026, (Tue, Dec 15th) &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;li&gt;According to BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;li&gt;According to BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km. &lt;i&gt;(observed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Trend Micro discloses data breach after NemesIIS attacks&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Australia cyber-attacks: what we know so far about the wave of data breaches&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks&quot;&gt;The Guardian World: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks&quot;&gt;BleepingComputer: Trend Micro discloses data breach after NemesIIS attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update&quot;&gt;The Guardian World: Australia cyber-attacks: what we know so far about the wave of data breaches&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82&quot;&gt;The Guardian World: Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1582816&quot;&gt;GDACS: Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://isc.sans.edu/diary/rss/33626&quot;&gt;SANS Internet Storm Center: Apple Patches December 2026, (Tue, Dec 15th)&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed&quot;&gt;BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks&quot;&gt;BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-15</id><title>Campfire Transmissions 2026-12-15</title><updated>2026-12-15T13:28:47.055061+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-15.epub"/><summary>Highest-ranked development: Akira ransomware disrupted in global takedown of 300 servers, domains. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Akira ransomware disrupted in global takedown of 300 servers, domains. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to The Guardian World: European leaders rebuke Putin at G20 summit criticised for enriching Trump | First Thing &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
@@ -463,37 +494,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://therecord.media/accenture-foxconn-ransomware-cyber&quot;&gt;The Record: Accenture, Foxconn confirm breaches after ransomware groups claim attacks&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMisgFBVV95cUxQZE84N1d1bV9pY2VuRnhHZ3VMVThsQ1hxbkFLRDE0NlhwNUx3U3kxVHJSeFVMNTVlS2hPUlFubFVZeUMyZmdWc0d4Yk13MFJDLTFtOVRBSmwyUzVaRUthR2UtbEFrNHNUVnhIbGxTNUFidUpkRVFyNmFCTzE4NlBJRmVmYzQwSTNoc0M2TmgyMjhPb0xUbzVvQXVaM1hnTHlYdHVIV25jVWIxaWM2S2R2dFRB?oc=5&quot;&gt;Reuters (via Google News): Russian drone attacks kill eight, hit city centre, Zelenskiy says&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/cj752xn29g41o&quot;&gt;BBC News World: Watch: Moment drone strike hits near Kyiv Opera House&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-02</id><title>Campfire Transmissions 2026-12-02</title><updated>2026-12-02T12:05:28.971742+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-02.epub"/><summary>Highest-ranked development: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Al Jazeera: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;According to France 24: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Germany rejects call for Nato to shoot down Russian missiles over Ukraine &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Andy Burnham to face Kemi Badenoch at PMQs – UK politics live &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: The hospital bombed in a ceasefire – podcast &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;North Korea and China pledged closer ties in Kim&amp;#x27;s first state visit &lt;i&gt;(observed)&lt;/i&gt; [8][9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss&quot;&gt;Al Jazeera: Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates&quot;&gt;The Guardian World: Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say&quot;&gt;France 24: Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast&quot;&gt;The Guardian World: The hospital bombed in a ceasefire – podcast&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates&quot;&gt;The Guardian World: British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine&quot;&gt;The Guardian World: Germany rejects call for Nato to shoot down Russian missiles over Ukraine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates&quot;&gt;The Guardian World: Andy Burnham to face Kemi Badenoch at PMQs – UK politics live&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo&quot;&gt;BBC News World: North Korea and China pledged closer ties in Kim&amp;#x27;s first state visit&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit&quot;&gt;France 24: Xi says China and North Korea reached &amp;#x27;important&amp;#x27; agreements during Kim&amp;#x27;s state visit&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
