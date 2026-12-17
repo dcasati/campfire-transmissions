@@ -1,0 +1,287 @@
+{
+ "bluf": "Highest-ranked development: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 164,
+  "items": 243,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E6",
+   "kind": "attributed",
+   "refs": [
+    8
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Hostelworld data breach exposes guest bookings, contact details"
+  },
+  {
+   "event_id": "E7",
+   "kind": "attributed",
+   "refs": [
+    9
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-17",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.64,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-17T12:05:29.724676+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Russian attack on Ukrainian museum destroys three priceless 18th-century warships"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Middle East",
+     "text": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Other Regions",
+     "text": "According to The Guardian World: John Prescott was given emergency powers to authorise nuclear strikes, files reveal"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "56d25f1fb66e66d7",
+   "n": 1,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-16T22:56:47+00:00",
+   "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1pkdEczMUdtUUVZSFIzQjdCS3RlUldvTE5MTkRRRjRXVTBkTFZkQWlkWE5Fb2JfblRxUlZ3eGx5dVROelllMmZob3lrR3JPX3owTWlpTHI2TG9ndEk0eFNxM1hxcFR2REgyeWJhSHVkaTFWYTAwUFpYOUZGV0tKeWliQm5jMEFzOW8zRnk4ZUEteVJTUm9mckRPUGxrLTZPODVvcjVmYld6Z2J1bEZQVFJVRjlVNGw0N1ZubzlCdVhJMUhuU04wV3h0bDE?oc=5"
+  },
+  {
+   "id": "b3b62c33a921bc79",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-12-16T20:19:39+00:00",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+  },
+  {
+   "id": "2e5be5a8e8654aa6",
+   "n": 3,
+   "name": "Al Jazeera",
+   "published": "2026-12-17T08:35:06+00:00",
+   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss"
+  },
+  {
+   "id": "e903d325bb462524",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-17T10:00:10+00:00",
+   "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
+  },
+  {
+   "id": "f60684537abbcc68",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-17T05:51:47+00:00",
+   "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+  },
+  {
+   "id": "e9d9f2373ce4750a",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-17T07:00:07+00:00",
+   "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+   "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
+  },
+  {
+   "id": "4c9cef759bb100a1",
+   "n": 7,
+   "name": "The Guardian World",
+   "published": "2026-12-17T12:00:39+00:00",
+   "title": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives"
+  },
+  {
+   "id": "11522edfc52e6435",
+   "n": 8,
+   "name": "BleepingComputer",
+   "published": "2026-12-16T21:37:40+00:00",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details"
+  },
+  {
+   "id": "c9aff83086926d77",
+   "n": 9,
+   "name": "BleepingComputer",
+   "published": "2026-12-16T19:04:36+00:00",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks"
+  },
+  {
+   "id": "3f85a719e84b693b",
+   "n": 10,
+   "name": "The Guardian World",
+   "published": "2026-12-17T05:32:49+00:00",
+   "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+   "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-17T12:05:29.724676+00:00",
+ "window_start": "2026-12-16T12:05:29.724676+00:00",
+ "words": 234
+}
