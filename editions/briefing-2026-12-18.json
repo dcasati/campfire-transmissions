@@ -1,0 +1,304 @@
+{
+ "bluf": "Highest-ranked development: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 173,
+  "items": 247,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E2",
+   "kind": "attributed",
+   "refs": [
+    4
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: New Barracuda ESG vulnerability exploited in zero-day attacks"
+  },
+  {
+   "event_id": "E3",
+   "kind": "attributed",
+   "refs": [
+    5
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: NemesIIS exploitation: From reconnaissance to ransomware"
+  },
+  {
+   "event_id": "E8",
+   "kind": "attributed",
+   "refs": [
+    12
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Deloitte data breach exposed info of nearly 390,000 employees"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-18",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.65,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E4",
+   "score": 7.683,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 6.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 6.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 6.75,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-18T12:05:31.756319+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "observed",
+     "refs": [
+      6,
+      7,
+      8
+     ],
+     "section": "Other Regions",
+     "text": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      11
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Judge orders release of girl, 15, arrested after fatal New York subway attack"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "2d26f8b16d3f13f3",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-12-18T10:55:10+00:00",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+  },
+  {
+   "id": "8e804e3e978e5811",
+   "n": 2,
+   "name": "France 24",
+   "published": "2026-12-18T06:57:24+00:00",
+   "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+  },
+  {
+   "id": "d527e885f8136f52",
+   "n": 3,
+   "name": "Al Jazeera",
+   "published": "2026-12-18T10:34:43+00:00",
+   "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+  },
+  {
+   "id": "b5d062c88caff7d0",
+   "n": 4,
+   "name": "BleepingComputer",
+   "published": "2026-12-18T11:24:48+00:00",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
+  },
+  {
+   "id": "78ce317c73808e29",
+   "n": 5,
+   "name": "BleepingComputer",
+   "published": "2026-12-17T15:01:11+00:00",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware"
+  },
+  {
+   "id": "fd9c985bac7c0ad7",
+   "n": 6,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-17T17:39:14+00:00",
+   "title": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5"
+  },
+  {
+   "id": "9374cdb7d994739d",
+   "n": 7,
+   "name": "BBC News World",
+   "published": "2026-12-18T10:44:25+00:00",
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+  },
+  {
+   "id": "8d2fadfb5f2ac525",
+   "n": 8,
+   "name": "Deutsche Welle",
+   "published": "2026-12-17T19:15:00+00:00",
+   "title": "US Congress overrides Trump's veto of Epstein files bill",
+   "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "86f9b18dd1014911",
+   "n": 9,
+   "name": "Al Jazeera",
+   "published": "2026-12-18T10:35:35+00:00",
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss"
+  },
+  {
+   "id": "226078cec465aa97",
+   "n": 10,
+   "name": "BBC News World",
+   "published": "2026-12-18T08:22:27+00:00",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno"
+  },
+  {
+   "id": "97eb9b3e3507a7cc",
+   "n": 11,
+   "name": "BBC News World",
+   "published": "2026-12-18T01:30:09+00:00",
+   "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o"
+  },
+  {
+   "id": "d105971ecc835274",
+   "n": 12,
+   "name": "BleepingComputer",
+   "published": "2026-12-18T10:20:40+00:00",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: NemesIIS exploitation: From reconnaissance to ransomware",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "refs": [
+    9
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-18T12:05:31.756319+00:00",
+ "window_start": "2026-12-17T12:05:31.756319+00:00",
+ "words": 190
+}

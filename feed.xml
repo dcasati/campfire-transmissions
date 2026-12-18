@@ -2,10 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-17T12:05:29.724676+00:00</updated>
+<updated>2026-12-18T12:05:31.756319+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-18</id><title>Campfire Transmissions 2026-12-18</title><updated>2026-12-18T12:05:31.756319+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-18.epub"/><summary>Highest-ranked development: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Ukraine strikes Russian bridge to Crimea, Moscow-installed official says &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade? &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can&amp;#x27;t &lt;i&gt;(observed)&lt;/i&gt; [6][7][8]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Judge orders release of girl, 15, arrested after fatal New York subway attack &lt;i&gt;(attributed)&lt;/i&gt; [11]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: New Barracuda ESG vulnerability exploited in zero-day attacks &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to BleepingComputer: NemesIIS exploitation: From reconnaissance to ransomware &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to BleepingComputer: Deloitte data breach exposed info of nearly 390,000 employees &lt;i&gt;(attributed)&lt;/i&gt; [12]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: New Barracuda ESG vulnerability exploited in zero-day attacks&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: NemesIIS exploitation: From reconnaissance to ransomware&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: How long can US hold out in Hormuz as Iran pushes back against blockade?&lt;/b&gt; Would confirm or contradict the current account. [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cvglrr7804rro&quot;&gt;BBC News World: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says&quot;&gt;France 24: Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss&quot;&gt;Al Jazeera: Ukraine strikes key bridge that connects Russia with Crimea&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks&quot;&gt;BleepingComputer: New Barracuda ESG vulnerability exploited in zero-day attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware&quot;&gt;BleepingComputer: NemesIIS exploitation: From reconnaissance to ransomware&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5&quot;&gt;Reuters (via Google News): Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can&amp;#x27;t&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo&quot;&gt;BBC News World: Trump says he has &amp;#x27;nothing to hide&amp;#x27; after Congress overrides Epstein files veto&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: US Congress overrides Trump&amp;#x27;s veto of Epstein files bill&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss&quot;&gt;Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqdj11emnmpno&quot;&gt;BBC News World: Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o&quot;&gt;BBC News World: Judge orders release of girl, 15, arrested after fatal New York subway attack&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;12&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees&quot;&gt;BleepingComputer: Deloitte data breach exposed info of nearly 390,000 employees&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-17</id><title>Campfire Transmissions 2026-12-17</title><updated>2026-12-17T12:05:29.724676+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-17.epub"/><summary>Highest-ranked development: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to The Guardian World: Russian attack on Ukrainian museum destroys three priceless 18th-century warships &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
@@ -463,41 +500,5 @@
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://isc.sans.edu/diary/rss/33576&quot;&gt;SANS Internet Storm Center: Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss&quot;&gt;Al Jazeera: At least four people killed in Russian attack on Ukraine&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c8zx9325q13eo&quot;&gt;BBC News World: Five killed in explosion at Russian nuclear centre, officials say&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-04</id><title>Campfire Transmissions 2026-12-04</title><updated>2026-12-04T12:05:27.167708+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-04.epub"/><summary>Highest-ranked development: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Live: Fire at Russian nuclear research centre kills five staff members &lt;i&gt;(observed)&lt;/i&gt; [2][3][4]&lt;/li&gt;
-&lt;li&gt;&amp;#x27;Crude forgery&amp;#x27;: Russia summons UK, French ambassadors over &amp;#x27;fake&amp;#x27; Macron-Burnham call on Ukraine &lt;i&gt;(observed)&lt;/i&gt; [9][10]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to BBC News World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;According to France 24: Houthi rebels strike central Riyadh for first time in years-long war &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests &lt;i&gt;(attributed)&lt;/i&gt; [11]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BleepingComputer: Hackers now exploiting critical Veeam flaws patched in August &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;According to The Record: UK moves forward on ransomware ban, waters down reporting requirements &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Hackers now exploiting critical Veeam flaws patched in August&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers&quot;&gt;The Guardian World: US plans to send 500 international troops to Gaza – with no winter relief for Palestinians&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes&quot;&gt;France 24: Live: Fire at Russian nuclear research centre kills five staff members&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss&quot;&gt;Al Jazeera: Fire at Russian nuclear research centre kills five, no wider risk reported&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident&quot;&gt;The Guardian World: Five killed in fire at Russian nuclear research centre&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cmwy8161dg59o&quot;&gt;BBC News World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august&quot;&gt;BleepingComputer: Hackers now exploiting critical Veeam flaws patched in August&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war&quot;&gt;France 24: Houthi rebels strike central Riyadh for first time in years-long war&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://therecord.media/ransomware-united-kingdom-ban&quot;&gt;The Record: UK moves forward on ransomware ban, waters down reporting requirements&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine&quot;&gt;France 24: &amp;#x27;Crude forgery&amp;#x27;: Russia summons UK, French ambassadors over &amp;#x27;fake&amp;#x27; Macron-Burnham call on Ukraine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss&quot;&gt;Al Jazeera: UK, France ambassadors summoned by Russia after ‘fake’ call: What we know&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary&quot;&gt;The Guardian World: At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
