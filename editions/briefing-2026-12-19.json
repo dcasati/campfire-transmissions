@@ -1,0 +1,278 @@
+{
+ "bluf": "Highest-ranked development: Will Russia attack Europe? Spy agencies on what could happen next. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 147,
+  "items": 206,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [
+  {
+   "event_id": "E4",
+   "kind": "observed",
+   "refs": [
+    4
+   ],
+   "section": "Significant Disasters",
+   "text": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI."
+  },
+  {
+   "event_id": "E5",
+   "kind": "observed",
+   "refs": [
+    5
+   ],
+   "section": "Significant Disasters",
+   "text": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown]."
+  }
+ ],
+ "edition": "2026-12-19",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E4",
+   "score": 7.05,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E5",
+   "score": 7.05,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 6.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 6.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E8",
+   "score": 6.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-19T12:05:30.038139+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Will Russia attack Europe? Spy agencies on what could happen next"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Landslide kills 21 in Peru as El Niño causes havoc in Latin America"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial"
+    },
+    {
+     "event_id": "E8",
+     "kind": "observed",
+     "refs": [
+      8,
+      9
+     ],
+     "section": "Other Regions",
+     "text": "Several dead and many missing after floods in Ecuador"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "943e880f40345856",
+   "n": 1,
+   "name": "The Guardian World",
+   "published": "2026-12-19T05:00:28+00:00",
+   "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+  },
+  {
+   "id": "7dec5c63df6834c6",
+   "n": 2,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-18T16:50:29+00:00",
+   "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+  },
+  {
+   "id": "041a8a88be46b8ec",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-19T06:49:56+00:00",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+  },
+  {
+   "id": "4886660818aa276b",
+   "n": 4,
+   "name": "GDACS",
+   "published": "2026-12-18T13:07:07+00:00",
+   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198"
+  },
+  {
+   "id": "86692ea46ce768fd",
+   "n": 5,
+   "name": "GDACS",
+   "published": "2026-12-18T20:04:55+00:00",
+   "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247"
+  },
+  {
+   "id": "d7bbc556086f2690",
+   "n": 6,
+   "name": "BBC News World",
+   "published": "2026-12-18T19:55:02+00:00",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo"
+  },
+  {
+   "id": "06edddb930441710",
+   "n": 7,
+   "name": "Al Jazeera",
+   "published": "2026-12-19T11:20:58+00:00",
+   "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
+  },
+  {
+   "id": "b71d7d66f5f46757",
+   "n": 8,
+   "name": "France 24",
+   "published": "2026-12-19T05:58:46+00:00",
+   "title": "Several dead and many missing after floods in Ecuador",
+   "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+  },
+  {
+   "id": "53e051fa301999b6",
+   "n": 9,
+   "name": "Al Jazeera",
+   "published": "2026-12-19T10:17:20+00:00",
+   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Will Russia attack Europe? Spy agencies on what could happen next",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-19T12:05:30.038139+00:00",
+ "window_start": "2026-12-18T12:05:30.038139+00:00",
+ "words": 212
+}
