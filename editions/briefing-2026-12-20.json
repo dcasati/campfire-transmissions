@@ -1,0 +1,276 @@
+{
+ "bluf": "Highest-ranked development: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    2
+   ],
+   "text": "Updated since previous brief: US military says six killed in strike on alleged drug boat in Caribbean Sea"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 111,
+  "items": 168,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [
+  {
+   "event_id": "E7",
+   "kind": "observed",
+   "refs": [
+    7
+   ],
+   "section": "Significant Disasters",
+   "text": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown]."
+  },
+  {
+   "event_id": "E8",
+   "kind": "observed",
+   "refs": [
+    8
+   ],
+   "section": "Significant Disasters",
+   "text": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII)."
+  }
+ ],
+ "edition": "2026-12-20",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.6,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E7",
+   "score": 7.05,
+   "status": "new"
+  },
+  {
+   "confidence": "moderate",
+   "event_id": "E8",
+   "score": 7.05,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-20T12:05:34.509827+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Saudi-led coalition says Houthi drone hits Jeddah gas facility"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to The Guardian World: Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Other Regions",
+     "text": "According to France 24: Nigeria faces widespread electricity outage"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "0fa980e001347908",
+   "n": 1,
+   "name": "France 24",
+   "published": "2026-12-20T06:45:19+00:00",
+   "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
+   "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
+  },
+  {
+   "id": "7e44e21b0b9cd41d",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-12-19T22:47:05+00:00",
+   "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+  },
+  {
+   "id": "c4415a318133567c",
+   "n": 3,
+   "name": "Al Jazeera",
+   "published": "2026-12-20T09:24:33+00:00",
+   "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+  },
+  {
+   "id": "6b002da19c38c3b6",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-12-19T21:17:44+00:00",
+   "title": "Nigeria faces widespread electricity outage",
+   "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+  },
+  {
+   "id": "c2d8c901aa55df0c",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-20T02:27:23+00:00",
+   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+  },
+  {
+   "id": "1d2a7c741b48e89f",
+   "n": 6,
+   "name": "France 24",
+   "published": "2026-12-20T10:02:02+00:00",
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
+  },
+  {
+   "id": "4daedf6518619c74",
+   "n": 7,
+   "name": "GDACS",
+   "published": "2026-12-20T01:17:39+00:00",
+   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448"
+  },
+  {
+   "id": "7552ca1140bdd748",
+   "n": 8,
+   "name": "GDACS",
+   "published": "2026-12-19T21:57:25+00:00",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-20T12:05:34.509827+00:00",
+ "window_start": "2026-12-19T12:05:34.509827+00:00",
+ "words": 231
+}

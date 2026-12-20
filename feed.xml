@@ -2,10 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-19T12:05:30.038139+00:00</updated>
+<updated>2026-12-20T12:05:34.509827+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-20</id><title>Campfire Transmissions 2026-12-20</title><updated>2026-12-20T12:05:34.509827+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-20.epub"/><summary>Highest-ranked development: Russian strikes kill four in Ukraine&#x27;s Zaporizhzhia, Zelensky says. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russian strikes kill four in Ukraine&amp;#x27;s Zaporizhzhia, Zelensky says. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Live: Russian strikes kill four in Ukraine&amp;#x27;s Zaporizhzhia, Zelensky says &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;li&gt;According to France 24: Romanian president blames Russia for drone attacks on 3 ships in Black Sea &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to Al Jazeera: Saudi-led coalition says Houthi drone hits Jeddah gas facility &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Nigeria faces widespread electricity outage &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown]. &lt;i&gt;(observed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;li&gt;Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI&amp;gt;=VII). &lt;i&gt;(observed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: US military says six killed in strike on alleged drug boat in Caribbean Sea [2]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Live: Russian strikes kill four in Ukraine&amp;#x27;s Zaporizhzhia, Zelensky says&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Saudi-led coalition says Houthi drone hits Jeddah gas facility&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says&quot;&gt;France 24: Live: Russian strikes kill four in Ukraine&amp;#x27;s Zaporizhzhia, Zelensky says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors&quot;&gt;The Guardian World: US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss&quot;&gt;Al Jazeera: Saudi-led coalition says Houthi drone hits Jeddah gas facility&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/nigeria-faces-widespread-electricity-outage&quot;&gt;France 24: Nigeria faces widespread electricity outage&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse&quot;&gt;The Guardian World: Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea&quot;&gt;France 24: Romanian president blames Russia for drone attacks on 3 ships in Black Sea&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1583448&quot;&gt;GDACS: Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1583419&quot;&gt;GDACS: Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI&amp;gt;=VII).&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-19</id><title>Campfire Transmissions 2026-12-19</title><updated>2026-12-19T12:05:30.038139+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-19.epub"/><summary>Highest-ranked development: Will Russia attack Europe? Spy agencies on what could happen next. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Will Russia attack Europe? Spy agencies on what could happen next. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to The Guardian World: Will Russia attack Europe? Spy agencies on what could happen next &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
@@ -461,44 +499,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates&quot;&gt;The Guardian World: Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1581321&quot;&gt;GDACS: Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI&amp;gt;=III.&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c60rkxvdvp54o&quot;&gt;BBC News World: Pakistan accuses India&amp;#x27;s spy agency of masterminding copper mine attack&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-06</id><title>Campfire Transmissions 2026-12-06</title><updated>2026-12-06T12:05:37.342726+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-06.epub"/><summary>Highest-ranked development: Three foreigners among eight killed in militant attack on Pakistan mine. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Three foreigners among eight killed in militant attack on Pakistan mine. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Russian drones target people gathering round Christmas tree in Zaporizhzhia &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Al Jazeera: Iran says it seized US sea drone that rescued downed F-16 pilot &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Three foreigners among eight killed in militant attack on Pakistan mine &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
-&lt;li&gt;According to France 24: Pakistan says all attackers are dead following a mining camp attack &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Former soldier named as Australian hostage killed by militants in Pakistan mine &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
-&lt;li&gt;According to France 24: At least five killed in Pakistan mine attack, dozens still held hostage &lt;i&gt;(attributed)&lt;/i&gt; [11]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;US military executes Fort Hood attacker by firing squad &lt;i&gt;(observed)&lt;/i&gt; [4][5]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated since previous brief: Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine [11]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Russian drones target people gathering round Christmas tree in Zaporizhzhia&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Pakistan says all attackers are dead following a mining camp attack&lt;/b&gt; Would confirm or contradict the current account. [7]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling&lt;/b&gt; Would confirm or contradict the current account. [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cm782xw1dw56o&quot;&gt;BBC News World: Three foreigners among eight killed in militant attack on Pakistan mine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: Pakistan: 3 foreign nationals among 8 killed in mine attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine&quot;&gt;France 24: Eight killed, including three foreigners, in separatist attack on Pakistan&amp;#x27;s Reko Diq mine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cv8e0507432jo&quot;&gt;BBC News World: US military executes Fort Hood attacker by firing squad&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan&quot;&gt;France 24: 🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia&quot;&gt;The Guardian World: Russian drones target people gathering round Christmas tree in Zaporizhzhia&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack&quot;&gt;France 24: Pakistan says all attackers are dead following a mining camp attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling&quot;&gt;The Guardian World: UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss&quot;&gt;Al Jazeera: Iran says it seized US sea drone that rescued downed F-16 pilot&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack&quot;&gt;The Guardian World: Former soldier named as Australian hostage killed by militants in Pakistan mine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage&quot;&gt;France 24: At least five killed in Pakistan mine attack, dozens still held hostage&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
