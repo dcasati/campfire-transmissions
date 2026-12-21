@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-20T12:05:34.509827+00:00</updated>
+<updated>2026-12-21T12:05:33.175805+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-21</id><title>Campfire Transmissions 2026-12-21</title><updated>2026-12-21T12:05:33.175805+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-21.epub"/><summary>Highest-ranked development: Ukraine strikes Crimea bridge again. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Ukraine strikes Crimea bridge again. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Ukraine strikes Crimea bridge again &lt;i&gt;(observed)&lt;/i&gt; [1][2]&lt;/li&gt;
+&lt;li&gt;New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says &lt;i&gt;(observed)&lt;/i&gt; [3][4]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: European investigators to help Serbia establish cause of deadly explosion &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Drone strikes kill dozens in Sudan displacement camp, UN says &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Burundi dismisses rebel claims over drone attacks in eastern DR Congo &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Critical Keycloak flaw reportedly exploited to hijack accounts &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Drone strikes kill dozens in Sudan displacement camp, UN says&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: European investigators to help Serbia establish cause of deadly explosion&lt;/b&gt; Would confirm or contradict the current account. [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/ukraine-strikes-crimea-bridge-again&quot;&gt;France 24: Ukraine strikes Crimea bridge again&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss&quot;&gt;Al Jazeera: Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMixAFBVV95cUxQMm9qdDh1aGVoSnRPMUMtb2tiOGdVVzNqdXIta0NiT1RMMDMwNGctWHV2MGpMMk9OOGNHY1IwZnBTT2VhemZnS2RDNFk2R1JVSkp1RVR1X0VaSngzcEhRMzVkUHhYRnVCVl9yVVdHWUFxdllqZEs2aFZHMDY2UWhZV1liVmpEdDk2cVZjWS12ci1oR0NyQVhXU0pxS3FMUFpzZFNTLS1wVkVfOUt0SXhXOTFsRkU3bmY0TVhSWDVxOGJvOElT?oc=5&quot;&gt;Reuters (via Google News): New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: Ukraine says fresh strikes on Crimean Bridge have fully cut transport&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength&quot;&gt;The Guardian World: In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says&quot;&gt;France 24: Drone strikes kill dozens in Sudan displacement camp, UN says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cvrllr2w18n0o&quot;&gt;BBC News World: European investigators to help Serbia establish cause of deadly explosion&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/ckq66r00gny6o&quot;&gt;BBC News World: Burundi dismisses rebel claims over drone attacks in eastern DR Congo&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts&quot;&gt;BleepingComputer: Critical Keycloak flaw reportedly exploited to hijack accounts&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions&quot;&gt;The Guardian World: Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-20</id><title>Campfire Transmissions 2026-12-20</title><updated>2026-12-20T12:05:34.509827+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-20.epub"/><summary>Highest-ranked development: Russian strikes kill four in Ukraine&#x27;s Zaporizhzhia, Zelensky says. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russian strikes kill four in Ukraine&amp;#x27;s Zaporizhzhia, Zelensky says. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to France 24: Live: Russian strikes kill four in Ukraine&amp;#x27;s Zaporizhzhia, Zelensky says &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
@@ -461,43 +494,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy&quot;&gt;The Guardian World: Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss&quot;&gt;Al Jazeera: Afghanistan says at least three soldiers killed in Pakistani strike&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse&quot;&gt;The Guardian World: WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-07</id><title>Campfire Transmissions 2026-12-07</title><updated>2026-12-07T12:05:40.974609+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-07.epub"/><summary>Highest-ranked development: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;li&gt;According to Al Jazeera: Israeli air strike in Gaza kills at least two Palestinians &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BBC News World: Pakistan accuses India&amp;#x27;s spy agency of masterminding copper mine attack &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: US military kills 2 in strike on alleged drug boat in Caribbean &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BleepingComputer: Microsoft warns of Exchange Server zero-day exploited in attacks &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI&amp;gt;=III. &lt;i&gt;(observed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated since previous brief: US military says six killed in strike on alleged drug boat in Caribbean Sea [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Microsoft warns of Exchange Server zero-day exploited in attacks&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting&quot;&gt;The Guardian World: F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks&quot;&gt;BleepingComputer: Microsoft warns of Exchange Server zero-day exploited in attacks&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia&quot;&gt;The Guardian World: Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean&quot;&gt;The Guardian World: US military kills 2 in strike on alleged drug boat in Caribbean&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss&quot;&gt;Al Jazeera: Israeli air strike in Gaza kills at least two Palestinians&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates&quot;&gt;The Guardian World: Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1581321&quot;&gt;GDACS: Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI&amp;gt;=III.&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c60rkxvdvp54o&quot;&gt;BBC News World: Pakistan accuses India&amp;#x27;s spy agency of masterminding copper mine attack&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>

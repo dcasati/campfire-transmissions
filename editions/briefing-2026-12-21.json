@@ -1,0 +1,285 @@
+{
+ "bluf": "Highest-ranked development: Ukraine strikes Crimea bridge again. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 135,
+  "items": 181,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E7",
+   "kind": "attributed",
+   "refs": [
+    9
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: Critical Keycloak flaw reportedly exploited to hijack accounts"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-21",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 8.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-21T12:05:33.175805+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "Ukraine strikes Crimea bridge again"
+    },
+    {
+     "event_id": "E2",
+     "kind": "observed",
+     "refs": [
+      3,
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: European investigators to help Serbia establish cause of deadly explosion"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Other Regions",
+     "text": "According to France 24: Drone strikes kill dozens in Sudan displacement camp, UN says"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Burundi dismisses rebel claims over drone attacks in eastern DR Congo"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "963745c9fdf90e79",
+   "n": 1,
+   "name": "France 24",
+   "published": "2026-12-21T09:26:57+00:00",
+   "title": "Ukraine strikes Crimea bridge again",
+   "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again"
+  },
+  {
+   "id": "85537abc4d31aeeb",
+   "n": 2,
+   "name": "Al Jazeera",
+   "published": "2026-12-21T10:43:05+00:00",
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
+  },
+  {
+   "id": "91fc0356572ee3bf",
+   "n": 3,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-20T20:45:30+00:00",
+   "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMm9qdDh1aGVoSnRPMUMtb2tiOGdVVzNqdXIta0NiT1RMMDMwNGctWHV2MGpMMk9OOGNHY1IwZnBTT2VhemZnS2RDNFk2R1JVSkp1RVR1X0VaSngzcEhRMzVkUHhYRnVCVl9yVVdHWUFxdllqZEs2aFZHMDY2UWhZV1liVmpEdDk2cVZjWS12ci1oR0NyQVhXU0pxS3FMUFpzZFNTLS1wVkVfOUt0SXhXOTFsRkU3bmY0TVhSWDVxOGJvOElT?oc=5"
+  },
+  {
+   "id": "16014884ba100050",
+   "n": 4,
+   "name": "Deutsche Welle",
+   "published": "2026-12-20T19:04:00+00:00",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "3d913550215f9f10",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-21T06:00:26+00:00",
+   "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+   "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+  },
+  {
+   "id": "4e316974a71c311f",
+   "n": 6,
+   "name": "France 24",
+   "published": "2026-12-20T17:53:47+00:00",
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+  },
+  {
+   "id": "bc5701934997dcf8",
+   "n": 7,
+   "name": "BBC News World",
+   "published": "2026-12-21T11:55:17+00:00",
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
+  },
+  {
+   "id": "0c2090b9a411c246",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-21T05:29:11+00:00",
+   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o"
+  },
+  {
+   "id": "2ecbe92eda44c5d1",
+   "n": 9,
+   "name": "BleepingComputer",
+   "published": "2026-12-21T03:53:54+00:00",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
+  },
+  {
+   "id": "6ce64278ddd02f00",
+   "n": 10,
+   "name": "The Guardian World",
+   "published": "2026-12-20T15:28:15+00:00",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: European investigators to help Serbia establish cause of deadly explosion",
+   "refs": [
+    7
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-21T12:05:33.175805+00:00",
+ "window_start": "2026-12-20T12:05:33.175805+00:00",
+ "words": 188
+}
