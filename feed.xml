@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-21T12:05:33.175805+00:00</updated>
+<updated>2026-12-22T19:23:14.464538+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-22</id><title>Campfire Transmissions 2026-12-22</title><updated>2026-12-22T19:23:14.464538+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-22.epub"/><summary>Highest-ranked development: Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BBC News World: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to Reuters (via Google News): NATO allies deploy anti-drone systems to Romania amid Black Sea attacks – Reuters &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame &lt;i&gt;(observed)&lt;/i&gt; [1][2]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Israeli drone strike kills three in central Gaza &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Israeli attacks kill five Palestinians across Gaza &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Iran blames US for deadly drone strike in Iraq &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: Apple patches MobileBackup zero-day flaw exploited in attacks &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;6 new and 2 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: Microsoft releases emergency patch for new IIS zero-day exploited in attacks [6]&lt;/li&gt;
+&lt;li&gt;Updated since previous brief: Palestinian basketball player Musa killed in Israeli attack on Gaza [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Israeli drone strike kills three in central Gaza&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5&quot;&gt;Reuters (via Google News): Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/crz99pyd2xn3o&quot;&gt;BBC News World: Houthis and Yemen government trade blame after strike kills 17&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cre33wvjq8qno&quot;&gt;BBC News World: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq&quot;&gt;The Guardian World: Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss&quot;&gt;Al Jazeera: Israeli drone strike kills three in central Gaza&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks&quot;&gt;BleepingComputer: Apple patches MobileBackup zero-day flaw exploited in attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss&quot;&gt;Al Jazeera: Israeli attacks kill five Palestinians across Gaza&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o&quot;&gt;BBC News World: Iran blames US for deadly drone strike in Iraq&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMiZEFVX3lxTE83dHItODdGSWh2NnMyVUxCemo2NFFuVFJ4ZEFfVERjMEkwbmEyczc1WTRjLUxtR0ZwSjAtQmt0Ui1lSlFac2dDVmxBUm1QUUlSZ0ExZ0hJQWp0MjFPMTZaZ1BXSi3SAXBBVV95cUxOOWpJVVdjUUczTmVPYkR1c2pKWUoyRlpEbFJBN2xPMkk0cy1tRlJhVlRjU3ZmdXQzelg5bERVZC1XY2dlNi1wY0U2TXZwMEI3bDRMTXN4SmNVa2NtbUpuMkJsLWlaa1U0czNoc0FMOVh5?oc=5&quot;&gt;Reuters (via Google News): NATO allies deploy anti-drone systems to Romania amid Black Sea attacks – Reuters&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-21</id><title>Campfire Transmissions 2026-12-21</title><updated>2026-12-21T12:05:33.175805+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-21.epub"/><summary>Highest-ranked development: Ukraine strikes Crimea bridge again. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Ukraine strikes Crimea bridge again. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;Ukraine strikes Crimea bridge again &lt;i&gt;(observed)&lt;/i&gt; [1][2]&lt;/li&gt;
@@ -460,39 +496,5 @@
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o&quot;&gt;BBC News World: Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: Pakistan attacks Afghan site after terror attack on mine project&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting&quot;&gt;The Guardian World: ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-08</id><title>Campfire Transmissions 2026-12-08</title><updated>2026-12-08T12:05:46.394625+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-08.epub"/><summary>Highest-ranked development: California sentences Park Fire arsonist to 34 years to life in prison. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: California sentences Park Fire arsonist to 34 years to life in prison. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Torrential rain damages more than 100,000 tents, worsening conditions for Gaza’s displaced &lt;i&gt;(observed)&lt;/i&gt; [4][5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Al Jazeera: Pakistani air strike kills three Afghan soldiers in Nimroz, official says &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;According to Al Jazeera: Afghanistan says at least three soldiers killed in Pakistani strike &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Al Jazeera: California sentences Park Fire arsonist to 34 years to life in prison &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BleepingComputer: Hackers flood GitHub with fake Windows apps to spread infostealers &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: California sentences Park Fire arsonist to 34 years to life in prison&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Pakistani air strike kills three Afghan soldiers in Nimroz, official says&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Hackers flood GitHub with fake Windows apps to spread infostealers&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss&quot;&gt;Al Jazeera: California sentences Park Fire arsonist to 34 years to life in prison&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss&quot;&gt;Al Jazeera: Pakistani air strike kills three Afghan soldiers in Nimroz, official says&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks&quot;&gt;BleepingComputer: Hackers flood GitHub with fake Windows apps to spread infostealers&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW9seU11WEJmWGNYUU5UODNpVEZTN3BnQlFzQl9oUUFQNHd5S09mcGxwVHlveWY4bDViSXhwd0lhZUZpejBuM3V4Z0VrejAyRTVmdUVxeEVaLWhXcHB6Qk5xbjhkRG1nRVp0YkZFMHpfeVBYeFZrTjVjaW40RUpXT0N5VERrV29KMG96eE56QkFKMk9zeDB5TzJvbVpIOVk5MWhFeFpYSFhxWjRjVWdScTN6STd5ZXFEeDVCX3JsenI?oc=5&quot;&gt;Reuters (via Google News): Torrential rain damages more than 100,000 tents, worsening conditions for Gaza’s displaced&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents&quot;&gt;The Guardian World: Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy&quot;&gt;The Guardian World: Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss&quot;&gt;Al Jazeera: Afghanistan says at least three soldiers killed in Pakistani strike&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse&quot;&gt;The Guardian World: WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
