@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-22T19:23:14.464538+00:00</updated>
+<updated>2026-12-23T12:05:27.493726+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-23</id><title>Campfire Transmissions 2026-12-23</title><updated>2026-12-23T12:05:27.493726+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-23.epub"/><summary>Highest-ranked development: Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
+&lt;li&gt;According to France 24: Ukraine: Waves of Russian missiles launches hours before holiday ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to France 24: Russia strikes Ukraine ahead of truce &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;li&gt;According to France 24: Live: Zelensky blasts Russia&amp;#x27;s &amp;#x27;asinine evil&amp;#x27;, &amp;#x27;desire to destroy lives&amp;#x27; after pre-ceasefire barrage &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;No immediate plan for further military action in Iran, says Trump after Eisenkot meeting &lt;i&gt;(observed)&lt;/i&gt; [10][11][12]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;North America&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to CBC Calgary: How this couple is reviving a dying 200-year-old candy craft &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to Reuters (via Google News): Canadian dollar hits 11-day high as Middle East attacks boost oil prices &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: ServiceNow warns of AI Platform zero-day exploited in attacks &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: F5 warns of BIG-IP APM, AI security zero-days exploited in attacks [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: How this couple is reviving a dying 200-year-old candy craft&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Ukraine: Waves of Russian missiles launches hours before holiday ceasefire&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Russia strikes Ukraine ahead of truce&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqgkk722013zo&quot;&gt;BBC News World: Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss&quot;&gt;Al Jazeera: Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit&quot;&gt;The Guardian World: Russian attacks on Ukraine kill at least 10 people before Christmas truce&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.cbc.ca/player/play/9.7468490?cmp=rss&quot;&gt;CBC Calgary: How this couple is reviving a dying 200-year-old candy craft&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire&quot;&gt;France 24: Ukraine: Waves of Russian missiles launches hours before holiday ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce&quot;&gt;France 24: Russia strikes Ukraine ahead of truce&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires&quot;&gt;France 24: Live: Zelensky blasts Russia&amp;#x27;s &amp;#x27;asinine evil&amp;#x27;, &amp;#x27;desire to destroy lives&amp;#x27; after pre-ceasefire barrage&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks&quot;&gt;BleepingComputer: ServiceNow warns of AI Platform zero-day exploited in attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU?oc=5&quot;&gt;Reuters (via Google News): Canadian dollar hits 11-day high as Middle East attacks boost oil prices&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o&quot;&gt;BBC News World: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot&quot;&gt;France 24: Trump has &amp;#x27;no immediate plan&amp;#x27; for new strikes on Iran after meeting Eisenkot&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;12&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago&quot;&gt;The Guardian World: Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-22</id><title>Campfire Transmissions 2026-12-22</title><updated>2026-12-22T19:23:14.464538+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-22.epub"/><summary>Highest-ranked development: Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to BBC News World: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
@@ -459,42 +501,5 @@
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power&quot;&gt;France 24: Macron rekindles France’s 80-year love affair with nuclear power&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day&quot;&gt;The Guardian World: Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral&quot;&gt;France 24: Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-09</id><title>Campfire Transmissions 2026-12-09</title><updated>2026-12-09T12:05:41.144644+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-09.epub"/><summary>Highest-ranked development: Houthis hit Saudi Arabia&#x27;s iconic Kingdom Tower, 13 injuries reported. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Houthis hit Saudi Arabia&amp;#x27;s iconic Kingdom Tower, 13 injuries reported. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BBC News World: Tracing the victims of one of Russia&amp;#x27;s deadliest attacks on Ukraine &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;According to BBC News World: Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Houthis hit Saudi Arabia&amp;#x27;s iconic Kingdom Tower, 13 injuries reported &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
-&lt;li&gt;According to BBC News World: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Reuters (via Google News): Afghanistan Carries Out Airstrikes in Pakistan&amp;#x27;s Balochistan in Retaliation for Strikes &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;li&gt;According to Deutsche Welle: Pakistan attacks Afghan site after terror attack on mine project &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;North America&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BleepingComputer: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Tracing the victims of one of Russia&amp;#x27;s deadliest attacks on Ukraine&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: Houthis hit Saudi Arabia&amp;#x27;s iconic Kingdom Tower, 13 injuries reported&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia&quot;&gt;The Guardian World: Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss&quot;&gt;Al Jazeera: Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days&quot;&gt;BleepingComputer: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cr782q4gv2glo&quot;&gt;BBC News World: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/c6x294k2jp8do&quot;&gt;BBC News World: Tracing the victims of one of Russia&amp;#x27;s deadliest attacks on Ukraine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5&quot;&gt;Reuters (via Google News): Afghanistan Carries Out Airstrikes in Pakistan&amp;#x27;s Balochistan in Retaliation for Strikes&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o&quot;&gt;BBC News World: Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: Pakistan attacks Afghan site after terror attack on mine project&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting&quot;&gt;The Guardian World: ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
