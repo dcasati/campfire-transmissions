@@ -1,0 +1,285 @@
+{
+ "bluf": "Highest-ranked development: Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    1,
+    2
+   ],
+   "text": "Updated since previous brief: Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 164,
+  "items": 191,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-24",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 8.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-24T12:05:37.705532+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Deadly strike on Kyiv damages homes and school ahead of ceasefire"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Al Jazeera: Russia-Ukraine ceasefire begins. History suggests these deals rarely hold"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Christmas truce takes effect in war-weary Ukraine"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Middle East",
+     "text": "According to Al Jazeera: Saudi forces down missile, drones as Houthis claim hits on energy sites"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to France 24: Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Other Regions",
+     "text": "According to Al Jazeera: Finland shoots down flying object, probes suspected airspace violation"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "a264e07123e5c26c",
+   "n": 1,
+   "name": "France 24",
+   "published": "2026-12-23T23:38:15+00:00",
+   "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+   "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+  },
+  {
+   "id": "5a940ed4895ce8e4",
+   "n": 2,
+   "name": "Al Jazeera",
+   "published": "2026-12-24T05:45:04+00:00",
+   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+  },
+  {
+   "id": "0d2644f1461666ae",
+   "n": 3,
+   "name": "BBC News World",
+   "published": "2026-12-23T14:08:12+00:00",
+   "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o"
+  },
+  {
+   "id": "e1776e8c99ee0b0d",
+   "n": 4,
+   "name": "Al Jazeera",
+   "published": "2026-12-24T10:34:32+00:00",
+   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+  },
+  {
+   "id": "5af201025f75d8f9",
+   "n": 5,
+   "name": "France 24",
+   "published": "2026-12-24T04:19:44+00:00",
+   "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+   "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+  },
+  {
+   "id": "25e6ca394b0ff227",
+   "n": 6,
+   "name": "Al Jazeera",
+   "published": "2026-12-24T04:36:40+00:00",
+   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+  },
+  {
+   "id": "f4d678f3d7ffde33",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-24T09:53:20+00:00",
+   "title": "Christmas truce takes effect in war-weary Ukraine",
+   "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
+  },
+  {
+   "id": "5fc518ea4262e746",
+   "n": 8,
+   "name": "The Guardian World",
+   "published": "2026-12-24T10:10:38+00:00",
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+  },
+  {
+   "id": "b7abe558d13ba3b1",
+   "n": 9,
+   "name": "Al Jazeera",
+   "published": "2026-12-24T03:46:57+00:00",
+   "title": "Finland shoots down flying object, probes suspected airspace violation",
+   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-24T12:05:37.705532+00:00",
+ "window_start": "2026-12-23T12:05:37.705532+00:00",
+ "words": 213
+}

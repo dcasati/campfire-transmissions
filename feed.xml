@@ -2,10 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-23T12:05:27.493726+00:00</updated>
+<updated>2026-12-24T12:05:37.705532+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-24</id><title>Campfire Transmissions 2026-12-24</title><updated>2026-12-24T12:05:37.705532+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-24.epub"/><summary>Highest-ranked development: Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes &lt;i&gt;(observed)&lt;/i&gt; [1][2]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Deadly strike on Kyiv damages homes and school ahead of ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to Al Jazeera: Russia-Ukraine ceasefire begins. History suggests these deals rarely hold &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to France 24: Christmas truce takes effect in war-weary Ukraine &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to Al Jazeera: Saudi forces down missile, drones as Houthis claim hits on energy sites &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to Al Jazeera: Finland shoots down flying object, probes suspected airspace violation &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire [1][2]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Deadly strike on Kyiv damages homes and school ahead of ceasefire&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Russia-Ukraine ceasefire begins. History suggests these deals rarely hold&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes&quot;&gt;France 24: Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss&quot;&gt;Al Jazeera: Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/cwlyylmzlme2o&quot;&gt;BBC News World: Deadly strike on Kyiv damages homes and school ahead of ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss&quot;&gt;Al Jazeera: Russia-Ukraine ceasefire begins. History suggests these deals rarely hold&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates&quot;&gt;France 24: Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss&quot;&gt;Al Jazeera: Saudi forces down missile, drones as Houthis claim hits on energy sites&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine&quot;&gt;France 24: Christmas truce takes effect in war-weary Ukraine&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia&quot;&gt;The Guardian World: Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss&quot;&gt;Al Jazeera: Finland shoots down flying object, probes suspected airspace violation&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-23</id><title>Campfire Transmissions 2026-12-23</title><updated>2026-12-23T12:05:27.493726+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-23.epub"/><summary>Highest-ranked development: Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
@@ -463,43 +500,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation&quot;&gt;France 24: Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged&quot;&gt;France 24: ‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates&quot;&gt;The Guardian World: Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-10</id><title>Campfire Transmissions 2026-12-10</title><updated>2026-12-10T12:05:36.528246+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-10.epub"/><summary>Highest-ranked development: Colombian president says his helicopter was targeted in drone attack that killed woman. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Colombian president says his helicopter was targeted in drone attack that killed woman. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Reuters (via Google News): Blast at Russian nuclear weapons centre killed scientists working on military projects – Reuters &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;li&gt;According to France 24: Macron rekindles France’s 80-year love affair with nuclear power &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;li&gt;According to France 24: Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Colombian president says his helicopter was targeted in drone attack that killed woman &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BleepingComputer: Cisco warns of new Secure Email Gateway zero-day exploited in attacks &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;li&gt;According to BleepingComputer: Texas, Maryland confirm cyber incidents as unemployment sites go dark &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;According to BleepingComputer: Critical NemesIIS Microsoft flaw now widely exploited in attacks &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated since previous brief: Microsoft warns of Exchange Server zero-day exploited in attacks [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Cisco warns of new Secure Email Gateway zero-day exploited in attacks&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Blast at Russian nuclear weapons centre killed scientists working on military projects – Reuters&lt;/b&gt; Would confirm or contradict the current account. [5]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Texas, Maryland confirm cyber incidents as unemployment sites go dark&lt;/b&gt; Would confirm or contradict the current account. [6]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo&quot;&gt;BBC News World: Colombian president says his helicopter was targeted in drone attack that killed woman&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf&quot;&gt;Deutsche Welle: Colombia president says he was targeted by drone strike&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack&quot;&gt;The Guardian World: Colombia president says his helicopter targeted in drone attack&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks&quot;&gt;BleepingComputer: Cisco warns of new Secure Email Gateway zero-day exploited in attacks&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lS2s0SURVX212ekhoTmhRWjdEUnZuVHFNRFFOalJqeVFvaWszUm4tT0J5LWlyWlZGUm9nV0NYZTJUdTdGVU9zOV9OTGRzbjJwQ3BKWkx6ak1VOVhpMzZtX3hOTGPSAXBBVV95cUxQSXVrU0lIcVR2TWVYejFWU2YtZDhZcndPUk95RDFGN2drOVdPV3pJNmljXzNnNUJnR3IyenlrZE1fVmZPYjlzVUg2UFBKZVg2WDRqZGZhSFhuVURtZG9jRWJLaU0yR3pqbVo3T0RKV3ph?oc=5&quot;&gt;Reuters (via Google News): Blast at Russian nuclear weapons centre killed scientists working on military projects – Reuters&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark&quot;&gt;BleepingComputer: Texas, Maryland confirm cyber incidents as unemployment sites go dark&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks&quot;&gt;BleepingComputer: Critical NemesIIS Microsoft flaw now widely exploited in attacks&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power&quot;&gt;France 24: Macron rekindles France’s 80-year love affair with nuclear power&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day&quot;&gt;The Guardian World: Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral&quot;&gt;France 24: Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
