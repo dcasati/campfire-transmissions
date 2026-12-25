@@ -1,0 +1,284 @@
+{
+ "bluf": "Highest-ranked development: Demand for cash jumps in Canada after cyber-attack warning. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    5
+   ],
+   "text": "Updated since previous brief: Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says"
+  }
+ ],
+ "changes_summary": "7 new and 1 updated development(s) reported.",
+ "collection": {
+  "clusters": 134,
+  "items": 153,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [
+  {
+   "event_id": "E7",
+   "kind": "attributed",
+   "refs": [
+    7
+   ],
+   "section": "Cyber and Infrastructure",
+   "text": "According to BleepingComputer: PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+  }
+ ],
+ "disasters": [],
+ "edition": "2026-12-25",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 7.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.75,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E8",
+   "score": 7.7,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-25T12:05:28.038873+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Christmas: What do Ukrainians and Russians think about the truce?"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Ukraine and Russia trade blame over violations as Christmas truce begins"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "North America",
+     "text": "According to BBC News World: Demand for cash jumps in Canada after cyber-attack warning"
+    }
+   ],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "observed",
+     "refs": [
+      8,
+      9
+     ],
+     "section": "Other Regions",
+     "text": "Peru landslide death toll jumps as rescue efforts continue"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "fad42259d60e3f1e",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-12-24T19:16:27+00:00",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+  },
+  {
+   "id": "7eee39a5bda2c69a",
+   "n": 2,
+   "name": "France 24",
+   "published": "2026-12-24T17:15:11+00:00",
+   "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+   "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce"
+  },
+  {
+   "id": "50765c4a97376644",
+   "n": 3,
+   "name": "The Guardian World",
+   "published": "2026-12-24T14:06:53+00:00",
+   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+  },
+  {
+   "id": "7dd9af164ac8a06b",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-12-24T15:54:34+00:00",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
+  },
+  {
+   "id": "436322b97b429f9d",
+   "n": 5,
+   "name": "France 24",
+   "published": "2026-12-25T06:18:22+00:00",
+   "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+   "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+  },
+  {
+   "id": "eaca27952e151f98",
+   "n": 6,
+   "name": "BBC News World",
+   "published": "2026-12-24T20:56:02+00:00",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno"
+  },
+  {
+   "id": "6abdb8cfb1c80171",
+   "n": 7,
+   "name": "BleepingComputer",
+   "published": "2026-12-24T13:02:50+00:00",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+  },
+  {
+   "id": "14406532ab88ae7c",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-24T13:07:54+00:00",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+  },
+  {
+   "id": "58fecda62e5a27f3",
+   "n": 9,
+   "name": "Al Jazeera",
+   "published": "2026-12-25T06:55:02+00:00",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Demand for cash jumps in Canada after cyber-attack warning",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Christmas: What do Ukrainians and Russians think about the truce?",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-25T12:05:28.038873+00:00",
+ "window_start": "2026-12-24T12:05:28.038873+00:00",
+ "words": 226
+}
