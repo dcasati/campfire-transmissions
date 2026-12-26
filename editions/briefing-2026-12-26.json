@@ -1,0 +1,315 @@
+{
+ "bluf": "Highest-ranked development: US warship spotted off Cuba as fears of military strike mount. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "7 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 102,
+  "items": 133,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-26",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.65,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 9.7,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E3",
+   "score": 9.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E7",
+   "score": 7.7,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E8",
+   "score": 7.633,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-26T12:05:33.047309+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "observed",
+     "refs": [
+      4,
+      5
+     ],
+     "section": "Europe / Russia",
+     "text": "Russia resumes strikes across Ukraine after ceasefire ends"
+    },
+    {
+     "event_id": "E3",
+     "kind": "observed",
+     "refs": [
+      6,
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "Kyiv hit by missiles after Christmas ceasefire, one person killed"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Other Regions",
+     "text": "US warship spotted off Cuba as fears of military strike mount"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      10,
+      11,
+      12
+     ],
+     "section": "Other Regions",
+     "text": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports (Reported figures differ: 14 (aljazeera); 14 (bbc_world); 14 (guardian_world); 13, 7 (reuters))"
+    },
+    {
+     "event_id": "E8",
+     "kind": "observed",
+     "refs": [
+      13,
+      14,
+      15
+     ],
+     "section": "Other Regions",
+     "text": "DR Congo: Ebola outbreak death toll tops 7,000"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "fb8423d1b1039b85",
+   "n": 1,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-26T06:07:43+00:00",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+  },
+  {
+   "id": "5f230b7953552f2f",
+   "n": 2,
+   "name": "Al Jazeera",
+   "published": "2026-12-26T05:16:38+00:00",
+   "title": "US warship spotted near Cuba as military tensions escalate",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+  },
+  {
+   "id": "19d87b1fdd85af15",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-26T10:48:12+00:00",
+   "title": "US warship spotted off Cuban coast",
+   "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast"
+  },
+  {
+   "id": "04dbb16c90e8cf45",
+   "n": 4,
+   "name": "BBC News World",
+   "published": "2026-12-26T09:35:19+00:00",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+  },
+  {
+   "id": "c8248402922eebc8",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-25T21:54:32+00:00",
+   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+  },
+  {
+   "id": "cdbd4eb01e0aaa84",
+   "n": 6,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-26T08:43:39+00:00",
+   "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+  },
+  {
+   "id": "f9b623171fa8e37a",
+   "n": 7,
+   "name": "The Guardian World",
+   "published": "2026-12-26T11:31:04+00:00",
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+  },
+  {
+   "id": "6479ae4635145ab6",
+   "n": 8,
+   "name": "France 24",
+   "published": "2026-12-26T06:05:34+00:00",
+   "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+  },
+  {
+   "id": "a697d524f6da7ed0",
+   "n": 9,
+   "name": "France 24",
+   "published": "2026-12-25T14:42:36+00:00",
+   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+  },
+  {
+   "id": "187a2abed5696a24",
+   "n": 10,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-26T04:45:22+00:00",
+   "title": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5"
+  },
+  {
+   "id": "921f69a6096fe8dd",
+   "n": 11,
+   "name": "BBC News World",
+   "published": "2026-12-26T05:23:39+00:00",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+  },
+  {
+   "id": "43d93bc783d6e7b0",
+   "n": 12,
+   "name": "The Guardian World",
+   "published": "2026-12-26T05:27:33+00:00",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+  },
+  {
+   "id": "d90dd73550c05a02",
+   "n": 13,
+   "name": "Deutsche Welle",
+   "published": "2026-12-26T10:48:00+00:00",
+   "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+   "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "0b7747c474965bcd",
+   "n": 14,
+   "name": "France 24",
+   "published": "2026-12-26T10:12:49+00:00",
+   "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+   "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+  },
+  {
+   "id": "1a71dfca12b34c91",
+   "n": 15,
+   "name": "Al Jazeera",
+   "published": "2026-12-26T11:35:49+00:00",
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+   "refs": [
+    8
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "refs": [
+    9
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports",
+   "refs": [
+    10
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-26T12:05:33.047309+00:00",
+ "window_start": "2026-12-25T12:05:33.047309+00:00",
+ "words": 196
+}
