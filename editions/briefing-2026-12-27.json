@@ -1,0 +1,307 @@
+{
+ "bluf": "Highest-ranked development: Seven killed in strike on school in Yemen’s Taiz, medical sources say. Further items follow by region.",
+ "changes": [
+  {
+   "refs": [
+    6
+   ],
+   "text": "Updated since previous brief: Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends"
+  },
+  {
+   "refs": [
+    11
+   ],
+   "text": "Updated since previous brief: Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends"
+  }
+ ],
+ "changes_summary": "6 new and 2 updated development(s) reported.",
+ "collection": {
+  "clusters": 116,
+  "items": 138,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-27",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.733,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 10.68,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.85,
+   "status": "updated"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.85,
+   "status": "updated"
+  }
+ ],
+ "generated_at": "2026-12-27T12:05:34.579904+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      11
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Ukraine: Several Russian strikes reported after Christmas truce ends"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2
+     ],
+     "section": "Middle East",
+     "text": "Seven killed in strike on school in Yemen’s Taiz, medical sources say"
+    },
+    {
+     "event_id": "E2",
+     "kind": "observed",
+     "refs": [
+      3,
+      4,
+      5
+     ],
+     "section": "Middle East",
+     "text": "Hezbollah's top military commander killed in Israeli air strike"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Middle East",
+     "text": "According to Deutsche Welle: Israel hits east Lebanon after strike kills Hezbollah leader"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Middle East",
+     "text": "According to France 24: Live: Lebanese authorities report series of Israeli strikes in east, outside warning are"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Other Regions",
+     "text": "According to France 24: El Nino to persist well into 2027"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "c2901ca4230ac06f",
+   "n": 1,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-26T13:00:08+00:00",
+   "title": "Seven killed in strike on school in Yemen’s Taiz, medical sources say",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEd2TDRzaW56QW8zc0hCdG1Tdi1hZTFEVEdCbjZJbTM5eFJlRWl0VnNsblNHY2JtY1N6Ykg4STBSbEQycEprTThmVlR1Z3h0YkVZZGRaaXlUTy1PYlN6S3FaNXhZRWwyVy1iVXRZWWhkbW5PWlRERnBzakV0YVpQenRBMHMyTl9aSUFUaDlfMklGelhjc0xIUWZ4NDNMZk9yQk5JetIBqgFBVV95cUxQZHM1VU5kaHpkSjB4VUZKU0ZsNXo4NVd0M1ZqUGtwUDBJLWg3RHE2WmdsbWRKVGhOeU52eHVUV05uZlpFd0R5ci1ITXJfYkJSb3JQaVJlUVNxZ0VMY285bUMtNlhnXy0yWWIwVEp0dTlKZ0FKRDIwaWZMVWtRS0JoMldTZG9lYWVmUnA2emJIMzNxVW1ERXNuYTRvUVZHOUdaLThSNzdVWUJ6Zw?oc=5"
+  },
+  {
+   "id": "b548e10f6f860923",
+   "n": 2,
+   "name": "The Guardian World",
+   "published": "2026-12-26T16:23:08+00:00",
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+  },
+  {
+   "id": "ecf1e93b7990a54f",
+   "n": 3,
+   "name": "BBC News World",
+   "published": "2026-12-27T06:48:17+00:00",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+  },
+  {
+   "id": "9e7c5d460ecd4b9e",
+   "n": 4,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-27T09:50:46+00:00",
+   "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+  },
+  {
+   "id": "a5e28363def03b00",
+   "n": 5,
+   "name": "Al Jazeera",
+   "published": "2026-12-27T03:11:59+00:00",
+   "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+  },
+  {
+   "id": "d1e143f3cc9cdcb9",
+   "n": 6,
+   "name": "France 24",
+   "published": "2026-12-26T16:58:49+00:00",
+   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+  },
+  {
+   "id": "04dbb16c90e8cf45",
+   "n": 7,
+   "name": "BBC News World",
+   "published": "2026-12-26T13:05:14+00:00",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+  },
+  {
+   "id": "521400f7518d3f31",
+   "n": 8,
+   "name": "Deutsche Welle",
+   "published": "2026-12-27T10:53:00+00:00",
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "id": "dcbbe968044b787d",
+   "n": 9,
+   "name": "France 24",
+   "published": "2026-12-27T06:03:18+00:00",
+   "title": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning are",
+   "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+  },
+  {
+   "id": "d6b6bd3c81b56979",
+   "n": 10,
+   "name": "France 24",
+   "published": "2026-12-27T11:17:39+00:00",
+   "title": "El Nino to persist well into 2027",
+   "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
+  },
+  {
+   "id": "c5acf91ee62786d3",
+   "n": 11,
+   "name": "France 24",
+   "published": "2026-12-26T12:55:31+00:00",
+   "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+   "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "refs": [
+    7
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Israel hits east Lebanon after strike kills Hezbollah leader",
+   "refs": [
+    8
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-27T12:05:34.579904+00:00",
+ "window_start": "2026-12-26T12:05:34.579904+00:00",
+ "words": 235
+}
