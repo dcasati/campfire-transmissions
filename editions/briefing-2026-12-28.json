@@ -1,0 +1,286 @@
+{
+ "bluf": "Highest-ranked development: Trump says US military launched 'precision strike' against Cuba targeting drone, missile programme. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 120,
+  "items": 147,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-28",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.64,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-28T12:05:33.073309+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Ukraine strikes Russia using only domestic missiles for first time, Zelensky says"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Middle East",
+     "text": "According to BBC News World: Funeral held for Hezbollah commander killed in Israeli strike"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Middle East",
+     "text": "According to Reuters (via Google News): Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "North America",
+     "text": "According to France 24: US lawmakers warn against military action in Cuba as fears of attack grow"
+    }
+   ],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Other Regions",
+     "text": "Trump says US military launched 'precision strike' against Cuba targeting drone, missile programme"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "20dc9c161f6df72d",
+   "n": 1,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-28T10:09:17+00:00",
+   "title": "Trump says US military launched 'precision strike' against Cuba targeting drone, missile programme",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Pa1NZY3ZOb0F4WFdQLWtOaG1heXl2SHRYV2lOUHhwWVZRanduaEY3YUIwS1NoeXNSVDZBTnpFSEVXMGstUU5SVg?oc=5"
+  },
+  {
+   "id": "fbedb36333ec90bf",
+   "n": 2,
+   "name": "Al Jazeera",
+   "published": "2026-12-28T07:14:26+00:00",
+   "title": "US launches strike against Cuba, Trump says",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+  },
+  {
+   "id": "10d4020cd2eb8bcb",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-28T08:35:39+00:00",
+   "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+   "url": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana"
+  },
+  {
+   "id": "dc7caba33844f53f",
+   "n": 4,
+   "name": "France 24",
+   "published": "2026-12-27T21:11:34+00:00",
+   "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+  },
+  {
+   "id": "ecf1e93b7990a54f",
+   "n": 5,
+   "name": "BBC News World",
+   "published": "2026-12-27T17:51:10+00:00",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+  },
+  {
+   "id": "b1e7b7427f5514cf",
+   "n": 6,
+   "name": "BBC News World",
+   "published": "2026-12-27T23:05:52+00:00",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+  },
+  {
+   "id": "69965739e91d1135",
+   "n": 7,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-27T14:44:40+00:00",
+   "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KOXNtMkVLVFRCQnhyaWxNT3hHa1hyaGRnRTF6U0dULWtCQ2NKUUt2bkZMdkJSU1NLOXdGc2lLbEdnN3FMSXl5RnBzT2NPWGRKbEQyRkRTRS02ellfdEtpQXRJWkNCTUtydFRoTzRR?oc=5"
+  },
+  {
+   "id": "55bd75141affb024",
+   "n": 8,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-27T18:38:28+00:00",
+   "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelensky says",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUh5dDljTzV2ZFVuX0NGZVpKbmVlbFowUmxtRzNrSWpmNEQzaVZGbFFTWWhLcWdZRm5vNUZ3NmNIZkItSXA3V0xQNHotLVlQamtjMUNrQlBRWWlBRFJxUWdTOEZxTmRFRTdSc0doQVBiYWVqWEVZeUFUMm9QajhQcGl5R1VRa0pCTzctelVQRTl1V2dpRkJETlVEV08wLXVra0dlMFFvRi1MMlJaTmdzY1MtX0NPbmhHSGFKNGI0cWk2SGg3aWZyeXBsdHE?oc=5"
+  },
+  {
+   "id": "e64ee6464c60e43e",
+   "n": 9,
+   "name": "France 24",
+   "published": "2026-12-28T00:31:23+00:00",
+   "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+   "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+  },
+  {
+   "id": "9bff6d4096db579c",
+   "n": 10,
+   "name": "The Guardian World",
+   "published": "2026-12-28T11:09:04+00:00",
+   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Funeral held for Hezbollah commander killed in Israeli strike",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "refs": [
+    6
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-28T12:05:33.073309+00:00",
+ "window_start": "2026-12-27T12:05:33.073309+00:00",
+ "words": 227
+}
