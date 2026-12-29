@@ -1,0 +1,268 @@
+{
+ "bluf": "Highest-ranked development: Death toll in Gaza Strip reaches 75,000, health ministry says. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 138,
+  "items": 173,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-29",
+ "events": [
+  {
+   "confidence": "low",
+   "event_id": "E1",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-29T12:05:36.655408+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Cuban diaspora in Miami celebrates US strikes on Havana"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "attributed",
+     "refs": [
+      1
+     ],
+     "section": "Middle East",
+     "text": "According to France 24: Death toll in Gaza Strip reaches 75,000, health ministry says"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Middle East",
+     "text": "According to The Guardian World: Tuesday briefing: What happened in Cuba, and what comes next?"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      2
+     ],
+     "section": "North America",
+     "text": "According to CBC Calgary: The U.S. strikes Cuba"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "North America",
+     "text": "According to France 24: US strikes Cuba in a major escalation leading to a diplomatic rupture"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "North America",
+     "text": "According to The Guardian World: First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks"
+    }
+   ],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Other Regions",
+     "text": "According to France 24: The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "4d70c73d529b87e7",
+   "n": 1,
+   "name": "France 24",
+   "published": "2026-12-29T00:47:40+00:00",
+   "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+  },
+  {
+   "id": "66c476f3c81805dc",
+   "n": 2,
+   "name": "CBC Calgary",
+   "published": "2026-12-29T11:00:00+00:00",
+   "title": "The U.S. strikes Cuba",
+   "url": "https://www.cbc.ca/radio/frontburner/the-u-s-strikes-cuba-9.7475845?cmp=rss"
+  },
+  {
+   "id": "f1eb51680bc662fa",
+   "n": 3,
+   "name": "France 24",
+   "published": "2026-12-28T16:45:10+00:00",
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+  },
+  {
+   "id": "0c86370f8e816f70",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2026-12-29T11:09:31+00:00",
+   "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+  },
+  {
+   "id": "72e9b0f6fc56adcb",
+   "n": 5,
+   "name": "France 24",
+   "published": "2026-12-29T11:39:02+00:00",
+   "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+   "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional"
+  },
+  {
+   "id": "4c5d70972473ebc1",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-29T06:40:41+00:00",
+   "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+   "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+  },
+  {
+   "id": "a69477069902b3cf",
+   "n": 7,
+   "name": "France 24",
+   "published": "2026-12-28T17:07:01+00:00",
+   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+  },
+  {
+   "id": "bdca7f323ac9dc18",
+   "n": 8,
+   "name": "France 24",
+   "published": "2026-12-29T11:37:02+00:00",
+   "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+   "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "refs": [
+    1
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: The U.S. strikes Cuba",
+   "refs": [
+    2
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-29T12:05:36.655408+00:00",
+ "window_start": "2026-12-28T12:05:36.655408+00:00",
+ "words": 201
+}
