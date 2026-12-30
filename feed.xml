@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-29T12:05:36.655408+00:00</updated>
+<updated>2026-12-30T12:05:27.107961+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2026-12-30</id><title>Campfire Transmissions 2026-12-30</title><updated>2026-12-30T12:05:27.107961+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-30.epub"/><summary>Highest-ranked development: PaperCut patches seven flaws exploited in zero-day attacks. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: PaperCut patches seven flaws exploited in zero-day attacks. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to France 24: Live: Trump says Washington is having &amp;#x27;extremely good talks&amp;#x27; with Cuba &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
+&lt;li&gt;According to France 24: Russian missile attack pummels Ukraine hours before New Year ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates &lt;i&gt;(attributed)&lt;/i&gt; [5]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Russia and Ukraine carry out deadly strikes ahead of new year ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
+&lt;li&gt;According to France 24: Tanker hit at Saudi Arabian port &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;North America&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to The Guardian World: US and Cuba trade verbal blows in tense UN security council meeting – as it happened &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BleepingComputer: PaperCut patches seven flaws exploited in zero-day attacks &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;7 new and 1 updated development(s) reported.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated since previous brief: Russia strikes Ukraine ahead of truce [8]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: PaperCut patches seven flaws exploited in zero-day attacks&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Live: Trump says Washington is having &amp;#x27;extremely good talks&amp;#x27; with Cuba&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Russian missile attack pummels Ukraine hours before New Year ceasefire&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks&quot;&gt;BleepingComputer: PaperCut patches seven flaws exploited in zero-day attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba&quot;&gt;France 24: Live: Trump says Washington is having &amp;#x27;extremely good talks&amp;#x27; with Cuba&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire&quot;&gt;France 24: Russian missile attack pummels Ukraine hours before New Year ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government&quot;&gt;The Guardian World: Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates&quot;&gt;The Guardian World: Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/tanker-hit-at-saudi-arabian-port&quot;&gt;France 24: Tanker hit at Saudi Arabian port&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting&quot;&gt;The Guardian World: US and Cuba trade verbal blows in tense UN security council meeting – as it happened&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cm4gg0113lwwo&quot;&gt;BBC News World: Russia and Ukraine carry out deadly strikes ahead of new year ceasefire&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2026-12-29</id><title>Campfire Transmissions 2026-12-29</title><updated>2026-12-29T12:05:36.655408+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-29.epub"/><summary>Highest-ranked development: Death toll in Gaza Strip reaches 75,000, health ministry says. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Death toll in Gaza Strip reaches 75,000, health ministry says. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to France 24: Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
@@ -479,36 +515,5 @@
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details&quot;&gt;BleepingComputer: Hostelworld data breach exposes guest bookings, contact details&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks&quot;&gt;BleepingComputer: Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services&quot;&gt;The Guardian World: Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-16</id><title>Campfire Transmissions 2026-12-16</title><updated>2026-12-16T12:05:26.748943+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-16.epub"/><summary>Highest-ranked development: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’ &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Australia cyber-attacks: what we know so far about the wave of data breaches &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;li&gt;According to The Guardian World: Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82 &lt;i&gt;(attributed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Cyber and Infrastructure&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BleepingComputer: Trend Micro discloses data breach after NemesIIS attacks &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;li&gt;According to SANS Internet Storm Center: Apple Patches December 2026, (Tue, Dec 15th) &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;According to BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;li&gt;According to BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km. &lt;i&gt;(observed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Trend Micro discloses data breach after NemesIIS attacks&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Australia cyber-attacks: what we know so far about the wave of data breaches&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks&quot;&gt;The Guardian World: Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks&quot;&gt;BleepingComputer: Trend Micro discloses data breach after NemesIIS attacks&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update&quot;&gt;The Guardian World: Australia cyber-attacks: what we know so far about the wave of data breaches&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82&quot;&gt;The Guardian World: Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1582816&quot;&gt;GDACS: Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://isc.sans.edu/diary/rss/33626&quot;&gt;SANS Internet Storm Center: Apple Patches December 2026, (Tue, Dec 15th)&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed&quot;&gt;BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks&quot;&gt;BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
