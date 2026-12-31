@@ -1,0 +1,277 @@
+{
+ "bluf": "Highest-ranked development: Al Jazeera cameraman killed in drone strike on hotel in Sudan. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 167,
+  "items": 177,
+  "quarantined": 0,
+  "sources_ok": 11,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2026-12-31",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 9.7,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E2",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E3",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 7.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 7.8,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2026-12-31T12:05:33.546848+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      6
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Ukraine hit by huge missile and drone attack shortly before start of ceasefire"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      7
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Households warned energy bills will not drop much in April due to cost of grid upgrades"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [],
+   "name": "Middle East"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Indo-Pacific",
+     "text": "According to Reuters (via Google News): N Korea's Kim vows to prioritize China ties and expand nuclear forces in 2027"
+    }
+   ],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2
+     ],
+     "section": "Other Regions",
+     "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      3
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Watch: On the ground in Cuba after US strikes"
+    },
+    {
+     "event_id": "E3",
+     "kind": "attributed",
+     "refs": [
+      4
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+    },
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      5
+     ],
+     "section": "Other Regions",
+     "text": "According to The Guardian World: Cuban president vows never to surrender as US urges Americans to consider leaving island"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Other Regions",
+     "text": "According to BBC News World: Cuba 'will not kneel before the empire', President Díaz-Canel says"
+    }
+   ],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "0924788a02c450f7",
+   "n": 1,
+   "name": "BBC News World",
+   "published": "2026-12-31T10:52:37+00:00",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+  },
+  {
+   "id": "e45250e59b73da0e",
+   "n": 2,
+   "name": "Al Jazeera",
+   "published": "2026-12-31T08:06:57+00:00",
+   "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss"
+  },
+  {
+   "id": "da35916500da31d1",
+   "n": 3,
+   "name": "BBC News World",
+   "published": "2026-12-30T19:59:03+00:00",
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro"
+  },
+  {
+   "id": "da08ee6e448bd1d3",
+   "n": 4,
+   "name": "BBC News World",
+   "published": "2026-12-31T08:35:33+00:00",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo"
+  },
+  {
+   "id": "90bdb4520c54efc9",
+   "n": 5,
+   "name": "The Guardian World",
+   "published": "2026-12-31T04:49:39+00:00",
+   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+  },
+  {
+   "id": "2585d960b38c867e",
+   "n": 6,
+   "name": "The Guardian World",
+   "published": "2026-12-30T23:18:16+00:00",
+   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+  },
+  {
+   "id": "29329233f41128ac",
+   "n": 7,
+   "name": "The Guardian World",
+   "published": "2026-12-31T09:14:13+00:00",
+   "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+   "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades"
+  },
+  {
+   "id": "ed68d4c26705d602",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2026-12-30T16:12:12+00:00",
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+  },
+  {
+   "id": "ef4432c2d4bc1726",
+   "n": 9,
+   "name": "Reuters (via Google News)",
+   "published": "2026-12-30T21:49:20+00:00",
+   "title": "N Korea's Kim vows to prioritize China ties and expand nuclear forces in 2027",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSndpb1JBdVpsQ29KNVJiTWVPbnE2bHVqY3BWdXRzUU1FQVo1dURMcl9tby1XdGFRdm9ySkcwUFFsTW1tWnl4NF9MQ2tIOTV5cnZIRktBbEMwWG91WnBYQ1dUbzVYS0xWWHgzRVlFODk5UlZmLVVQSC1xeGV3dThSbktJQTI4RHJ5QnZCX0Rta01CSHMwc3VaS1p1X1pFWnhjMjFkQmQtZHJ0eEZVVDVTTl9wdjJ6d0dybk9YZUJrOThGLVVWYS1V?oc=5"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Partial coverage: 3 of 14 sources unavailable.",
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: Watch: On the ground in Cuba after US strikes",
+   "refs": [
+    3
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Cuban president vows never to surrender as US urges Americans to consider leaving island",
+   "refs": [
+    5
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2026-12-31T12:05:33.546848+00:00",
+ "window_start": "2026-12-30T12:05:33.546848+00:00",
+ "words": 235
+}

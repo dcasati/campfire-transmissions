@@ -2,10 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:daily-wire:catalog</id>
 <title>Campfire Transmissions</title>
-<updated>2026-12-30T12:05:27.107961+00:00</updated>
+<updated>2026-12-31T12:05:33.546848+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" href="opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry><id>urn:daily-wire:2026-12-31</id><title>Campfire Transmissions 2026-12-31</title><updated>2026-12-31T12:05:33.546848+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-31</dc:issued><summary>evidence-only edition, 235 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-31.epub" type="application/epub+zip" length="4427"/></entry>
 <entry><id>urn:daily-wire:2026-12-30</id><title>Campfire Transmissions 2026-12-30</title><updated>2026-12-30T12:05:27.107961+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-30</dc:issued><summary>evidence-only edition, 220 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-30.epub" type="application/epub+zip" length="4194"/></entry>
 <entry><id>urn:daily-wire:2026-12-29</id><title>Campfire Transmissions 2026-12-29</title><updated>2026-12-29T12:05:36.655408+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-29</dc:issued><summary>evidence-only edition, 201 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-29.epub" type="application/epub+zip" length="4074"/></entry>
 <entry><id>urn:daily-wire:2026-12-28</id><title>Campfire Transmissions 2026-12-28</title><updated>2026-12-28T12:05:33.073309+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-28</dc:issued><summary>evidence-only edition, 227 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-28.epub" type="application/epub+zip" length="4678"/></entry>
@@ -35,5 +36,4 @@
 <entry><id>urn:daily-wire:2026-12-04</id><title>Campfire Transmissions 2026-12-04</title><updated>2026-12-04T12:05:27.167708+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-04</dc:issued><summary>evidence-only edition, 221 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-04.epub" type="application/epub+zip" length="4489"/></entry>
 <entry><id>urn:daily-wire:2026-12-03</id><title>Campfire Transmissions 2026-12-03</title><updated>2026-12-03T12:05:28.670123+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-03</dc:issued><summary>evidence-only edition, 232 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-03.epub" type="application/epub+zip" length="4290"/></entry>
 <entry><id>urn:daily-wire:2026-12-02</id><title>Campfire Transmissions 2026-12-02</title><updated>2026-12-02T12:05:28.971742+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-02</dc:issued><summary>evidence-only edition, 241 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-02.epub" type="application/epub+zip" length="4262"/></entry>
-<entry><id>urn:daily-wire:2026-12-01</id><title>Campfire Transmissions 2026-12-01</title><updated>2026-12-01T12:05:26.685742+00:00</updated><dc:language>en</dc:language><dc:issued>2026-12-01</dc:issued><summary>evidence-only edition, 239 words</summary><link rel="http://opds-spec.org/acquisition" href="editions/briefing-2026-12-01.epub" type="application/epub+zip" length="4653"/></entry>
 </feed>
