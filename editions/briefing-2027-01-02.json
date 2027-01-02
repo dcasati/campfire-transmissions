@@ -1,0 +1,302 @@
+{
+ "bluf": "Highest-ranked development: Trump, Israel's Eisenkot discuss Iran as US weighs new strikes. Further items follow by region.",
+ "changes": [],
+ "changes_summary": "8 new and 0 updated development(s) reported.",
+ "collection": {
+  "clusters": 106,
+  "items": 145,
+  "quarantined": 0,
+  "sources_ok": 14,
+  "sources_total": 14
+ },
+ "cyber": [],
+ "disasters": [],
+ "edition": "2027-01-02",
+ "events": [
+  {
+   "confidence": "high",
+   "event_id": "E1",
+   "score": 10.671,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E2",
+   "score": 10.6,
+   "status": "new"
+  },
+  {
+   "confidence": "high",
+   "event_id": "E3",
+   "score": 10.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E4",
+   "score": 9.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E5",
+   "score": 9.6,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E6",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E7",
+   "score": 8.8,
+   "status": "new"
+  },
+  {
+   "confidence": "low",
+   "event_id": "E8",
+   "score": 8.6,
+   "status": "new"
+  }
+ ],
+ "generated_at": "2027-01-02T12:05:35.853139+00:00",
+ "label": null,
+ "mode": "evidence-only",
+ "sections": [
+  {
+   "items": [
+    {
+     "event_id": "E4",
+     "kind": "attributed",
+     "refs": [
+      8
+     ],
+     "section": "Europe / Russia",
+     "text": "According to BBC News World: David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
+    },
+    {
+     "event_id": "E5",
+     "kind": "attributed",
+     "refs": [
+      9
+     ],
+     "section": "Europe / Russia",
+     "text": "According to France 24: Storm Eric: 13 French departments on orange alert, 350,000 households still without power"
+    },
+    {
+     "event_id": "E7",
+     "kind": "attributed",
+     "refs": [
+      11
+     ],
+     "section": "Europe / Russia",
+     "text": "According to Reuters (via Google News): Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires"
+    },
+    {
+     "event_id": "E8",
+     "kind": "attributed",
+     "refs": [
+      12
+     ],
+     "section": "Europe / Russia",
+     "text": "According to The Guardian World: Russia violated new year ceasefire killing six people, says Ukraine"
+    }
+   ],
+   "name": "Europe / Russia"
+  },
+  {
+   "items": [
+    {
+     "event_id": "E1",
+     "kind": "observed",
+     "refs": [
+      1,
+      2,
+      3
+     ],
+     "section": "Middle East",
+     "text": "Trump, Israel's Eisenkot discuss Iran as US weighs new strikes"
+    },
+    {
+     "event_id": "E2",
+     "kind": "attributed",
+     "refs": [
+      4,
+      5
+     ],
+     "section": "Middle East",
+     "text": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live (Reported figures differ: 389, 97 (france24); 97 (guardian_world))"
+    },
+    {
+     "event_id": "E3",
+     "kind": "observed",
+     "refs": [
+      6,
+      7
+     ],
+     "section": "Middle East",
+     "text": "Three reasons the US used the ‘Mother of All Bombs’ on Iran"
+    },
+    {
+     "event_id": "E6",
+     "kind": "attributed",
+     "refs": [
+      10
+     ],
+     "section": "Middle East",
+     "text": "According to BBC News World: Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+    }
+   ],
+   "name": "Middle East"
+  },
+  {
+   "items": [],
+   "name": "Indo-Pacific"
+  },
+  {
+   "items": [],
+   "name": "North America"
+  },
+  {
+   "items": [],
+   "name": "Other Regions"
+  }
+ ],
+ "sources": [
+  {
+   "id": "77eccd7fd29920b7",
+   "n": 1,
+   "name": "Reuters (via Google News)",
+   "published": "2027-01-01T20:40:40+00:00",
+   "title": "Trump, Israel's Eisenkot discuss Iran as US weighs new strikes",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTJLM2tzYUdiZ0N1TC1XSkJWMXlPTkZxNUxlVTJfbVVLWW43THpXQnByZEI2UUs3Q0lMa2RhVFAxeTdQOW5QcXQ0OVlWNE9GS2xkNGt5cFVMc0l4MFdaVXBmLV9yYmVMdW93WFl3NFlCdFZQRU14NXFNQzhrME1Ma0I4YnN6WGFsOGxreElhd2JsWGdvdDVwY1NHeE5DbngtVDFsRUVHalRsUmxDbTNOOXlR?oc=5"
+  },
+  {
+   "id": "587d8c9d9d48a7bd",
+   "n": 2,
+   "name": "BBC News World",
+   "published": "2027-01-02T11:13:58+00:00",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+  },
+  {
+   "id": "757eb6704de5d6cb",
+   "n": 3,
+   "name": "France 24",
+   "published": "2027-01-02T00:14:13+00:00",
+   "title": "US and Israel launch new strikes on Iran as Tehran fires back",
+   "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back"
+  },
+  {
+   "id": "1892d19e19364faf",
+   "n": 4,
+   "name": "The Guardian World",
+   "published": "2027-01-02T11:38:04+00:00",
+   "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+  },
+  {
+   "id": "9e7ba5de76086c00",
+   "n": 5,
+   "name": "France 24",
+   "published": "2027-01-02T11:38:47+00:00",
+   "title": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+  },
+  {
+   "id": "c5f203f729f34d32",
+   "n": 6,
+   "name": "Al Jazeera",
+   "published": "2027-01-02T08:48:47+00:00",
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
+  },
+  {
+   "id": "235876f2601623e9",
+   "n": 7,
+   "name": "France 24",
+   "published": "2027-01-02T11:05:05+00:00",
+   "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+   "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran"
+  },
+  {
+   "id": "eab6745713fccff7",
+   "n": 8,
+   "name": "BBC News World",
+   "published": "2027-01-02T06:01:22+00:00",
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go"
+  },
+  {
+   "id": "912710d13e98ae3f",
+   "n": 9,
+   "name": "France 24",
+   "published": "2027-01-02T08:33:13+00:00",
+   "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+   "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist"
+  },
+  {
+   "id": "c0638b4a44bd8050",
+   "n": 10,
+   "name": "BBC News World",
+   "published": "2027-01-02T06:53:12+00:00",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o"
+  },
+  {
+   "id": "5ba04deed6430f61",
+   "n": 11,
+   "name": "Reuters (via Google News)",
+   "published": "2027-01-01T21:53:26+00:00",
+   "title": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMktiUUZHTXg2d01pZUphWjBNV1FmYmRDNnhhamFkWWxKazNEbEJ3Yl93ckM1c2kySkh1Z2N2ZjlaWTktUGE1bjAzM1hCdkRJTmxrSDdrTVIxcVRzdUhQUGphLXdCNHhkTjZ3Y3BQRTYxaExBSzVJODROZ01ZdlVIbm5GTE5HRXJSLUp1RGJ4Z1JLRF9BdFNuTmJwWEx1ak5FVFZtNGRUQzIxTUtVLWhiOUtERmVPTU9vMkpnY2xYZw?oc=5"
+  },
+  {
+   "id": "48e395a5ec3617ac",
+   "n": 12,
+   "name": "The Guardian World",
+   "published": "2027-01-01T13:26:36+00:00",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+  }
+ ],
+ "title": "Campfire Transmissions",
+ "usage": {
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "warnings": [
+  "Automated summary failed verification; evidence-only edition. llm error: RuntimeError: copilot cli failed rc=1: Error: Authentication token found but could not be validated.\n\n  Failed to fetch PAT user login (401): GitHub returned: Bad c"
+ ],
+ "watch": [
+  {
+   "indicator": "Independent reporting on: At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+   "refs": [
+    4
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "refs": [
+    8
+   ],
+   "significance": "Would confirm or contradict the current account."
+  },
+  {
+   "indicator": "Independent reporting on: Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+   "refs": [
+    9
+   ],
+   "significance": "Would confirm or contradict the current account."
+  }
+ ],
+ "window_end": "2027-01-02T12:05:35.853139+00:00",
+ "window_start": "2027-01-01T12:05:35.853139+00:00",
+ "words": 233
+}

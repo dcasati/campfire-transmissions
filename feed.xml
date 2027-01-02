@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <id>urn:daily-wire:feed</id>
 <title>Campfire Transmissions</title>
-<updated>2027-01-01T12:05:26.501254+00:00</updated>
+<updated>2027-01-02T12:05:35.853139+00:00</updated>
 <author><name>Campfire Transmissions (automated)</name></author>
 <link rel="self" type="application/atom+xml" href="https://campfire.dcasati.net/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://campfire.dcasati.net/"/>
+<entry><id>urn:daily-wire:2027-01-02</id><title>Campfire Transmissions 2027-01-02</title><updated>2027-01-02T12:05:35.853139+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2027-01-02.epub"/><summary>Highest-ranked development: Trump, Israel&#x27;s Eisenkot discuss Iran as US weighs new strikes. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Trump, Israel&amp;#x27;s Eisenkot discuss Iran as US weighs new strikes. Further items follow by region.&lt;/p&gt;
+&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;According to BBC News World: David Miliband warns of &amp;#x27;dangerous&amp;#x27; 2027 for world with &amp;#x27;no-one really in charge&amp;#x27; &lt;i&gt;(attributed)&lt;/i&gt; [8]&lt;/li&gt;
+&lt;li&gt;According to France 24: Storm Eric: 13 French departments on orange alert, 350,000 households still without power &lt;i&gt;(attributed)&lt;/i&gt; [9]&lt;/li&gt;
+&lt;li&gt;According to Reuters (via Google News): Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires &lt;i&gt;(attributed)&lt;/i&gt; [11]&lt;/li&gt;
+&lt;li&gt;According to The Guardian World: Russia violated new year ceasefire killing six people, says Ukraine &lt;i&gt;(attributed)&lt;/i&gt; [12]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Trump, Israel&amp;#x27;s Eisenkot discuss Iran as US weighs new strikes &lt;i&gt;(observed)&lt;/i&gt; [1][2][3]&lt;/li&gt;
+&lt;li&gt;At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live (Reported figures differ: 389, 97 (france24); 97 (guardian_world)) &lt;i&gt;(attributed)&lt;/i&gt; [4][5]&lt;/li&gt;
+&lt;li&gt;Three reasons the US used the ‘Mother of All Bombs’ on Iran &lt;i&gt;(observed)&lt;/i&gt; [6][7]&lt;/li&gt;
+&lt;li&gt;According to BBC News World: Watch: Moment strikes hit Iran, sending clouds of smoke into sky &lt;i&gt;(attributed)&lt;/i&gt; [10]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
+&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live&lt;/b&gt; Would confirm or contradict the current account. [4]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: David Miliband warns of &amp;#x27;dangerous&amp;#x27; 2027 for world with &amp;#x27;no-one really in charge&amp;#x27;&lt;/b&gt; Would confirm or contradict the current account. [8]&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Independent reporting on: Storm Eric: 13 French departments on orange alert, 350,000 households still without power&lt;/b&gt; Would confirm or contradict the current account. [9]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
+&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTJLM2tzYUdiZ0N1TC1XSkJWMXlPTkZxNUxlVTJfbVVLWW43THpXQnByZEI2UUs3Q0lMa2RhVFAxeTdQOW5QcXQ0OVlWNE9GS2xkNGt5cFVMc0l4MFdaVXBmLV9yYmVMdW93WFl3NFlCdFZQRU14NXFNQzhrME1Ma0I4YnN6WGFsOGxreElhd2JsWGdvdDVwY1NHeE5DbngtVDFsRUVHalRsUmxDbTNOOXlR?oc=5&quot;&gt;Reuters (via Google News): Trump, Israel&amp;#x27;s Eisenkot discuss Iran as US weighs new strikes&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/ck9ddqxx042do&quot;&gt;BBC News World: What we know about US and Israel&amp;#x27;s latest strikes on Iran&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back&quot;&gt;France 24: US and Israel launch new strikes on Iran as Tehran fires back&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations&quot;&gt;The Guardian World: At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds&quot;&gt;France 24: 🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss&quot;&gt;Al Jazeera: Three reasons the US used the ‘Mother of All Bombs’ on Iran&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran&quot;&gt;France 24: GBU-43: What is the &amp;#x27;mother of all bombs&amp;#x27; used in Iran?&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cr8661pglw9go&quot;&gt;BBC News World: David Miliband warns of &amp;#x27;dangerous&amp;#x27; 2027 for world with &amp;#x27;no-one really in charge&amp;#x27;&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist&quot;&gt;France 24: Storm Eric: 13 French departments on orange alert, 350,000 households still without power&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;10&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/cw622nvrj0r2o&quot;&gt;BBC News World: Watch: Moment strikes hit Iran, sending clouds of smoke into sky&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;11&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMivwFBVV95cUxOMktiUUZHTXg2d01pZUphWjBNV1FmYmRDNnhhamFkWWxKazNEbEJ3Yl93ckM1c2kySkh1Z2N2ZjlaWTktUGE1bjAzM1hCdkRJTmxrSDdrTVIxcVRzdUhQUGphLXdCNHhkTjZ3Y3BQRTYxaExBSzVJODROZ01ZdlVIbm5GTE5HRXJSLUp1RGJ4Z1JLRF9BdFNuTmJwWEx1ak5FVFZtNGRUQzIxTUtVLWhiOUtERmVPTU9vMkpnY2xYZw?oc=5&quot;&gt;Reuters (via Google News): Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires&lt;/a&gt;&lt;/li&gt;
+&lt;li value=&quot;12&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine&quot;&gt;The Guardian World: Russia violated new year ceasefire killing six people, says Ukraine&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</content></entry>
 <entry><id>urn:daily-wire:2027-01-01</id><title>Campfire Transmissions 2027-01-01</title><updated>2027-01-01T12:05:26.501254+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2027-01-01.epub"/><summary>Highest-ranked development: Israeli strikes kill 13 Palestinians in Gaza, rescuers say. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Israeli strikes kill 13 Palestinians in Gaza, rescuers say. Further items follow by region.&lt;/p&gt;
 &lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;According to France 24: US intelligence contradicts Trump&amp;#x27;s justification for Cuba strikes &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
@@ -470,41 +503,5 @@
 &lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea&quot;&gt;France 24: Romanian president blames Russia for drone attacks on 3 ships in Black Sea&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1583448&quot;&gt;GDACS: Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].&lt;/a&gt;&lt;/li&gt;
 &lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1583419&quot;&gt;GDACS: Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI&amp;gt;=VII).&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</content></entry>
-<entry><id>urn:daily-wire:2026-12-19</id><title>Campfire Transmissions 2026-12-19</title><updated>2026-12-19T12:05:30.038139+00:00</updated><link rel="alternate" type="application/epub+zip" href="https://campfire.dcasati.net/editions/briefing-2026-12-19.epub"/><summary>Highest-ranked development: Will Russia attack Europe? Spy agencies on what could happen next. Further items follow by region.</summary><content type="html">&lt;p&gt;&lt;b&gt;Top line:&lt;/b&gt; Highest-ranked development: Will Russia attack Europe? Spy agencies on what could happen next. Further items follow by region.&lt;/p&gt;
-&lt;h3&gt;Europe / Russia&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Will Russia attack Europe? Spy agencies on what could happen next &lt;i&gt;(attributed)&lt;/i&gt; [1]&lt;/li&gt;
-&lt;li&gt;According to Reuters (via Google News): Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire &lt;i&gt;(attributed)&lt;/i&gt; [2]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Middle East&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to Al Jazeera: UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission &lt;i&gt;(attributed)&lt;/i&gt; [7]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Indo-Pacific&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to The Guardian World: Landslide kills 21 in Peru as El Niño causes havoc in Latin America &lt;i&gt;(attributed)&lt;/i&gt; [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Regions&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;According to BBC News World: Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial &lt;i&gt;(attributed)&lt;/i&gt; [6]&lt;/li&gt;
-&lt;li&gt;Several dead and many missing after floods in Ecuador &lt;i&gt;(observed)&lt;/i&gt; [8][9]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Significant Disasters&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI. &lt;i&gt;(observed)&lt;/i&gt; [4]&lt;/li&gt;
-&lt;li&gt;Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown]. &lt;i&gt;(observed)&lt;/i&gt; [5]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Changes since previous brief&lt;/h3&gt;&lt;p&gt;8 new and 0 updated development(s) reported.&lt;/p&gt;
-&lt;h3&gt;Watch items (next 24-72 hours)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Will Russia attack Europe? Spy agencies on what could happen next&lt;/b&gt; Would confirm or contradict the current account. [1]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire&lt;/b&gt; Would confirm or contradict the current account. [2]&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Independent reporting on: Landslide kills 21 in Peru as El Niño causes havoc in Latin America&lt;/b&gt; Would confirm or contradict the current account. [3]&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sources&lt;/h3&gt;&lt;ol&gt;
-&lt;li value=&quot;1&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato&quot;&gt;The Guardian World: Will Russia attack Europe? Spy agencies on what could happen next&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;2&quot;&gt;&lt;a href=&quot;https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5&quot;&gt;Reuters (via Google News): Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;3&quot;&gt;&lt;a href=&quot;https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america&quot;&gt;The Guardian World: Landslide kills 21 in Peru as El Niño causes havoc in Latin America&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;4&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1583198&quot;&gt;GDACS: Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI.&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;5&quot;&gt;&lt;a href=&quot;http://www.gdacs.org/report.aspx?eventtype=EQ&amp;amp;eventid=1583247&quot;&gt;GDACS: Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;6&quot;&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c6greryl1xlvo&quot;&gt;BBC News World: Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;7&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss&quot;&gt;Al Jazeera: UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;8&quot;&gt;&lt;a href=&quot;https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador&quot;&gt;France 24: Several dead and many missing after floods in Ecuador&lt;/a&gt;&lt;/li&gt;
-&lt;li value=&quot;9&quot;&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss&quot;&gt;Al Jazeera: Powerful floods leave 11 dead and more missing in Ecuador&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;</content></entry>
 </feed>
